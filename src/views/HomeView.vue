@@ -18,11 +18,13 @@ const currentSituationTextClass = ref('currentSituationText')
 const tempButtonClass = ref('tempButton')
 
 // Variables
-const projectsList = ref(null)
+const projectsList = ref<null | HTMLDivElement>(null)
 
 // Methods
 function scrollToProjectsList() {
-	projectsList.value.scrollIntoView({ behavior: 'smooth' })
+	if (projectsList.value != null) {
+		projectsList.value.scrollIntoView({ behavior: 'smooth' })
+	}
 }
 </script>
 
