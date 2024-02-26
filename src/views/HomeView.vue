@@ -167,21 +167,47 @@ function scrollToProjectsList() {
 
 @media (max-width: 1100px) {
 	.introductionContainer {
-		padding: 100px 20px 0px 20px;
+		height: 100vh;
+		padding: 50px 20px 20px 20px;
 	}
 
 	.contentContainer {
-		gap: 50px;
+		gap: 30px;
 		flex-direction: column;
 	}
 
 	.presentationContainer {
-		padding: 0 60px;
+		padding: 0 4vw;
+	}
+
+	.callToActionContainer {
+		margin-top: 10px;
 	}
 
 	.introductionIllustration {
 		width: 100%;
-		height: 550px;
+		height: 100%;
+	}
+
+	.tempButton {
+		width: 150px;
+		height: 50px;
+	}
+
+	.nextSectionContainer {
+		display: none;
+	}
+
+	.presentationTitle {
+		font-size: 30px;
+	}
+
+	.quoteText {
+		font-size: 18px;
+	}
+
+	.currentSituationText {
+		font-size: 12px;
 	}
 }
 </style>
