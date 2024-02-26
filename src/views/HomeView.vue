@@ -58,7 +58,7 @@ function scrollToProjectsList() {
 				/>
 			</div>
 		</div>
-		<div ref="projectsList" style="height: 800px">
+		<div ref="projectsList" style="height: 1000px">
 			<h1>Work</h1>
 		</div>
 	</main>
