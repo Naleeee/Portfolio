@@ -5,3 +5,11 @@ import { RouterView } from 'vue-router'
 <template>
 	<RouterView />
 </template>
+<style>
+@font-face {
+	font-family: 'MomcakeThin';
+	src:
+		local('MomcakeThin'),
+		url('./assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+}
+</style>
