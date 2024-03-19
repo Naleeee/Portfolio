@@ -1,10 +1,11 @@
 <script setup lang="ts">
-// import { ref } from 'vue'
-// const props = defineProps(['onClickMethod'])
+function OpenDefaultMailApp() {
+	window.location.href = 'mailto:nthn.lemale@gmail.com?subject=Test%20subject&body=Test%message'
+}
 </script>
 
 <template>
-	<button class="full-rounded">
+	<button v-on:click="OpenDefaultMailApp" class="full-rounded">
 		<span>Button text</span>
 		<div class="border full-rounded"></div>
 	</button>
@@ -40,15 +41,15 @@ button .border {
 	transition: all 0.3s 0.08s linear;
 	top: 50%;
 	left: 50%;
-	width: 10em;
-	height: 3em;
+	width: 100%;
+	height: 100%;
 	transform: translate(-50%, -50%);
 }
 
 button:hover .border {
 	display: block;
-	width: 10.4em;
-	height: 3.8em;
+	width: 108%;
+	height: 125%;
 }
 
 .full-rounded {

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
-import ButtonComponent from '../components/ButtonComponent.vue'
+import ContactButtonComponent from '../components/ContactButtonComponent.vue'
 
 // Introduction containers
 const introductionContainerClass = ref('introductionContainer')
@@ -45,7 +45,7 @@ function scrollToProjectsList() {
 						Korea.
 					</p>
 					<div :class="callToActionContainerClass">
-						<ButtonComponent />
+						<ContactButtonComponent />
 					</div>
 				</div>
 				<div :class="introductionIllustrationClass"></div>
