@@ -19,63 +19,11 @@ const aboutHobbiesHeaderClass = ref('aboutHobbiesHeader')
 const aboutHobbiesTitleClass = ref('aboutHobbiesTitle')
 const aboutHobbiesListClass = ref('aboutHobbiesList')
 const aboutHobbySectionClass = ref('aboutHobbySection')
+const aboutHobbyIllustrationClass = ref('aboutHobbyIllustration')
 const aboutHobbyHeaderTitleClass = ref('aboutHobbyHeaderTitle')
 const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 </script>
 
-<!-- <div :class="aboutHobbiesContainerClass"> -->
-<!-- 	<div :class="aboutHobbiesHeaderClass"> -->
-<!-- 		<p :class="aboutHobbiesTitleClass">Outside work, I'm a ...</p> -->
-<!-- 		<div class="horizontalSeparator" /> -->
-<!-- 	</div> -->
-<!-- 	<div :class="aboutHobbiesListClass"> -->
-<!-- 		<div :class="aboutHobbySectionClass"> -->
-<!-- 			<div :class="aboutHobbyHeaderClass"> -->
-<!-- 				<img src="../assets/icons/music-cd.svg" width="50" /> -->
-<!-- 				<p :class="aboutHobbyHeaderTitleClass">Music fan</p> -->
-<!-- 			</div> -->
-<!-- 			<p class="sectionText"> -->
-<!-- 				I find the amount of <span class="highlighted">emotion</span> that music can convey -->
-<!-- 				fascinating and the <span class="highlighted">diversity</span> of styles that make up -->
-<!-- 				this great art. I'm always keen to <span class="highlighted">discover</span> new -->
-<!-- 				artists and their worlds. <br /> -->
-<!-- 				My favorite music band are the <span class="highlighted">Twenty One Pilots</span>, I -->
-<!-- 				find their universe so complete. The themes they tackle are really powerful and the -->
-<!-- 				emotions they convey very touching. I can't wait for their next album! -->
-<!-- 			</p> -->
-<!-- 		</div> -->
-<!-- 		<div :class="aboutHobbySectionClass" style="background-color: #d9d9d9"></div> -->
-<!-- 		<div :class="aboutHobbySectionClass"> -->
-<!-- 			<div :class="aboutHobbyHeaderClass"> -->
-<!-- 				<img src="../assets/icons/earth-globe-europe-africa.svg" width="50" /> -->
-<!-- 				<p :class="aboutHobbyHeaderTitleClass">Traveler</p> -->
-<!-- 			</div> -->
-<!-- 			<p class="sectionText"> -->
-<!-- 				I've been lucky enough to <span class="highlighted">travel</span> to a number of -->
-<!-- 				countries, including South Korea, where I spent an exchange year at Keimyung -->
-<!-- 				University. I've also visited Sweden, Cyprus, the Azores archipelago and England on -->
-<!-- 				several occasions. <br /> -->
-<!-- 				I like to think that this has given me the ability to -->
-<!-- 				<span class="highlighted">adapt</span> and boosted my -->
-<!-- 				<span class="highlighted">curiosity</span> about the unknown. -->
-<!-- 			</p> -->
-<!-- 		</div> -->
-<!-- 		<div :class="aboutHobbySectionClass"> -->
-<!-- 			<div :class="aboutHobbyHeaderClass"> -->
-<!-- 				<img src="../assets/icons/modern-joystick.svg" width="50" /> -->
-<!-- 				<p :class="aboutHobbyHeaderTitleClass">Gamer</p> -->
-<!-- 			</div> -->
-<!-- 			<p class="sectionText"> -->
-<!-- 				Passionate about video games since a very young age, I love spending time with friends -->
-<!-- 				<span class="highlighted">exploring</span> beautiful environments or finding the most -->
-<!-- 				<span class="highlighted">original</span> way to achieve my goal. <br /> -->
-<!-- 				I really enjoy strategy games like Hearthstone, playing as part of a -->
-<!-- 				<span class="highlighted">team</span> in Overwatch, exploring the world of Red Dead -->
-<!-- 				Redemption 2 or admiring the relationship with the player in Undertale. -->
-<!-- 			</p> -->
-<!-- 		</div> -->
-<!-- 	</div> -->
-<!-- </div> -->
 <template>
 	<main>
 		<div :class="aboutContainerClass">
@@ -112,6 +60,59 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 					</p>
 				</div>
 			</div>
+			<div :class="aboutHobbiesContainerClass">
+				<div :class="aboutHobbiesHeaderClass">
+					<p :class="aboutHobbiesTitleClass">Outside work, I'm a ...</p>
+					<div class="horizontalSeparator" />
+				</div>
+				<div :class="aboutHobbiesListClass">
+					<div :class="aboutHobbySectionClass">
+						<div :class="aboutHobbyHeaderClass">
+							<img src="../assets/icons/music-cd.svg" width="50" />
+							<p :class="aboutHobbyHeaderTitleClass">Music fan</p>
+						</div>
+						<p class="sectionText">
+							I find the amount of <span class="highlighted">emotion</span> that music can convey
+							fascinating and the <span class="highlighted">diversity</span> of styles that make up
+							this great art. I'm always keen to <span class="highlighted">discover</span> new
+							artists and their worlds. <br />
+							My favorite music band are the <span class="highlighted">Twenty One Pilots</span>, I
+							find their universe so complete. The themes they tackle are really powerful and the
+							emotions they convey very touching. I can't wait classfor their next album!
+						</p>
+					</div>
+					<div :class="aboutHobbyIllustrationClass"></div>
+					<div :class="aboutHobbySectionClass">
+						<div :class="aboutHobbyHeaderClass">
+							<img src="../assets/icons/earth-globe-europe-africa.svg" width="50" />
+							<p :class="aboutHobbyHeaderTitleClass">Traveler</p>
+						</div>
+						<p class="sectionText">
+							I've been lucky enough to <span class="highlighted">travel</span> to a number of
+							countries, including South Korea, where I spent an exchange year at Keimyung
+							University. I've also visited Sweden, Cyprus, the Azores archipelago and England on
+							several occasions. <br />
+							I like to think that this has given me the ability to
+							<span class="highlighted">adapt</span> and boosted my
+							<span class="highlighted">curiosity</span> about the unknown.
+						</p>
+					</div>
+					<div :class="aboutHobbySectionClass">
+						<div :class="aboutHobbyHeaderClass">
+							<img src="../assets/icons/modern-joystick.svg" width="50" />
+							<p :class="aboutHobbyHeaderTitleClass">Gamer</p>
+						</div>
+						<p class="sectionText">
+							Passionate about video games since a very young age, I love spending time with friends
+							<span class="highlighted">exploring</span> beautiful environments or finding the most
+							<span class="highlighted">original</span> way to achieve my goal. <br />
+							I really enjoy strategy games like Hearthstone, playing as part of a
+							<span class="highlighted">team</span> in Overwatch, exploring the world of Red Dead
+							Redemption 2 or admiring the relationship with the player in Undertale.
+						</p>
+					</div>
+				</div>
+			</div>
 		</div>
 	</main>
 </template>
@@ -121,6 +122,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	display: flex;
 	flex-direction: column;
 	gap: 100px;
+	padding: 50px 20px 50px 20px;
 }
 
 .aboutMeContainer {
@@ -132,10 +134,15 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 .aboutMeContent {
 	display: flex;
+	gap: 30px;
+	flex-direction: column;
+	align-items: center;
 }
 
 .aboutMeIllustration {
 	display: flex;
+	width: 300px;
+	height: 300px;
 }
 
 .aboutMeIllustrationImage {
@@ -160,49 +167,58 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	display: flex;
 }
 
-/* .aboutHobbiesContainer { */
-/* 	display: flex; */
-/* 	flex-direction: column; */
-/* 	align-items: center; */
-/* 	gap: 30px; */
-/* } */
-/**/
-/* .aboutHobbiesTitle { */
-/* 	font-weight: 500; */
-/* 	font-size: 30px; */
-/* 	font-family: Montserrat; */
-/* 	color: var(--black); */
-/* } */
-/**/
-/* .aboutHobbiesList { */
-/* 	display: flex; */
-/* 	flex-direction: row; */
-/* 	flex-wrap: wrap; */
-/* 	gap: 100px; */
-/* 	justify-content: center; */
-/* } */
-/**/
-/* .aboutHobbySection { */
-/* 	display: flex; */
-/* 	flex: 1 0 30%; */
-/* 	flex-direction: column; */
-/* 	max-width: 610px; */
-/* 	gap: 10px; */
-/* } */
-/**/
-/* .aboutHobbyHeader { */
-/* 	display: flex; */
-/* 	flex-direction: row; */
-/* 	gap: 30px; */
-/* 	align-items: center; */
-/* } */
-/**/
-/* .aboutHobbyHeaderTitle { */
-/* 	font-weight: 600; */
-/* 	font-size: 24px; */
-/* 	font-family: Montserrat; */
-/* 	color: var(--black); */
-/* } */
+.aboutHobbiesContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+}
+
+.aboutHobbiesHeader {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.aboutHobbiesTitle {
+	font-weight: 500;
+	font-size: 30px;
+	font-family: Montserrat;
+	color: var(--black);
+}
+
+.aboutHobbiesList {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 100px;
+	justify-content: center;
+}
+
+.aboutHobbySection {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.aboutHobbyIllustration {
+	background-color: #d9d9d9;
+	height: 100px;
+}
+
+.aboutHobbyHeader {
+	display: flex;
+	flex-direction: row;
+	gap: 30px;
+	align-items: center;
+}
+
+.aboutHobbyHeaderTitle {
+	font-weight: 600;
+	font-size: 24px;
+	font-family: Montserrat;
+	color: var(--black);
+}
 
 @media (min-width: 1401px) {
 	.aboutContainer {
@@ -211,6 +227,8 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 	.aboutMeContent {
 		gap: 100px;
+		flex-direction: row;
+		align-items: flex-start;
 	}
 
 	.aboutMeIllustration {
@@ -230,6 +248,19 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	.aboutHobbiesHeader {
 		width: 1320px;
 	}
+
+	.aboutHobbiesList {
+		gap: 100px;
+	}
+
+	.aboutHobbySection {
+		max-width: 610px;
+		flex: 1 0 30%;
+	}
+
+	.aboutHobbyIllustration {
+		min-width: 610px;
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
@@ -239,6 +270,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 	.aboutMeContent {
 		gap: 30px;
+		flex-direction: row;
 		align-items: center;
 	}
 
@@ -248,31 +280,32 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	}
 
 	.aboutMePresentation {
-		width: 419px;
+		max-width: 419px;
 	}
 
 	.aboutMeSubSection {
 		max-width: 749px;
 		padding: 0px 50px 0px 50px;
 	}
+
+	.aboutHobbiesHeader {
+		max-width: 749px;
+	}
+
+	.aboutHobbiesList {
+		gap: 100px;
+	}
+
+	.aboutHobbySection {
+		max-width: 749px;
+	}
+
+	.aboutHobbyIllustration {
+		min-width: 749px;
+	}
 }
 
 @media (max-width: 768px) {
-	.aboutContainer {
-		padding: 50px 20px 50px 20px;
-	}
-
-	.aboutMeContent {
-		gap: 30px;
-		flex-direction: column;
-		align-items: center;
-	}
-
-	.aboutMeIllustration {
-		width: 300px;
-		height: 300px;
-	}
-
 	.aboutMeIllustrationImage {
 		border-radius: 50%;
 		object-fit: cover;
@@ -281,6 +314,14 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 		height: auto;
 		display: block;
 		margin: 0 auto;
+	}
+
+	.aboutHobbiesList {
+		gap: 50px;
+	}
+
+	.aboutHobbyIllustration {
+		min-width: 350px;
 	}
 }
 </style>
