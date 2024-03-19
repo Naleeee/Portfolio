@@ -1,11 +1,13 @@
 @import './base.css';
 
 #app {
-  width: 100%;
-}
-
-body {
-  background-color: var(--white);
+  min-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 0;
+  font-weight: normal;
 }
 
 div.horizontalSeparator {
@@ -22,13 +24,8 @@ span.highlighted {
   color: var(--independance);
 }
 
-/* @media (hover: hover) { */
-/*   a:hover { */
-/*     background-color: hsla(160, 100%, 37%, 0.2); */
-/*   } */
-/* } */
-
-/* @media (min-width: 1420px) { */
-/*   body { */
-/*   } */
-/* } */
+p.sectionText {
+  font-size: 18px;
+  line-height: 28px;
+  font-family: Montserrat;
+}

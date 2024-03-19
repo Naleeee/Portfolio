@@ -29,7 +29,7 @@ button:active {
 
 button span {
 	color: #464646;
-	font-family: 'MomcakeThin';
+	font-family: 'Montserrat';
 	font-weight: 600;
 	font-size: 20px;
 	text-transform: capitalize;

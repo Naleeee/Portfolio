@@ -7,9 +7,9 @@ import { RouterView } from 'vue-router'
 </template>
 <style>
 @font-face {
-	font-family: 'MomcakeThin';
+	font-family: 'Montserrat';
 	src:
-		local('MomcakeThin'),
+		local('Montserrat'),
 		url('./assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
 }
 </style>

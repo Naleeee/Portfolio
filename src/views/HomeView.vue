@@ -16,8 +16,6 @@ const presentationTitleClass = ref('presentationTitle')
 const quoteTextClass = ref('quoteText')
 const currentSituationTextClass = ref('currentSituationText')
 
-const tempButtonClass = ref('tempButton')
-
 // Variables
 const projectsList = ref<null | HTMLDivElement>(null)
 
@@ -89,12 +87,6 @@ function scrollToProjectsList() {
 	flex-direction: row;
 	justify-content: flex-start;
 	margin-top: 50px;
-}
-
-.tempButton {
-	background-color: var(--independance);
-	width: 250px;
-	height: 60px;
 }
 
 .introductionIllustration {
