@@ -36,7 +36,7 @@ function scrollToProjectsList() {
 					<div class="horizontalSeparator" />
 					<p :class="quoteTextClass">
 						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
-						<span class="highlighted">new discovery</span>.
+						<span class="highlighted">new discovery</span>!
 					</p>
 					<p :class="currentSituationTextClass">
 						Currently studying at Epitech and exchange student at Keimyung University in South
