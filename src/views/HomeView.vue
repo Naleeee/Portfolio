@@ -3,18 +3,24 @@ import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
 import ContactButtonComponent from '../components/ContactButtonComponent.vue'
 
-// Introduction containers
-const introductionContainerClass = ref('introductionContainer')
-const contentContainerClass = ref('contentContainer')
-const presentationContainerClass = ref('presentationContainer')
-const nextSectionContainerClass = ref('nextSectionContainer')
-const callToActionContainerClass = ref('callToActionContainer')
-const introductionIllustrationClass = ref('introductionIllustration')
+// Global container
+const homeContainerClass = ref('homeContainer')
 
-// Introduction texts
-const presentationTitleClass = ref('presentationTitle')
-const quoteTextClass = ref('quoteText')
-const currentSituationTextClass = ref('currentSituationText')
+// Me
+const homeMeContainerClass = ref('homeMeContainer')
+const homeMeContentClass = ref('homeMeContent')
+const homeMeIllustrationClass = ref('homeMeIllustration')
+const homeMeIllustrationImageClass = ref('homeMeIllustrationImage')
+const homeMePresentationClass = ref('homeMePresentation')
+const homeMePresentationTitleClass = ref('homeMePresenrationTitle')
+const homeMePresentationPrimaryTextClass = ref('homeMePresentationPrimaryText')
+const homeMePresentationSecondaryTextClass = ref('homeMePresentationSecondaryText')
+const homeMeSubSectionClass = ref('homeMeSubSection')
+
+// Projects
+const homeWorkContainerClass = ref('homeWorkContainer')
+const homeWorkHeaderClass = ref('homeWorkHeader')
+const homeWorkTitleClass = ref('homeWorkTitle')
 
 // Variables
 const projectsList = ref<null | HTMLDivElement>(null)
@@ -29,178 +35,207 @@ function scrollToProjectsList() {
 
 <template>
 	<main>
-		<div :class="introductionContainerClass">
-			<div :class="contentContainerClass">
-				<div :class="presentationContainerClass">
-					<p :class="presentationTitleClass">Hey there, I'm Nathan &#128075;</p>
-					<div class="horizontalSeparator" />
-					<p :class="quoteTextClass">
-						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
-						<span class="highlighted">new discovery</span>!
-					</p>
-					<p :class="currentSituationTextClass">
-						Currently studying at Epitech and exchange student at Keimyung University in South
-						Korea.
-					</p>
-					<div :class="callToActionContainerClass">
-						<ContactButtonComponent />
+		<div :class="homeContainerClass">
+			<div :class="homeMeContainerClass">
+				<div :class="homeMeContentClass">
+					<div :class="homeMeIllustrationClass">
+						<img
+							:class="homeMeIllustrationImageClass"
+							src="../assets/images/ProfilePicture.jpg"
+							alt="SelfPicture"
+						/>
+					</div>
+					<div :class="homeMePresentationClass">
+						<p :class="homeMePresentationTitleClass">Hey there, I'm Nathan &#128075;</p>
+						<div class="horizontalSeparator" />
+						<p :class="homeMePresentationPrimaryTextClass">
+							I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
+							a <span class="highlighted">new discovery</span>!
+						</p>
+						<p :class="homeMePresentationSecondaryTextClass">
+							Currently studying at Epitech and exchange student at Keimyung University in South
+							Korea.
+						</p>
+						<ContactButtonComponent style="margin-top: 50px" />
 					</div>
 				</div>
-				<div :class="introductionIllustrationClass"></div>
+				<div :class="homeMeSubSectionClass">
+					<IconChevronDown
+						color="var(--independance)"
+						:size="100"
+						stroke-width="0.5"
+						@click="scrollToProjectsList"
+					/>
+				</div>
 			</div>
-			<div :class="nextSectionContainerClass">
-				<IconChevronDown
-					color="var(--independance)"
-					:size="100"
-					stroke-width="0.5"
-					@click="scrollToProjectsList"
-				/>
+			<div :class="homeWorkContainerClass" ref="projectsList" style="height: 1000px">
+				<div :class="homeWorkHeaderClass">
+					<p :class="homeWorkTitleClass">Discover my work</p>
+				</div>
 			</div>
-		</div>
-		<div ref="projectsList" style="height: 1000px">
-			<h1>Work</h1>
 		</div>
 	</main>
 </template>
 
 <style>
-.introductionContainer {
+.homeContainer {
 	display: flex;
 	flex-direction: column;
+	gap: 100px;
+	width: 100vw;
+}
+
+.homeMeContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 50px;
+	padding: 50px 20px;
 	background-color: var(--dark-white);
 }
 
-.contentContainer {
+.homeMeContent {
 	display: flex;
+	gap: 30px;
+	flex-direction: column;
+	align-items: center;
 	flex-grow: 1;
 }
 
-.presentationContainer {
+.homeMeIllustration {
 	display: flex;
-	justify-content: flex-start;
+	width: 344px;
+	height: 344px;
+}
+
+.homeMeIllustrationImage {
+	border-radius: 10%;
+	object-fit: cover;
+}
+
+.homeMePresentation {
+	display: flex;
 	flex-direction: column;
-	gap: 15px;
-}
-
-.callToActionContainer {
-	display: flex;
-	flex-direction: row;
 	justify-content: flex-start;
-	margin-top: 50px;
+	gap: 20px;
 }
 
-.introductionIllustration {
-	background-color: #d9d9d9;
-}
-
-.nextSectionContainer {
-	display: flex;
-	justify-content: center;
-	background-color: var(--dark-white);
-}
-
-/* Texts */
-.presentationTitle {
+.homeMePresenrationTitle {
 	font-weight: 600;
 	font-size: 40px;
 	color: black;
+	font-family: Montserrat;
 }
 
-.quoteText {
-	color: var(--black);
+.homeMePresentationPrimaryText {
 	font-size: 24px;
+	line-height: 28px;
+	color: black;
+	font-family: Montserrat;
 }
 
-.currentSituationText {
-	color: var(--independance);
+.homeMePresentationSecondaryText {
 	font-size: 16px;
+	color: black;
+	font-family: Montserrat;
 }
 
-@media (min-width: 1420px) {
-	.introductionContainer {
+.homeMeSubSection {
+	display: flex;
+}
+
+.homeWorkContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 50px 20px;
+	gap: 70px;
+}
+
+.homeWorkHeader {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.homeWorkTitle {
+	font-weight: 500;
+	font-size: 64px;
+	font-family: Momcake;
+	color: var(--black);
+}
+
+@media (min-width: 1401px) {
+	.homeMeContainer {
 		height: 100vh;
-		padding-top: 200px;
 	}
 
-	.contentContainer {
+	.homeMeContent {
 		gap: 150px;
-		justify-content: center;
+		padding-top: 100px;
+		flex-direction: row-reverse;
+		align-items: flex-start;
 	}
 
-	.presentationContainer {
-		width: 620px;
-	}
-
-	.introductionIllustration {
+	.homeMeIllustration {
 		width: 550px;
 		height: 550px;
 	}
-}
 
-@media screen and (min-width: 1100px) and (max-width: 1420px) {
-	.introductionContainer {
-		height: 100vh;
-		padding-top: 200px;
-	}
-
-	.contentContainer {
-		gap: 100px;
-		justify-content: center;
-	}
-
-	.presentationContainer {
+	.homeMePresentation {
 		width: 620px;
 	}
 
-	.introductionIllustration {
-		width: 350px;
-		height: 350px;
+	.homeMeSubSection {
+		max-width: 1320px;
+		padding: 0px 50px;
+	}
+
+	.homeWorkContainer {
+		padding: 100px 0px;
 	}
 }
 
-@media (max-width: 1100px) {
-	.introductionContainer {
+@media screen and (min-width: 769px) and (max-width: 1400px) {
+	.homeMeContainer {
 		height: 100vh;
-		padding: 50px 20px 20px 20px;
+	}
+	.homeMeContent {
+		padding: 100px 0px;
+		flex-direction: row-reverse;
 	}
 
-	.contentContainer {
-		gap: 30px;
-		flex-direction: column;
+	.homeMeIllustration {
+		width: 350px;
+		height: 350px;
 	}
 
-	.presentationContainer {
-		padding: 0 4vw;
+	.homeMePresentation {
+		max-width: 368px;
 	}
 
-	.callToActionContainer {
-		margin-top: 10px;
+	.homeMeSubSection {
+		max-width: 749px;
+		padding: 0px 50px;
 	}
 
-	.introductionIllustration {
+	.homeWorkContainer {
+		padding: 100px 0px;
+	}
+
+	.homeWorkHeader {
+		max-width: 749px;
+	}
+}
+
+@media (max-width: 768px) {
+	.homeMeIllustrationImage {
+		object-fit: cover;
+		min-width: 100px;
 		width: 100%;
-		height: 100%;
-	}
-
-	.tempButton {
-		width: 150px;
-		height: 50px;
-	}
-
-	.nextSectionContainer {
-		display: none;
-	}
-
-	.presentationTitle {
-		font-size: 30px;
-	}
-
-	.quoteText {
-		font-size: 18px;
-	}
-
-	.currentSituationText {
-		font-size: 12px;
+		height: auto;
+		display: block;
+		margin: 0 auto;
 	}
 }
 </style>

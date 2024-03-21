@@ -12,4 +12,10 @@ import { RouterView } from 'vue-router'
 		local('Montserrat'),
 		url('./assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
 }
+@font-face {
+	font-family: 'Momcake';
+	src:
+		local('Momcake'),
+		url('./assets/fonts/Momcake-Thin.otf') format('opentype');
+}
 </style>

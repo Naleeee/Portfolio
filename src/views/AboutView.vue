@@ -237,7 +237,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	}
 
 	.aboutMePresentation {
-		width: 771px;
+		width: 770px;
 	}
 
 	.aboutMeSubSection {
