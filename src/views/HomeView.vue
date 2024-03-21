@@ -82,7 +82,6 @@ function scrollToProjectsList() {
 	display: flex;
 	flex-direction: column;
 	gap: 100px;
-	width: 100vw;
 }
 
 .homeMeContainer {
@@ -91,7 +90,6 @@ function scrollToProjectsList() {
 	align-items: center;
 	gap: 50px;
 	padding: 50px 20px;
-	background-color: var(--dark-white);
 }
 
 .homeMeContent {
