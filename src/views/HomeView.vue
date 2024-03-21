@@ -50,7 +50,7 @@ function scrollToProjectsList() {
 						<div class="horizontalSeparator" />
 						<p :class="homeMePresentationPrimaryTextClass">
 							I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
-							a <span class="highlighted">new discovery</span>.
+							a <span class="highlighted">new discovery</span>!
 						</p>
 						<p :class="homeMePresentationSecondaryTextClass">
 							Currently studying at Epitech and exchange student at Keimyung University in South
@@ -82,7 +82,6 @@ function scrollToProjectsList() {
 	display: flex;
 	flex-direction: column;
 	gap: 100px;
-	width: 100vw;
 }
 
 .homeMeContainer {
@@ -91,7 +90,6 @@ function scrollToProjectsList() {
 	align-items: center;
 	gap: 50px;
 	padding: 50px 20px;
-	background-color: var(--dark-white);
 }
 
 .homeMeContent {
