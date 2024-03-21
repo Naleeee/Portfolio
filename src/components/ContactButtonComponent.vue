@@ -15,7 +15,7 @@ function OpenDefaultMailApp() {
 button {
 	font-size: 16px;
 	position: relative;
-	margin: auto;
+	width: 200px;
 	padding: 0.8em 1.9em 0.8em 1.9em;
 	border: none;
 	background: var(--very-light-tangelo);
