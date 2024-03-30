@@ -5,7 +5,8 @@ export default function useClickOutside(
   callback: () => void,
   excludeComponent: Ref<HTMLElement | null>
 ): void {
-  // fail early if any of the required params is missing if (!component) {
+  // fail early if any of the required params is missing
+  if (!component.value) {
     throw new Error('A target component has to be provided.')
   }
 
@@ -13,12 +14,12 @@ export default function useClickOutside(
     throw new Error('A callback has to be provided.')
   }
 
-  const listener = (event) => {
+  const listener = (event: MouseEvent) => {
     if (
       event.target === component.value ||
-      event.composedPath().includes(component.value) ||
+      (event.composedPath && event.composedPath().includes(component.value)) ||
       event.target === excludeComponent.value ||
-      event.composedPath().includes(excludeComponent.value)
+      (event.composedPath && event.composedPath().includes(excludeComponent.value))
     ) {
       return
     }
