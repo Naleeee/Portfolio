@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
 import ContactButtonComponent from '../components/ContactButtonComponent.vue'
+import ProjectCard from '../components/ProjectCardComponent.vue'
 
 // Variables
 const projectsList = ref<null | HTMLDivElement>(null)
@@ -52,11 +53,25 @@ function scrollToProjectsList() {
 			<div class="homeWorkHeader">
 				<p class="homeWorkTitle">Discover my work</p>
 			</div>
+			<div class="homeWorkProjectsContainer">
+				<ProjectCard
+					class="flareProjectCard"
+					:title="'Flare'"
+					:description="'2D Platformer Video Game'"
+					:projectPage="'flare'"
+					:imagePath="'ProfilePicture'"
+					:imageAlt="'Flare Project'"
+				/>
+			</div>
 		</div>
 	</div>
 </template>
 
 <style>
+.flareProjectCard {
+	--primary-color: var(--flare-primary);
+}
+
 .homeContainer {
 	display: flex;
 	justify-content: center;
@@ -157,6 +172,10 @@ function scrollToProjectsList() {
 	font-size: 32px;
 	font-family: Momcake;
 	color: var(--black);
+}
+
+.homeWorkProjectsContainer {
+	max-width: 344px;
 }
 
 @media (min-width: 1401px) {
