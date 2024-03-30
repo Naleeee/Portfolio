@@ -6,11 +6,6 @@ export default function useClickOutside(
   callback: () => void,
   excludeComponent: Ref<HTMLElement | null>
 ): void {
-  // fail early if any of the required params is missing
-  if (!component.value) {
-    throw new Error('A target component has to be provided.')
-  }
-
   if (!callback) {
     throw new Error('A callback has to be provided.')
   }
