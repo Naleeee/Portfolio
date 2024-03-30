@@ -1,43 +1,19 @@
-<script setup lang="ts">
-import { ref } from 'vue'
-
-// Global container
-const aboutContainerClass = ref('aboutContainer')
-
-// Me
-const aboutMeContainerClass = ref('aboutMeContainer')
-const aboutMeContentClass = ref('aboutMeContent')
-const aboutMeIllustrationClass = ref('aboutMeIllustration')
-const aboutMeIllustrationImageClass = ref('aboutMeIllustrationImage')
-const aboutMePresentationClass = ref('aboutMePresentation')
-const aboutMePresentationTitleClass = ref('aboutMePresenrationTitle')
-const aboutMeSubSectionClass = ref('aboutMeSubSection')
-
-// Hobbies
-const aboutHobbiesContainerClass = ref('aboutHobbiesContainer')
-const aboutHobbiesHeaderClass = ref('aboutHobbiesHeader')
-const aboutHobbiesTitleClass = ref('aboutHobbiesTitle')
-const aboutHobbiesListClass = ref('aboutHobbiesList')
-const aboutHobbySectionClass = ref('aboutHobbySection')
-const aboutHobbyIllustrationClass = ref('aboutHobbyIllustration')
-const aboutHobbyHeaderTitleClass = ref('aboutHobbyHeaderTitle')
-const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
-</script>
+<script setup lang="ts"></script>
 
 <template>
 	<main>
-		<div :class="aboutContainerClass">
-			<div :class="aboutMeContainerClass">
-				<div :class="aboutMeContentClass">
-					<div :class="aboutMeIllustrationClass">
+		<div class="aboutContainer">
+			<div class="aboutMeContainer">
+				<div class="aboutMeContent">
+					<div class="aboutMeIllustration">
 						<img
-							:class="aboutMeIllustrationImageClass"
+							class="aboutMeIllustrationImage"
 							src="../assets/images/ProfilePicture.jpg"
 							alt="SelfPicture"
 						/>
 					</div>
-					<div :class="aboutMePresentationClass">
-						<p :class="aboutMePresentationTitleClass">About me</p>
+					<div class="aboutMePresentation">
+						<p class="aboutMePresentationTitle">About me</p>
 						<p class="sectionText">
 							My name is Nathan. I'm a French <span class="highlighted">developer</span> currently
 							studying at Epitech Technology. <br /><br />
@@ -51,7 +27,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 						</p>
 					</div>
 				</div>
-				<div :class="aboutMeSubSectionClass">
+				<div class="aboutMeSubSection">
 					<p class="sectionText">
 						Nowadays, I'm fascinated by the almost infinite
 						<span class="highlighted">possibilities</span> that technology offers. I love working on
@@ -60,16 +36,16 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 					</p>
 				</div>
 			</div>
-			<div :class="aboutHobbiesContainerClass">
-				<div :class="aboutHobbiesHeaderClass">
-					<p :class="aboutHobbiesTitleClass">Outside work, I'm a ...</p>
+			<div class="aboutHobbiesContainer">
+				<div class="aboutHobbiesHeader">
+					<p class="aboutHobbiesTitle">Outside work, I'm a ...</p>
 					<div class="horizontalSeparator" />
 				</div>
-				<div :class="aboutHobbiesListClass">
-					<div :class="aboutHobbySectionClass">
-						<div :class="aboutHobbyHeaderClass">
+				<div class="aboutHobbiesList">
+					<div class="aboutHobbySection">
+						<div class="aboutHobbyHeader">
 							<img src="../assets/icons/music-cd.svg" width="50" />
-							<p :class="aboutHobbyHeaderTitleClass">Music fan</p>
+							<p class="aboutHobbyHeaderTitle">Music fan</p>
 						</div>
 						<p class="sectionText">
 							I find the amount of <span class="highlighted">emotion</span> that music can convey
@@ -81,11 +57,11 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 							emotions they convey very touching. I can't wait classfor their next album!
 						</p>
 					</div>
-					<div :class="aboutHobbyIllustrationClass"></div>
-					<div :class="aboutHobbySectionClass">
-						<div :class="aboutHobbyHeaderClass">
+					<div class="aboutHobbyIllustration"></div>
+					<div class="aboutHobbySection">
+						<div class="aboutHobbyHeader">
 							<img src="../assets/icons/earth-globe-europe-africa.svg" width="50" />
-							<p :class="aboutHobbyHeaderTitleClass">Traveler</p>
+							<p class="aboutHobbyHeaderTitle">Traveler</p>
 						</div>
 						<p class="sectionText">
 							I've been lucky enough to <span class="highlighted">travel</span> to a number of
@@ -97,10 +73,10 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 							<span class="highlighted">curiosity</span> about the unknown.
 						</p>
 					</div>
-					<div :class="aboutHobbySectionClass">
-						<div :class="aboutHobbyHeaderClass">
+					<div class="aboutHobbySection">
+						<div class="aboutHobbyHeader">
 							<img src="../assets/icons/modern-joystick.svg" width="50" />
-							<p :class="aboutHobbyHeaderTitleClass">Gamer</p>
+							<p class="aboutHobbyHeaderTitle">Gamer</p>
 						</div>
 						<p class="sectionText">
 							Passionate about video games since a very young age, I love spending time with friends
@@ -156,9 +132,9 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	gap: 20px;
 }
 
-.aboutMePresenrationTitle {
+.aboutMePresentationTitle {
 	font-weight: 600;
-	font-size: 40px;
+	font-size: 26px;
 	color: black;
 	font-family: Montserrat;
 }
@@ -182,7 +158,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 .aboutHobbiesTitle {
 	font-weight: 500;
-	font-size: 30px;
+	font-size: 26px;
 	font-family: Montserrat;
 	color: var(--black);
 }
@@ -191,7 +167,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 	display: flex;
 	flex-direction: row;
 	flex-wrap: wrap;
-	gap: 100px;
+	gap: 50px;
 	justify-content: center;
 }
 
@@ -204,6 +180,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 .aboutHobbyIllustration {
 	background-color: #d9d9d9;
 	height: 100px;
+	min-width: 350px;
 }
 
 .aboutHobbyHeader {
@@ -215,7 +192,7 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 .aboutHobbyHeaderTitle {
 	font-weight: 600;
-	font-size: 24px;
+	font-size: 20px;
 	font-family: Montserrat;
 	color: var(--black);
 }
@@ -240,9 +217,17 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 		width: 770px;
 	}
 
+	.aboutMePresentationTitle {
+		font-size: 40px;
+	}
+
 	.aboutMeSubSection {
 		max-width: 1320px;
 		padding: 0px 50px 0px 50px;
+	}
+
+	.aboutHobbiesTitle {
+		font-size: 30px;
 	}
 
 	.aboutHobbiesHeader {
@@ -253,6 +238,9 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 		gap: 100px;
 	}
 
+	.aboutHobbyHeaderTitle {
+		font-size: 24px;
+	}
 	.aboutHobbySection {
 		max-width: 610px;
 		flex: 1 0 30%;
@@ -265,13 +253,11 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
 	.aboutContainer {
-		padding-top: 100px;
+		padding-top: 50px;
 	}
 
 	.aboutMeContent {
-		gap: 30px;
 		flex-direction: row;
-		align-items: center;
 	}
 
 	.aboutMeIllustration {
@@ -314,14 +300,6 @@ const aboutHobbyHeaderClass = ref('aboutHobbyHeader')
 		height: auto;
 		display: block;
 		margin: 0 auto;
-	}
-
-	.aboutHobbiesList {
-		gap: 50px;
-	}
-
-	.aboutHobbyIllustration {
-		min-width: 350px;
 	}
 }
 </style>

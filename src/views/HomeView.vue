@@ -3,25 +3,6 @@ import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
 import ContactButtonComponent from '../components/ContactButtonComponent.vue'
 
-// Global container
-const homeContainerClass = ref('homeContainer')
-
-// Me
-const homeMeContainerClass = ref('homeMeContainer')
-const homeMeContentClass = ref('homeMeContent')
-const homeMeIllustrationClass = ref('homeMeIllustration')
-const homeMeIllustrationImageClass = ref('homeMeIllustrationImage')
-const homeMePresentationClass = ref('homeMePresentation')
-const homeMePresentationTitleClass = ref('homeMePresenrationTitle')
-const homeMePresentationPrimaryTextClass = ref('homeMePresentationPrimaryText')
-const homeMePresentationSecondaryTextClass = ref('homeMePresentationSecondaryText')
-const homeMeSubSectionClass = ref('homeMeSubSection')
-
-// Projects
-const homeWorkContainerClass = ref('homeWorkContainer')
-const homeWorkHeaderClass = ref('homeWorkHeader')
-const homeWorkTitleClass = ref('homeWorkTitle')
-
 // Variables
 const projectsList = ref<null | HTMLDivElement>(null)
 
@@ -34,31 +15,31 @@ function scrollToProjectsList() {
 </script>
 
 <template>
-	<div :class="homeContainerClass">
-		<div :class="homeMeContainerClass">
-			<div :class="homeMeContentClass">
-				<div :class="homeMeIllustrationClass">
+	<div class="homeContainer">
+		<div class="homeMeContainer">
+			<div class="homeMeContent">
+				<div class="homeMeIllustration">
 					<img
-						:class="homeMeIllustrationImageClass"
+						class="homeMeIllustrationImage"
 						src="../assets/images/ProfilePicture.jpg"
 						alt="SelfPicture"
 					/>
 				</div>
-				<div :class="homeMePresentationClass">
-					<p :class="homeMePresentationTitleClass">Hey there, I'm Nathan &#128075;</p>
+				<div class="homeMePresentation">
+					<p class="homeMePresentationTitle">Hey there, I'm Nathan &#128075;</p>
 					<div class="horizontalSeparator" />
-					<p :class="homeMePresentationPrimaryTextClass">
+					<p class="homeMePresentationPrimaryText">
 						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
 						<span class="highlighted">new discovery</span>!
 					</p>
-					<p :class="homeMePresentationSecondaryTextClass">
+					<p class="homeMePresentationSecondaryText">
 						Currently studying at Epitech and exchange student at Keimyung University in South
 						Korea.
 					</p>
-					<ContactButtonComponent style="margin-top: 50px" />
+					<ContactButtonComponent style="margin-top: 20px" />
 				</div>
 			</div>
-			<div :class="homeMeSubSectionClass">
+			<div class="homeMeSubSection">
 				<IconChevronDown
 					color="var(--independance)"
 					:size="100"
@@ -67,9 +48,9 @@ function scrollToProjectsList() {
 				/>
 			</div>
 		</div>
-		<div :class="homeWorkContainerClass" ref="projectsList" style="height: 1000px">
-			<div :class="homeWorkHeaderClass">
-				<p :class="homeWorkTitleClass">Discover my work</p>
+		<div class="homeWorkContainer" ref="projectsList" style="height: 1000px">
+			<div class="homeWorkHeader">
+				<p class="homeWorkTitle">Discover my work</p>
 			</div>
 		</div>
 	</div>
@@ -81,15 +62,14 @@ function scrollToProjectsList() {
 	justify-content: center;
 	flex-direction: column;
 	width: 100%;
-	gap: 100px;
 }
 
 .homeMeContainer {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 50px;
-	padding: 50px 20px;
+	gap: 10px;
+	padding: 50px 20px 0px 20px;
 }
 
 .homeMeContent {
@@ -102,8 +82,8 @@ function scrollToProjectsList() {
 
 .homeMeIllustration {
 	display: flex;
-	width: 344px;
-	height: 344px;
+	width: 300px;
+	height: 300px;
 }
 
 .homeMeIllustrationImage {
@@ -118,22 +98,22 @@ function scrollToProjectsList() {
 	gap: 20px;
 }
 
-.homeMePresenrationTitle {
+.homeMePresentationTitle {
 	font-weight: 600;
-	font-size: 40px;
+	font-size: 26px;
 	color: black;
 	font-family: Montserrat;
 }
 
 .homeMePresentationPrimaryText {
-	font-size: 24px;
+	font-size: 18px;
 	line-height: 28px;
 	color: black;
 	font-family: Montserrat;
 }
 
 .homeMePresentationSecondaryText {
-	font-size: 16px;
+	font-size: 14px;
 	color: black;
 	font-family: Montserrat;
 }
@@ -146,7 +126,7 @@ function scrollToProjectsList() {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	padding: 50px 20px;
+	padding: 0px 20px 50px 20px;
 	gap: 70px;
 }
 
@@ -158,16 +138,12 @@ function scrollToProjectsList() {
 
 .homeWorkTitle {
 	font-weight: 500;
-	font-size: 64px;
+	font-size: 32px;
 	font-family: Momcake;
 	color: var(--black);
 }
 
 @media (min-width: 1401px) {
-	.homeMeContainer {
-		height: 100vh;
-	}
-
 	.homeMeContent {
 		gap: 150px;
 		padding-top: 100px;
@@ -180,32 +156,44 @@ function scrollToProjectsList() {
 		height: 550px;
 	}
 
+	.homeMePresentationTitle {
+		font-size: 40px;
+	}
+
+	.homeMePresentationPrimaryText {
+		font-size: 24px;
+		line-height: 32px;
+	}
+
+	.homeMePresentationSecondaryText {
+		font-size: 16px;
+	}
+
 	.homeMePresentation {
 		width: 620px;
 	}
 
 	.homeMeSubSection {
 		max-width: 1320px;
-		padding: 0px 50px;
 	}
 
 	.homeWorkContainer {
-		padding: 100px 0px;
+		padding-top: 50px;
+	}
+
+	.homeWorkTitle {
+		font-size: 40px;
 	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
-	.homeMeContainer {
-		height: 100vh;
-	}
 	.homeMeContent {
-		padding: 100px 0px;
 		flex-direction: row-reverse;
 	}
 
 	.homeMeIllustration {
-		width: 350px;
-		height: 350px;
+		width: 320px;
+		height: 320px;
 	}
 
 	.homeMePresentation {
@@ -214,11 +202,11 @@ function scrollToProjectsList() {
 
 	.homeMeSubSection {
 		max-width: 749px;
-		padding: 0px 50px;
+		padding: 50px 50px;
 	}
 
 	.homeWorkContainer {
-		padding: 100px 0px;
+		padding-top: 50px;
 	}
 
 	.homeWorkHeader {
