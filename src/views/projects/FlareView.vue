@@ -1,56 +1,14 @@
-<script setup lang="ts">
-import { ref } from 'vue'
-import { IconChevronDown } from '@tabler/icons-vue'
-
-// Variables
-const projectsList = ref<null | HTMLDivElement>(null)
-
-// Methods
-function scrollToProjectsList() {
-	if (projectsList.value != null) {
-		projectsList.value.scrollIntoView({ behavior: 'smooth' })
-	}
-}
-</script>
+<script setup lang="ts"></script>
 
 <template>
 	<div class="homeContainer">
 		<div class="homeMeContainer">
 			<div class="homeMeContent">
-				<div class="homeMeIllustration">
-					<img
-						class="homeMeIllustrationImage"
-						src="../assets/images/ProfilePicture.jpg"
-						alt="SelfPicture"
-					/>
-				</div>
 				<div class="homeMePresentation">
 					<p class="homeMePresentationTitle">FLAAAAAAAAAAAAARE</p>
 					<div class="horizontalSeparator" />
-					<p class="homeMePresentationPrimaryText">
-						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
-						<span class="highlighted">new discovery</span>!
-					</p>
-					<p class="homeMePresentationSecondaryText">
-						Currently studying at Epitech and exchange student at Keimyung University in South
-						Korea.
-					</p>
 				</div>
 			</div>
-			<div class="homeMeSubSection">
-				<IconChevronDown
-					color="var(--independance)"
-					:size="100"
-					stroke-width="0.5"
-					@click="scrollToProjectsList"
-				/>
-			</div>
-		</div>
-		<div class="homeWorkContainer" ref="projectsList" style="height: 1000px">
-			<div class="homeWorkHeader">
-				<p class="homeWorkTitle">Discover my work</p>
-			</div>
-			<div class="homeWorkProjectsContainer"></div>
 		</div>
 	</div>
 </template>
@@ -130,6 +88,7 @@ function scrollToProjectsList() {
 	flex-direction: column;
 	align-items: center;
 	gap: 10px;
+
 	.homeMeContainer {
 		display: flex;
 		flex-direction: column;

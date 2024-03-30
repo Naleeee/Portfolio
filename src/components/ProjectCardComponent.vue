@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, defineProps } from 'vue'
 import { useRouter } from 'vue-router'
+import type { Router } from 'vue-router'
 
 // Component props
 interface ImageComponentProps {
@@ -14,14 +15,14 @@ interface ImageComponentProps {
 defineProps<ImageComponentProps>()
 
 // Get the router element on load
-let router
+let router: Router
 
 onMounted(() => {
 	router = useRouter()
 })
 
 // Go to project page handler
-const redirectToProjectPage = (projectPage) => {
+const redirectToProjectPage = (projectPage: string) => {
 	if (router) {
 		switch (projectPage) {
 			case 'flare':
