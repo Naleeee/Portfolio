@@ -15,7 +15,10 @@ const router = createRouter({
       name: 'about',
       component: AboutView
     }
-  ]
+  ],
+  scrollBehavior() {
+    return { top: 0, left: 0 }
+  }
 })
 
 export default router
