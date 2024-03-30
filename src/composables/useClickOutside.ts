@@ -1,8 +1,11 @@
-import { onMounted, onBeforeUnmount } from 'vue'
+import { Ref, onMounted, onBeforeUnmount } from 'vue'
 
-export default function useClickOutside(component, callback, excludeComponent) {
-  // fail early if any of the required params is missing
-  if (!component) {
+export default function useClickOutside(
+  component: Ref<HTMLElement | null>,
+  callback: () => void,
+  excludeComponent: Ref<HTMLElement | null>
+): void {
+  // fail early if any of the required params is missing if (!component) {
     throw new Error('A target component has to be provided.')
   }
 
