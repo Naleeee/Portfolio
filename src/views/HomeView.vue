@@ -34,53 +34,53 @@ function scrollToProjectsList() {
 </script>
 
 <template>
-	<main>
-		<div :class="homeContainerClass">
-			<div :class="homeMeContainerClass">
-				<div :class="homeMeContentClass">
-					<div :class="homeMeIllustrationClass">
-						<img
-							:class="homeMeIllustrationImageClass"
-							src="../assets/images/ProfilePicture.jpg"
-							alt="SelfPicture"
-						/>
-					</div>
-					<div :class="homeMePresentationClass">
-						<p :class="homeMePresentationTitleClass">Hey there, I'm Nathan &#128075;</p>
-						<div class="horizontalSeparator" />
-						<p :class="homeMePresentationPrimaryTextClass">
-							I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
-							a <span class="highlighted">new discovery</span>!
-						</p>
-						<p :class="homeMePresentationSecondaryTextClass">
-							Currently studying at Epitech and exchange student at Keimyung University in South
-							Korea.
-						</p>
-						<ContactButtonComponent style="margin-top: 50px" />
-					</div>
-				</div>
-				<div :class="homeMeSubSectionClass">
-					<IconChevronDown
-						color="var(--independance)"
-						:size="100"
-						stroke-width="0.5"
-						@click="scrollToProjectsList"
+	<div :class="homeContainerClass">
+		<div :class="homeMeContainerClass">
+			<div :class="homeMeContentClass">
+				<div :class="homeMeIllustrationClass">
+					<img
+						:class="homeMeIllustrationImageClass"
+						src="../assets/images/ProfilePicture.jpg"
+						alt="SelfPicture"
 					/>
 				</div>
-			</div>
-			<div :class="homeWorkContainerClass" ref="projectsList" style="height: 1000px">
-				<div :class="homeWorkHeaderClass">
-					<p :class="homeWorkTitleClass">Discover my work</p>
+				<div :class="homeMePresentationClass">
+					<p :class="homeMePresentationTitleClass">Hey there, I'm Nathan &#128075;</p>
+					<div class="horizontalSeparator" />
+					<p :class="homeMePresentationPrimaryTextClass">
+						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
+						<span class="highlighted">new discovery</span>!
+					</p>
+					<p :class="homeMePresentationSecondaryTextClass">
+						Currently studying at Epitech and exchange student at Keimyung University in South
+						Korea.
+					</p>
+					<ContactButtonComponent style="margin-top: 50px" />
 				</div>
 			</div>
+			<div :class="homeMeSubSectionClass">
+				<IconChevronDown
+					color="var(--independance)"
+					:size="100"
+					stroke-width="0.5"
+					@click="scrollToProjectsList"
+				/>
+			</div>
 		</div>
-	</main>
+		<div :class="homeWorkContainerClass" ref="projectsList" style="height: 1000px">
+			<div :class="homeWorkHeaderClass">
+				<p :class="homeWorkTitleClass">Discover my work</p>
+			</div>
+		</div>
+	</div>
 </template>
 
 <style>
 .homeContainer {
 	display: flex;
+	justify-content: center;
 	flex-direction: column;
+	width: 100%;
 	gap: 100px;
 }
 
