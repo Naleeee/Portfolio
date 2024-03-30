@@ -24,7 +24,10 @@ function OpenDefaultMailApp() {
 		<div class="footerLinksContainer">
 			<router-link to="/" class="footerLink">Home</router-link>
 			<router-link to="/about" class="footerLink">About</router-link>
-			<a href="../../public/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE" class="footerLink"
+			<a
+				href="../../public/Files/CV_Nathan_Lemale.pdf"
+				download="CV Nathan LEMALE"
+				class="footerLink"
 				>Resume</a
 			>
 			<a href="#" @click="OpenDefaultMailApp" class="footerLink">Contact me</a>

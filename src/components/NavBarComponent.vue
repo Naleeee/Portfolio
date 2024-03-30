@@ -30,7 +30,10 @@ function OpenDefaultMailApp() {
 			<div class="headerLinksContainer">
 				<router-link to="/" class="headerLink">Home</router-link>
 				<router-link to="/about" class="headerLink">About</router-link>
-				<a href="../../public/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE" class="headerLink"
+				<a
+					href="../../public/Files/CV_Nathan_Lemale.pdf"
+					download="CV Nathan LEMALE"
+					class="headerLink"
 					>Resume</a
 				>
 				<ContactButtonComponent />
@@ -51,7 +54,7 @@ function OpenDefaultMailApp() {
 						<router-link to="/" class="headerLink">Home</router-link>
 						<router-link to="/about" class="headerLink">About</router-link>
 						<a
-							href="../../public/CV_Nathan_Lemale.pdf"
+							href="../../public/Files/CV_Nathan_Lemale.pdf"
 							download="CV Nathan LEMALE"
 							class="headerLink"
 							>Resume</a
