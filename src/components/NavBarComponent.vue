@@ -6,7 +6,6 @@ import { ref } from 'vue'
 const isActive = ref(false)
 const componentRef = ref()
 const excludeRef = ref()
-const isOpen = ref(true)
 
 useClickOutside(
 	componentRef,

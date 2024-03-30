@@ -1,4 +1,5 @@
-import { Ref, onMounted, onBeforeUnmount } from 'vue'
+import type { Ref } from 'vue'
+import { onMounted, onBeforeUnmount } from 'vue'
 
 export default function useClickOutside(
   component: Ref<HTMLElement | null>,
@@ -15,11 +16,13 @@ export default function useClickOutside(
   }
 
   const listener = (event: MouseEvent) => {
+    const target = event.target as HTMLElement
+
     if (
-      event.target === component.value ||
-      (event.composedPath && event.composedPath().includes(component.value)) ||
-      event.target === excludeComponent.value ||
-      (event.composedPath && event.composedPath().includes(excludeComponent.value))
+      target === component.value ||
+      (event.composedPath && event.composedPath().includes(component.value as EventTarget)) ||
+      target === excludeComponent.value ||
+      (event.composedPath && event.composedPath().includes(excludeComponent.value as EventTarget))
     ) {
       return
     }
