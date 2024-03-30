@@ -5,15 +5,14 @@ function OpenDefaultMailApp() {
 </script>
 
 <template>
-	<button v-on:click="OpenDefaultMailApp" class="full-rounded">
-		<span>Button text</span>
+	<button v-on:click="OpenDefaultMailApp" class="contactButtonContainer full-rounded">
+		<span>Contact me</span>
 		<div class="border full-rounded"></div>
 	</button>
 </template>
 
 <style>
-button {
-	font-size: 16px;
+.contactButtonContainer {
 	position: relative;
 	width: 200px;
 	padding: 0.8em 1.9em 0.8em 1.9em;
@@ -23,19 +22,19 @@ button {
 	box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
 }
 
-button:active {
+.contactButtonContainer:active {
 	transform: scale(0.95);
 }
 
-button span {
-	color: #464646;
+.contactButtonContainer span {
+	color: var(--white);
 	font-family: 'Montserrat';
 	font-weight: 600;
 	font-size: 20px;
 	text-transform: capitalize;
 }
 
-button .border {
+.contactButtonContainer .border {
 	position: absolute;
 	border: 0.2em solid var(--very-light-tangelo);
 	transition: all 0.3s 0.08s linear;
@@ -46,7 +45,7 @@ button .border {
 	transform: translate(-50%, -50%);
 }
 
-button:hover .border {
+.contactButtonContainer:hover .border {
 	display: block;
 	width: 108%;
 	height: 125%;
@@ -54,5 +53,21 @@ button:hover .border {
 
 .full-rounded {
 	border-radius: 2em;
+}
+
+@media (min-width: 1401px) {
+}
+
+@media screen and (min-width: 769px) and (max-width: 1400px) {
+	.contactButtonContainer {
+		width: 140px;
+	}
+
+	.contactButtonContainer span {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 768px) {
 }
 </style>
