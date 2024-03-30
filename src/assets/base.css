@@ -14,11 +14,11 @@
   --area-primary: #8860d0;
   --area-secondary: #bee9ff;
 
-  --bomberman-primary: #b09378;
-  --bomberman-secondary: #efeae3;
-
   --dotfiles-primary: #3cac92;
   --dotfiles-secondary: #b6f4e6;
+
+  --bomberman-primary: #b09378;
+  --bomberman-secondary: #efeae3;
 }
 
 @media (prefers-color-scheme: dark) {

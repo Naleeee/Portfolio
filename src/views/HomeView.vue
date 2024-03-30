@@ -49,29 +49,61 @@ function scrollToProjectsList() {
 				/>
 			</div>
 		</div>
-		<div class="homeWorkContainer" ref="projectsList" style="height: 1000px">
+		<div class="homeWorkContainer" ref="projectsList">
 			<div class="homeWorkHeader">
 				<p class="homeWorkTitle">Discover my work</p>
 			</div>
 			<div class="homeWorkProjectsContainer">
 				<ProjectCard
-					class="flareProjectCard"
-					:title="'Flare'"
-					:description="'2D Platformer Video Game'"
-					:projectPage="'flare'"
-					:imagePath="'ProfilePicture'"
-					:imageAlt="'Flare Project'"
+					class="medaliProjectCard"
+					:title="'Medali'"
+					:description="'Hospital bed management software'"
+					:projectPage="'medali'"
+					:imagePath="'MedaliLogo'"
+					:imageAlt="'Medali project card'"
 				/>
+				<div class="homeWorkDoubleProjectContainer">
+					<ProjectCard
+						class="flareProjectCard"
+						:title="'Flare'"
+						:description="'2D Platformer Video Game'"
+						:projectPage="'flare'"
+						:imagePath="'FlareLogo'"
+						:imageAlt="'Flare project card'"
+					/>
+					<ProjectCard
+						class="area21ProjectCard"
+						:title="'Area 21'"
+						:description="'IFTTT like web page and mobile app'"
+						:projectPage="'area21'"
+						:imagePath="'Area21Logo'"
+						:imageAlt="'Area 21 project card'"
+					/>
+				</div>
+				<div class="homeWorkDoubleProjectContainer">
+					<ProjectCard
+						class="dotfilesProjectCard"
+						:title="'Dotfiles'"
+						:description="'Personal work configuration'"
+						:projectPage="'dotfiles'"
+						:imagePath="'FlareLogo'"
+						:imageAlt="'Dotfiles project card'"
+					/>
+					<ProjectCard
+						class="bombermanProjectCard"
+						:title="'Bomberman'"
+						:description="'3D video game + game engine'"
+						:projectPage="'bomberman'"
+						:imagePath="'BombermanLogo'"
+						:imageAlt="'Bomberman Project'"
+					/>
+				</div>
 			</div>
 		</div>
 	</div>
 </template>
 
 <style>
-.flareProjectCard {
-	--primary-color: var(--flare-primary);
-}
-
 .homeContainer {
 	display: flex;
 	justify-content: center;
@@ -175,7 +207,37 @@ function scrollToProjectsList() {
 }
 
 .homeWorkProjectsContainer {
+	display: flex;
+	flex-direction: column;
 	max-width: 344px;
+	gap: 70px;
+}
+
+.homeWorkDoubleProjectContainer {
+	display: flex;
+	flex-direction: column;
+	max-width: 344px;
+	gap: 70px;
+}
+
+.medaliProjectCard {
+	--primary-color: var(--medali-secondary);
+}
+
+.flareProjectCard {
+	--primary-color: var(--flare-primary);
+}
+
+.area21ProjectCard {
+	--primary-color: var(--area-secondary);
+}
+
+.dotfilesProjectCard {
+	--primary-color: var(--dotfiles-secondary);
+}
+
+.bombermanProjectCard {
+	--primary-color: var(--bomberman-secondary);
 }
 
 @media (min-width: 1401px) {
@@ -223,6 +285,16 @@ function scrollToProjectsList() {
 	.homeWorkHeader {
 		max-width: 1320px;
 	}
+
+	.homeWorkProjectsContainer {
+		max-width: 1320px;
+	}
+
+	.homeWorkDoubleProjectContainer {
+		flex-direction: row;
+		max-width: 1320px;
+		gap: 70px;
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
@@ -250,6 +322,16 @@ function scrollToProjectsList() {
 
 	.homeWorkHeader {
 		max-width: 749px;
+	}
+
+	.homeWorkProjectsContainer {
+		max-width: 749px;
+	}
+
+	.homeWorkDoubleProjectContainer {
+		flex-direction: row;
+		max-width: 749px;
+		gap: 70px;
 	}
 }
 

@@ -1,7 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
+import MedaliView from '../views/projects/MedaliView.vue'
 import FlareView from '../views/projects/FlareView.vue'
+import Area21View from '../views/projects/Area21View.vue'
+import DotfilesView from '../views/projects/DotfilesView.vue'
+import BombermanView from '../views/projects/BombermanView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -17,9 +21,29 @@ const router = createRouter({
       component: AboutView
     },
     {
+      path: '/medali',
+      name: 'medali',
+      component: MedaliView
+    },
+    {
       path: '/flare',
       name: 'flare',
       component: FlareView
+    },
+    {
+      path: '/area21',
+      name: 'area21',
+      component: Area21View
+    },
+    {
+      path: '/dotfiles',
+      name: 'dotfiles',
+      component: DotfilesView
+    },
+    {
+      path: '/bomberman',
+      name: 'bomberma',
+      component: BombermanView
     }
   ],
   scrollBehavior() {
