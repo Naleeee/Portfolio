@@ -25,11 +25,20 @@ onMounted(() => {
 const redirectToProjectPage = (projectPage: string) => {
 	if (router) {
 		switch (projectPage) {
+			case 'medali':
+				router.push('/medali')
+				break
 			case 'flare':
 				router.push('/flare')
 				break
-			case 'about':
-				router.push({ name: 'about' })
+			case 'area21':
+				router.push('/area21')
+				break
+			case 'dotfiles':
+				router.push('/dotfiles')
+				break
+			case 'bomberman':
+				router.push('/bomberman')
 				break
 			default:
 				console.error('Invalid projectPage parameter', projectPage)
@@ -44,7 +53,11 @@ const redirectToProjectPage = (projectPage: string) => {
 <template>
 	<div class="projectContainer" @click="redirectToProjectPage(projectPage)">
 		<div class="projectIllustrationContainer">
-			<img class="projectIllustrationImage" :src="`/${imagePath}.jpg`" :alt="`${imageAlt}`" />
+			<img
+				class="projectIllustrationImage"
+				:src="`/Projects/${imagePath}.png`"
+				:alt="`${imageAlt}`"
+			/>
 		</div>
 		<div class="projectDetails">
 			<p class="projectTitle">{{ title }}</p>
@@ -59,28 +72,30 @@ const redirectToProjectPage = (projectPage: string) => {
 	flex-direction: column;
 	height: 500px;
 	justify-content: center;
-	gap: 20px;
+	width: 100%;
 }
 
 .projectIllustrationContainer {
 	display: flex;
 	background-color: var(--primary-color);
 	justify-content: center;
-	height: 384px;
+	height: 412px;
 	border-radius: 20px;
 	padding: 80px;
 }
 
 .projectIllustrationImage {
+	width: 100%;
+	height: 100%;
 	object-fit: contain;
-	height: 224px;
+	height: 252px;
 }
 
 .projectDetails {
 	display: flex;
 	flex-direction: column-reverse;
 	justify-content: flex-end;
-	height: 96px;
+	height: 88px;
 	padding: 0px 20px;
 }
 
@@ -93,54 +108,28 @@ const redirectToProjectPage = (projectPage: string) => {
 
 .projectDescription {
 	flex-grow: 1;
-	font-size: 25px;
+	font-size: 20px;
 	font-family: Momcake;
 	color: var(--independance);
 }
 
 @media (min-width: 1401px) {
 	.projectIllustrationContainer {
-		height: 440px;
+		height: 416px;
 	}
 
 	.projectIllustrationImage {
-		height: 280px;
+		height: 256px;
 	}
 
 	.projectDetails {
-		height: 66px;
-		flex-direction: column;
+		height: 64px;
+		flex-direction: row;
 		align-items: center;
 	}
 
 	.projectTitle {
-		font-size: 38px;
-		font-family: Momcake;
-	}
-
-	.projectDescription {
-		text-align: end;
-		font-size: 32px;
-	}
-}
-
-@media screen and (min-width: 769px) and (max-width: 1400px) {
-	.projectIllustrationContainer {
-		height: 440px;
-	}
-
-	.projectIllustrationImage {
-		height: 280px;
-	}
-
-	.projectDetails {
-		height: 66px;
-		flex-direction: column;
-		align-items: center;
-	}
-
-	.projectTitle {
-		font-size: 38px;
+		font-size: 40px;
 		font-family: Momcake;
 	}
 
