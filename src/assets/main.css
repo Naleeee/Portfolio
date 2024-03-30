@@ -27,7 +27,11 @@ span.highlighted {
 }
 
 p.sectionText {
-  font-size: 18px;
-  line-height: 28px;
   font-family: Montserrat;
+  font-size: 14px;
+
+  @media (min-width: 1401px) {
+    font-size: 18px;
+    line-height: 28px;
+  }
 }
