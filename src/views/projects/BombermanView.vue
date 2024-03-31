@@ -392,4 +392,3 @@ function scrollToContent() {
 	}
 }
 </style>
-/style>
