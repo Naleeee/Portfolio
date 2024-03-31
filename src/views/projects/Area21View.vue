@@ -71,7 +71,11 @@ function scrollToContent() {
 					</p>
 				</div>
 				<div class="area21ContentIllustrationContainer">
-					<img src="/Projects/Area21Logo.png" alt="Area 21 home illustration" />
+					<img
+						src="/Projects/Area21Logo.png"
+						alt="Area 21 home illustration"
+						style="max-width: 200px"
+					/>
 				</div>
 			</div>
 			<div class="area21ContentSectionContainer">
@@ -101,7 +105,7 @@ function scrollToContent() {
 				</div>
 			</div>
 			<div class="area21ContentIllustrationContainer">
-				<img src="/LoremImage.png" alt="Area 21 home illustration" />
+				<img src="/Projects/Area21/WebPreview.png" alt="Area 21 home illustration" />
 			</div>
 		</div>
 	</div>
@@ -207,8 +211,9 @@ function scrollToContent() {
 }
 
 .area21ContentIllustrationContainer {
-	display: inline-block;
-	width: fit-content;
+	display: flex;
+	width: 100%;
+	justify-content: center;
 	img {
 		max-width: 100%;
 		height: auto;
@@ -221,6 +226,12 @@ function scrollToContent() {
 	gap: 20px;
 	padding: 0px 20px;
 	width: 100%;
+}
+
+.area21ContentReverseContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 50px;
 }
 
 .area21ContentSectionHeaderContainer {
@@ -352,6 +363,10 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
+	.area21ContentIllustrationContainer {
+		width: 1320px;
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
@@ -360,6 +375,10 @@ function scrollToContent() {
 	}
 
 	.area21ContentSectionContainer {
+		width: 729px;
+	}
+
+	.area21ContentReverseContainer {
 		width: 729px;
 	}
 
@@ -373,6 +392,7 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
 	.area21ContentIllustrationContainer {
 		width: 729px;
 	}

@@ -20,11 +20,7 @@ function scrollToProjectsList() {
 		<div class="homeMeContainer">
 			<div class="homeMeContent">
 				<div class="homeMeIllustration">
-					<img
-						class="homeMeIllustrationImage"
-						src="../assets/images/ProfilePicture.jpg"
-						alt="SelfPicture"
-					/>
+					<img class="homeMeIllustrationImage" src="/ProfilePicture.jpg" alt="SelfPicture" />
 				</div>
 				<div class="homeMePresentation">
 					<p class="homeMePresentationTitle">Hey there, I'm Nathan &#128075;</p>
