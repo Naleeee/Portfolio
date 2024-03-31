@@ -396,4 +396,3 @@ function scrollToContent() {
 	}
 }
 </style>
-/style>
