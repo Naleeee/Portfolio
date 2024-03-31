@@ -1,213 +1,395 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { ref } from 'vue'
+import { IconUser, IconClock, IconCode, IconChevronDown } from '@tabler/icons-vue'
+import ButtonComponent from '../../components/ButtonComponent.vue'
+
+// Variables
+const content = ref<null | HTMLDivElement>(null)
+
+// Methods
+function scrollToContent() {
+	if (content.value != null) {
+		content.value.scrollIntoView({ behavior: 'smooth' })
+	}
+}
+</script>
 
 <template>
-	<div class="homeContainer">
-		<div class="homeMeContainer">
-			<div class="homeMeContent">
-				<div class="homeMePresentation">
-					<p class="homeMePresentationTitle">Bomberman</p>
-					<div class="horizontalSeparator" />
+	<div class="bombermanContainer">
+		<div class="bombermanHomeContainer">
+			<div class="bombermanHomeContent">
+				<div class="bombermanHomePresentation">
+					<div class="bombermanHomePresentationTitleContainer">
+						<p class="bombermanHomePresentationTitle">Bomberman</p>
+						<p class="bombermanHomePresentationSecondaryText">
+							3D game created with self developed game engine
+						</p>
+					</div>
+					<div class="bombermanHomeSummaryContainer">
+						<div class="bombermanHomeSummaryPoint">
+							<IconUser color="var(--black)" :size="40" stroke-width="1" />
+							<p>Game Engine Developer, Game Developer</p>
+						</div>
+						<div class="bombermanHomeSummaryPoint">
+							<IconClock color="var(--black)" :size="40" stroke-width="1" />
+							<p>4 weeks</p>
+						</div>
+						<div class="bombermanHomeSummaryPoint">
+							<IconCode color="var(--black)" :size="40" stroke-width="1" />
+							<p>C++, Raylib, Blender</p>
+						</div>
+					</div>
+					<ButtonComponent
+						style="margin-top: 20px"
+						:text="'Discover project'"
+						:link="'https://github.com/Naleeee/Bomberman'"
+					/>
 				</div>
+				<div class="bombermanHomeIllustration">
+					<img src="/LoremImage.png" alt="Bomberman home illustration" />
+				</div>
+			</div>
+			<div class="bombermanHomeSubSection">
+				<IconChevronDown
+					color="var(--independance)"
+					:size="100"
+					stroke-width="0.5"
+					@click="scrollToContent"
+				/>
+			</div>
+		</div>
+		<div class="bombermanContentContainer" ref="content">
+			<div class="bombermanContentSectionContainer">
+				<div class="bombermanContentSectionTextContainer">
+					<div class="bombermanContentSectionHeaderContainer">
+						<p>Project details</p>
+					</div>
+					<p class="sectionText">
+						Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group
+						of 6, we created a game engine based on an ECSE style. This game engine is built using
+						the Raylib graphic library. With this game engine, we needed to create a 3D game in the
+						style of a bomberman.
+					</p>
+				</div>
+				<div class="bombermanContentIllustrationContainer">
+					<img src="/Projects/BombermanLogo.png" alt="Bomberman home illustration" />
+				</div>
+			</div>
+			<div class="bombermanContentSectionContainer">
+				<div class="bombermanContentSectionTextContainer">
+					<div class="bombermanContentSectionHeaderContainer">
+						<p>Game Design</p>
+					</div>
+					<div class="bombermanContentSectionQuoteContainer">
+						<div class="verticalSeparator" />
+						<p class="quoteText">
+							The game takes place in a child’s room where everything is modelized in 3D. The camera
+							only move between different elements to display the different menus and the game
+							scene.
+						</p>
+					</div>
+					<p class="sectionText"></p>
+					<div class="bombermanContentSectionIllustrationSubContainer">
+						<p class="sectionText">
+							Either in solo or multiplayer game, the goal is to drop bombs on the playground to
+							kill every enemies and be the last player alive. By breaking walls, players can obtain
+							power-ups such as increased speed, more range or more bombs.
+						</p>
+					</div>
+				</div>
+				<div class="bombermanContentIllustrationContainer">
+					<img src="/LoremImage.png" alt="Bomberman home illustration" />
+				</div>
+			</div>
+			<div class="bombermanContentIllustrationContainer">
+				<img src="/LoremImage.png" alt="Bomberman home illustration" />
 			</div>
 		</div>
 	</div>
 </template>
 
 <style>
-.flareProjectCard {
-	--primary-color: var(--flare-primary);
-}
-
-.homeContainer {
+.bombermanContainer {
 	display: flex;
 	justify-content: center;
 	flex-direction: column;
 	width: 100%;
 }
 
-.homeMeContainer {
+.bombermanHomeContainer {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 10px;
-	padding: 50px 20px 0px 20px;
+	padding: 20px 20px 0px 20px;
+	background-color: var(--dark-white);
 }
 
-.homeMeContent {
+.bombermanHomeContent {
 	display: flex;
 	gap: 30px;
 	flex-direction: column;
 	align-items: center;
 	flex-grow: 1;
+	width: 100%;
 }
 
-.homeMeIllustration {
+.bombermanHomeIllustration {
 	display: flex;
-	width: 300px;
-	height: 300px;
+	width: 100%;
+
+	img {
+		border-radius: 20px;
+		object-fit: cover;
+		width: 100%;
+		height: 100%;
+	}
 }
 
-.homeMeIllustrationImage {
-	border-radius: 10%;
-	object-fit: cover;
-}
-
-.homeMePresentation {
+.bombermanHomePresentation {
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-start;
 	gap: 20px;
-}
-
-.homeMePresentationTitle {
-	font-weight: 600;
-	font-size: 26px;
-	color: black;
-	font-family: Montserrat;
-}
-
-.homeMePresentationPrimaryText {
-	font-size: 18px;
-	line-height: 28px;
-	color: black;
-	font-family: Montserrat;
-}
-
-.homeMePresentationSecondaryText {
-	font-size: 14px;
-	color: black;
-	font-family: Montserrat;
-}
-
-.homeMeSubSection {
-	display: flex;
-}
-
-.homeMeContainer {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 10px;
-
-	.homeMeContainer {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		gap: 10px;
-		padding: 50px 20px 0px 20px;
-	}
-
-	padding: 50px 20px 0px 20px;
-}
-
-.homeWorkContainer {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	padding: 0px 20px 50px 20px;
-	gap: 70px;
-}
-
-.homeWorkHeader {
-	display: flex;
-	flex-direction: column;
+	padding: 0px 20px;
 	width: 100%;
 }
 
-.homeWorkTitle {
-	font-weight: 500;
-	font-size: 32px;
-	font-family: Momcake;
-	color: var(--black);
+.bombermanHomePresentationTitleContainer {
+	display: flex;
+	flex-direction: column;
 }
 
-.homeWorkProjectsContainer {
-	width: 1320px;
+.bombermanHomePresentationTitle {
+	font-weight: 800;
+	font-size: 26px;
+	color: var(--independance);
+	font-family: Montserrat;
+	text-transform: uppercase;
+}
+
+.bombermanHomePresentationSecondaryText {
+	font-size: 12px;
+	color: var(--independance);
+	font-family: Montserrat;
+}
+
+.bombermanHomeSummaryContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.bombermanHomeSummaryPoint {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+
+	p {
+		font-weight: 500;
+		font-size: 14px;
+		color: var(--black);
+		font-family: Montserrat;
+	}
+}
+
+.bombermanHomeSubSection {
+	display: flex;
+}
+
+.bombermanContentContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px;
+	gap: 70px;
+	width: 100%;
+}
+
+.bombermanContentIllustrationContainer {
+	display: inline-block;
+	width: fit-content;
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+}
+
+.bombermanContentSectionContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 0px 20px;
+	width: 100%;
+}
+
+.bombermanContentSectionHeaderContainer {
+	p {
+		font-weight: 900;
+		font-size: 26px;
+		font-family: Montserrat;
+		color: var(--independance);
+		text-transform: uppercase;
+	}
+}
+
+.bombermanContentSectionIllustrationSubContainer {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	align-items: center;
+}
+
+.bombermanContentSectionQuoteContainer {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+
+.bombermanContentSectionIllustrationSubImageContainer {
+	display: flex;
+	width: 100px;
+	height: 100px;
+}
+
+.bombermanContentTrailer {
+	display: flex;
+	width: 100%;
+	height: 200px;
+
+	iframe {
+		width: 100%;
+		height: 100%;
+	}
+}
+
+.bombermanContentSectionTextContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	width: 100%;
 }
 
 @media (min-width: 1401px) {
-	.homeMeContent {
-		gap: 150px;
-		padding-top: 100px;
+	.bombermanHomeContainer {
+		height: calc(100vh - 80px);
+		padding: 50px 0px 0px 0px;
+	}
+
+	.bombermanHomeContent {
+		gap: 100px;
 		flex-direction: row-reverse;
-		align-items: flex-start;
+		align-items: center;
+		justify-content: center;
+		flex-grow: 1;
 	}
 
-	.homeMeIllustration {
-		width: 550px;
-		height: 550px;
+	.bombermanHomeIllustration {
+		width: 800px;
+		height: 500px;
 	}
 
-	.homeMePresentationTitle {
+	.bombermanHomePresentation {
+		width: 420px;
+		padding: 0px 0px;
+	}
+
+	.bombermanHomePresentationTitle {
 		font-size: 40px;
 	}
 
-	.homeMePresentationPrimaryText {
-		font-size: 24px;
-		line-height: 32px;
+	.bombermanHomeSummaryPoint {
+		p {
+			font-size: 16px;
+		}
 	}
 
-	.homeMePresentationSecondaryText {
+	.bombermanHomePresentationSecondaryText {
 		font-size: 16px;
 	}
 
-	.homeMePresentation {
+	.bombermanHomeSubSection {
+		max-width: 1320px;
+	}
+
+	.bombermanContentContainer {
+		padding: 50px 0px 50px 0px;
+	}
+
+	.bombermanContentReverseContainer {
+		display: flex;
+		align-items: center;
+		gap: 50px;
+		flex-direction: row-reverse;
+		width: 1320px;
+	}
+
+	.bombermanContentSectionContainer {
+		width: 1320px;
+		flex-direction: row;
+		align-items: center;
+		gap: 50px;
+	}
+
+	.bombermanContentSectionTextContainer {
+		min-width: 620px;
+	}
+
+	.bombermanContentSectionHeaderContainer {
 		width: 620px;
+		p {
+			font-size: 36px;
+		}
 	}
 
-	.homeMeSubSection {
-		max-width: 1320px;
-	}
+	.bombermanContentTrailer {
+		display: flex;
+		width: 1320px;
+		height: 690px;
 
-	.homeWorkContainer {
-		padding-top: 50px;
-	}
-
-	.homeWorkTitle {
-		font-size: 40px;
-	}
-
-	.homeWorkHeader {
-		max-width: 1320px;
+		iframe {
+			width: 100%;
+			height: 100%;
+		}
 	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
-	.homeMeContent {
-		flex-direction: row-reverse;
+	.bombermanHomeContent {
+		width: 729px;
 	}
 
-	.homeMeIllustration {
-		width: 320px;
-		height: 320px;
+	.bombermanContentSectionContainer {
+		width: 729px;
 	}
 
-	.homeMePresentation {
-		max-width: 368px;
-	}
+	.bombermanContentTrailer {
+		display: flex;
+		width: 729px;
+		height: 380px;
 
-	.homeMeSubSection {
-		max-width: 749px;
-		padding: 50px 50px;
+		iframe {
+			width: 100%;
+			height: 100%;
+		}
 	}
-
-	.homeWorkContainer {
-		padding-top: 50px;
-	}
-
-	.homeWorkHeader {
-		max-width: 749px;
+	.bombermanContentIllustrationContainer {
+		width: 729px;
 	}
 }
 
 @media (max-width: 768px) {
-	.homeMeIllustrationImage {
-		object-fit: cover;
-		min-width: 100px;
-		width: 100%;
-		height: auto;
-		display: block;
-		margin: 0 auto;
+	.bombermanHomeIllustration {
+		img {
+			object-fit: cover;
+			min-width: 100px;
+			width: 100%;
+			height: auto;
+			display: block;
+			margin: 0 auto;
+		}
 	}
 }
 </style>
+/style>
