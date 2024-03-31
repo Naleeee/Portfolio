@@ -17,6 +17,11 @@ div.horizontalSeparator {
   background-color: var(--black);
 }
 
+div.verticalSeparator {
+  min-width: 2px;
+  background-color: var(--very-light-tangelo);
+}
+
 p.default {
   color: var(--black);
 }
@@ -29,6 +34,16 @@ span.highlighted {
 p.sectionText {
   font-family: Montserrat;
   font-size: 14px;
+
+  @media (min-width: 1401px) {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+p.quoteText {
+  font-family: Montserrat;
+  font-size: 16px;
 
   @media (min-width: 1401px) {
     font-size: 18px;

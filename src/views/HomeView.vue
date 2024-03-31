@@ -169,22 +169,6 @@ function scrollToProjectsList() {
 	display: flex;
 }
 
-.homeMeContainer {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 10px;
-	.homeMeContainer {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		gap: 10px;
-		padding: 50px 20px 0px 20px;
-	}
-
-	padding: 50px 20px 0px 20px;
-}
-
 .homeWorkContainer {
 	display: flex;
 	flex-direction: column;
