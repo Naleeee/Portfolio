@@ -55,9 +55,6 @@ function OpenDefaultMailApp() {
 	border-radius: 2em;
 }
 
-@media (min-width: 1401px) {
-}
-
 @media screen and (min-width: 769px) and (max-width: 1400px) {
 	.contactButtonContainer {
 		width: 140px;
@@ -66,8 +63,5 @@ function OpenDefaultMailApp() {
 	.contactButtonContainer span {
 		font-size: 14px;
 	}
-}
-
-@media (max-width: 768px) {
 }
 </style>
