@@ -6,11 +6,7 @@
 			<div class="aboutMeContainer">
 				<div class="aboutMeContent">
 					<div class="aboutMeIllustration">
-						<img
-							class="aboutMeIllustrationImage"
-							src="../assets/images/ProfilePicture.jpg"
-							alt="SelfPicture"
-						/>
+						<img class="aboutMeIllustrationImage" src="/ProfilePicture.jpg" alt="SelfPicture" />
 					</div>
 					<div class="aboutMePresentation">
 						<p class="aboutMePresentationTitle">About me</p>
@@ -57,7 +53,9 @@
 							emotions they convey very touching. I can't wait classfor their next album!
 						</p>
 					</div>
-					<div class="aboutHobbyIllustration"></div>
+					<div class="aboutHobbyIllustration">
+						<img src="/TwentyOnePilots.png" alt="Twenty One Pilots illustration" />
+					</div>
 					<div class="aboutHobbySection">
 						<div class="aboutHobbyHeader">
 							<img src="../assets/icons/earth-globe-europe-africa.svg" width="50" />
@@ -178,9 +176,13 @@
 }
 
 .aboutHobbyIllustration {
-	background-color: #d9d9d9;
-	height: 100px;
-	min-width: 350px;
+	display: inline-block;
+	width: fit-content;
+	img {
+		max-width: 100%;
+		height: auto;
+		border-radius: 20px;
+	}
 }
 
 .aboutHobbyHeader {
@@ -247,7 +249,7 @@
 	}
 
 	.aboutHobbyIllustration {
-		min-width: 610px;
+		width: 610px;
 	}
 }
 

@@ -46,7 +46,9 @@ function scrollToContent() {
 					/>
 				</div>
 				<div class="dotfilesHomeIllustration">
-					<img src="/LoremImage.png" alt="dotfiles home illustration" />
+					<video height="100%" width="100%" controls autoplay loop muted>
+						<source src="/Projects/Dotfiles/Preview.mkv?url" type="video/mp4" />
+					</video>
 				</div>
 			</div>
 			<div class="dotfilesHomeSubSection">

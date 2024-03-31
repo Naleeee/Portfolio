@@ -46,7 +46,9 @@ function scrollToContent() {
 					/>
 				</div>
 				<div class="bombermanHomeIllustration">
-					<img src="/LoremImage.png" alt="Bomberman home illustration" />
+					<video height="100%" width="100%" controls autoplay loop muted>
+						<source src="/Projects/Bomberman/Preview.mkv?url" type="video/mp4" />
+					</video>
 				</div>
 			</div>
 			<div class="bombermanHomeSubSection">
@@ -72,8 +74,22 @@ function scrollToContent() {
 					</p>
 				</div>
 				<div class="bombermanContentIllustrationContainer">
-					<img src="/Projects/BombermanLogo.png" alt="Bomberman home illustration" />
+					<img
+						src="/Projects/BombermanLogo.png"
+						alt="Bomberman home illustration"
+						style="max-width: 200px"
+					/>
 				</div>
+			</div>
+			<div class="bombermanContentTrailer">
+				<iframe
+					src="https://www.youtube.com/embed/GiqltAQpOHc?si=oFTdY-BljoPdoCSM"
+					title="YouTube video player"
+					frameborder="0"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin"
+					allowfullscreen
+				></iframe>
 			</div>
 			<div class="bombermanContentSectionContainer">
 				<div class="bombermanContentSectionTextContainer">
@@ -98,11 +114,13 @@ function scrollToContent() {
 					</div>
 				</div>
 				<div class="bombermanContentIllustrationContainer">
-					<img src="/LoremImage.png" alt="Bomberman home illustration" />
+					<img src="/Projects/Bomberman/GameIntro.png" alt="Bomberman home illustration" />
 				</div>
 			</div>
 			<div class="bombermanContentIllustrationContainer">
-				<img src="/LoremImage.png" alt="Bomberman home illustration" />
+				<video autoplay loop muted>
+					<source src="/Projects/Bomberman/Gameplay.mkv?url" type="video/mp4" />
+				</video>
 			</div>
 		</div>
 	</div>
@@ -208,9 +226,16 @@ function scrollToContent() {
 }
 
 .bombermanContentIllustrationContainer {
-	display: inline-block;
-	width: fit-content;
+	display: flex;
+	width: 100%;
+	justify-content: center;
+
 	img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	video {
 		max-width: 100%;
 		height: auto;
 	}
@@ -353,6 +378,10 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
+	.bombermanContentIllustrationContainer {
+		width: 1320px;
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
@@ -374,6 +403,7 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
 	.bombermanContentIllustrationContainer {
 		width: 729px;
 	}
