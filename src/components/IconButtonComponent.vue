@@ -1,8 +1,13 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
-import { IconUser } from '@tabler/icons-vue'
+import { IconUser, IconHome } from '@tabler/icons-vue'
 import { useRouter } from 'vue-router'
 import type { Router } from 'vue-router'
+
+interface ImageComponentProps {
+	about: boolean
+}
+defineProps<ImageComponentProps>()
 
 let router: Router
 
@@ -10,15 +15,21 @@ onMounted(() => {
 	router = useRouter()
 })
 
-function OpenDefaultMailApp() {
-	router.push('/about')
+function GoToPage(about: boolean) {
+	if (about == true) {
+		router.push('/about')
+	} else {
+		router.push('/')
+	}
 }
 </script>
 
 <template>
-	<button @click="OpenDefaultMailApp" class="button">
-		<IconUser />
-		<span>About me</span>
+	<button @click="GoToPage(about)" class="button">
+		<IconUser v-if="about" />
+		<IconHome v-else />
+		<span v-if="about">About me</span>
+		<span v-else>Back to home</span>
 		<div class="arrow">›</div>
 	</button>
 </template>

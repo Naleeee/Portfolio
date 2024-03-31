@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
-import AboutButtonComponent from '../components/AboutButtonComponent.vue'
+import IconButtonComponent from '../components/IconButtonComponent.vue'
 import ProjectCard from '../components/ProjectCardComponent.vue'
 
 // Variables
@@ -33,7 +33,7 @@ function scrollToProjectsList() {
 						Currently studying at Epitech and exchange student at Keimyung University in South
 						Korea.
 					</p>
-					<AboutButtonComponent style="margin-top: 20px" :text="'About me'" :link="'/about'" />
+					<IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
 				</div>
 			</div>
 			<div class="homeMeSubSection">
