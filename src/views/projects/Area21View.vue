@@ -46,7 +46,7 @@ function scrollToContent() {
 					/>
 				</div>
 				<div class="area21HomeIllustration">
-					<img src="/LoremImage.png" alt="Area 21 home illustration" />
+					<img src="/Projects/Area21/WhatIsAnArea.png" alt="Area 21 home illustration" />
 				</div>
 			</div>
 			<div class="area21HomeSubSection">
@@ -99,9 +99,6 @@ function scrollToContent() {
 							</p>
 						</div>
 					</div>
-					<div class="area21ContentIllustrationContainer">
-						<img src="/Projects/Area21/WhatIsAnArea.png" alt="Area 21 home illustration" />
-					</div>
 				</div>
 			</div>
 			<div class="area21ContentIllustrationContainer">
@@ -140,12 +137,13 @@ function scrollToContent() {
 .area21HomeIllustration {
 	display: flex;
 	width: 100%;
+	justify-content: center;
 
 	img {
+		max-width: 100%;
+		height: auto;
 		border-radius: 20px;
-		object-fit: cover;
-		width: 100%;
-		height: 100%;
+		object-fit: contain;
 	}
 }
 

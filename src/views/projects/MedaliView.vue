@@ -46,7 +46,7 @@ function scrollToContent() {
 					/>
 				</div>
 				<div class="medaliHomeIllustration">
-					<img src="/LoremImage.png" alt="medali home illustration" />
+					<img src="/Projects/Medali/Service.png" alt="medali home illustration" />
 				</div>
 			</div>
 			<div class="medaliHomeSubSection">
@@ -76,7 +76,7 @@ function scrollToContent() {
 					</p>
 				</div>
 				<div class="medaliContentIllustrationContainer">
-					<img src="/LoremImage.png" alt="medali home illustration" />
+					<img src="/Projects/Medali/Login.png" alt="medali home illustration" />
 				</div>
 			</div>
 			<div class="medaliContentTrailer">
@@ -115,7 +115,7 @@ function scrollToContent() {
 				</div>
 			</div>
 			<div class="medaliContentIllustrationContainer">
-				<img src="/LoremImage.png" alt="medali home illustration" />
+				<img src="/Projects/Medali/Admin.png" alt="medali home illustration" />
 			</div>
 		</div>
 	</div>
@@ -150,12 +150,13 @@ function scrollToContent() {
 .medaliHomeIllustration {
 	display: flex;
 	width: 100%;
+	justify-content: center;
 
 	img {
+		max-width: 100%;
+		height: auto;
 		border-radius: 20px;
-		object-fit: cover;
-		width: 100%;
-		height: 100%;
+		object-fit: contain;
 	}
 }
 
@@ -221,8 +222,10 @@ function scrollToContent() {
 }
 
 .medaliContentIllustrationContainer {
-	display: inline-block;
+	display: flex;
+	width: 100%;
 	width: fit-content;
+
 	img {
 		max-width: 100%;
 		height: auto;
@@ -357,6 +360,10 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
+	.medaliContentIllustrationContainer {
+		width: 1320px;
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
@@ -378,6 +385,7 @@ function scrollToContent() {
 			height: 100%;
 		}
 	}
+
 	.medaliContentIllustrationContainer {
 		width: 729px;
 	}
