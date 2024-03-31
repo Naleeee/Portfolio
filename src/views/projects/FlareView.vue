@@ -20,7 +20,7 @@ function scrollToContent() {
 			<div class="flareHomeContent">
 				<div class="flareHomePresentation">
 					<div class="flareHomePresentationTitleContainer">
-						<p class="flareHomePresentationTitle">FLARE</p>
+						<p class="flareHomePresentationTitle">Flare</p>
 						<p class="flareHomePresentationSecondaryText">
 							A 2D platformer game based on light management
 						</p>
@@ -184,7 +184,7 @@ function scrollToContent() {
 	width: 100%;
 
 	img {
-		border-radius: 10%;
+		border-radius: 20px;
 		object-fit: cover;
 		width: 100%;
 		height: 100%;
@@ -210,13 +210,7 @@ function scrollToContent() {
 	font-size: 26px;
 	color: var(--independance);
 	font-family: Montserrat;
-}
-
-.flareHomePresentationPrimaryText {
-	font-size: 18px;
-	line-height: 28px;
-	color: black;
-	font-family: Montserrat;
+	text-transform: uppercase;
 }
 
 .flareHomePresentationSecondaryText {
@@ -349,11 +343,6 @@ function scrollToContent() {
 
 	.flareHomePresentationTitle {
 		font-size: 40px;
-	}
-
-	.flareHomePresentationPrimaryText {
-		font-size: 24px;
-		line-height: 32px;
 	}
 
 	.flareHomeSummaryPoint {
