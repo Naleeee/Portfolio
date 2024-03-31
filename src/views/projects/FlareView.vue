@@ -46,7 +46,7 @@ function scrollToContent() {
 					/>
 				</div>
 				<div class="flareHomeIllustration">
-					<img src="/LoremImage.png" alt="Flare home illustration" />
+					<img src="/Projects/FlareLogo.png" alt="Flare home illustration" />
 				</div>
 			</div>
 			<div class="flareHomeSubSection">
@@ -69,19 +69,12 @@ function scrollToContent() {
 						the graphics and everything linked to a videogame. As a group of 4, we created a
 						complete game with its design, story and mechanics.
 					</p>
-					<div class="flareContentSectionIllustrationSubContainer">
-						<div class="flareContentSectionIllustrationSubImageContainer">
-							<img src="/KeimyungLogo.jpg" alt="Keimyung logo" />
-						</div>
-						<p class="sectionText">
-							Flare has been created during the fall semester 2023 of my exchange with the Keimyung
-							University in South Korea.
-						</p>
-					</div>
+					<p class="sectionText">
+						Flare has been created during the fall semester 2023 of my exchange with the Keimyung
+						University in South Korea.
+					</p>
 				</div>
-				<div class="flareContentIllustrationContainer">
-					<img src="/LoremImage.png" alt="Flare home illustration" />
-				</div>
+				<img src="/KeimyungLogo.jpg" alt="Keimyung logo" />
 			</div>
 			<div class="flareContentTrailer">
 				<iframe
@@ -116,11 +109,11 @@ function scrollToContent() {
 					</div>
 				</div>
 				<div class="flareContentIllustrationContainer">
-					<img src="/LoremImage.png" alt="Flare home illustration" />
+					<img src="/Projects/Flare/PlayerPreview.gif" alt="Flare home illustration" />
 				</div>
 			</div>
 			<div class="flareContentIllustrationContainer">
-				<img src="/LoremImage.png" alt="Flare home illustration" />
+				<img src="/Projects/Flare/MapPreview.png" alt="Flare home illustration" />
 			</div>
 
 			<div class="flareContentSectionContainer">
@@ -134,11 +127,6 @@ function scrollToContent() {
 						back. In this 2D platformer, he will have to explore different caverns, avoid obstacles
 						and fight different enemies on his way to the top.
 					</p>
-					<img
-						src="/LoremImage.png"
-						alt="Flare character transformation"
-						style="max-height: 400px"
-					/>
 					<p class="quoteText">
 						However, weakened from falling from the sun, the player’s health, represented through
 						light, decreases when using attacks and movement. He will have to carefully think and
@@ -182,12 +170,13 @@ function scrollToContent() {
 .flareHomeIllustration {
 	display: flex;
 	width: 100%;
+	justify-content: center;
 
 	img {
+		max-width: 100%;
+		height: auto;
 		border-radius: 20px;
-		object-fit: cover;
-		width: 100%;
-		height: 100%;
+		object-fit: contain;
 	}
 }
 
@@ -295,8 +284,8 @@ function scrollToContent() {
 
 .flareContentSectionIllustrationSubImageContainer {
 	display: flex;
-	width: 100px;
-	height: 100px;
+	width: 200px;
+	height: 200px;
 }
 
 .flareContentTrailer {
