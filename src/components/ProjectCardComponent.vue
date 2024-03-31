@@ -60,8 +60,8 @@ const redirectToProjectPage = (projectPage: string) => {
 			/>
 		</div>
 		<div class="projectDetails">
-			<p class="projectTitle">{{ title }}</p>
 			<p class="projectDescription">{{ description }}</p>
+			<p class="projectTitle">{{ title }}</p>
 		</div>
 	</div>
 </template>
@@ -79,7 +79,7 @@ const redirectToProjectPage = (projectPage: string) => {
 	display: flex;
 	background-color: var(--primary-color);
 	justify-content: center;
-	height: 412px;
+	height: 440px;
 	border-radius: 20px;
 	padding: 80px;
 }
@@ -88,14 +88,15 @@ const redirectToProjectPage = (projectPage: string) => {
 	width: 100%;
 	height: 100%;
 	object-fit: contain;
-	height: 252px;
+	height: 260px;
 }
 
 .projectDetails {
 	display: flex;
-	flex-direction: column-reverse;
+	flex-direction: column;
 	justify-content: flex-end;
-	height: 88px;
+	align-items: flex-start;
+	height: 60px;
 	padding: 0px 20px;
 }
 
@@ -107,7 +108,6 @@ const redirectToProjectPage = (projectPage: string) => {
 }
 
 .projectDescription {
-	flex-grow: 1;
 	font-size: 20px;
 	font-family: Momcake;
 	color: var(--independance);
@@ -115,27 +115,23 @@ const redirectToProjectPage = (projectPage: string) => {
 
 @media (min-width: 1401px) {
 	.projectIllustrationContainer {
-		height: 416px;
+		height: 433px;
 	}
 
 	.projectIllustrationImage {
-		height: 256px;
+		height: 253px;
 	}
 
 	.projectDetails {
-		height: 64px;
-		flex-direction: row;
-		align-items: center;
+		height: 77px;
 	}
 
 	.projectTitle {
 		font-size: 40px;
-		font-family: Momcake;
 	}
 
 	.projectDescription {
-		text-align: end;
-		font-size: 32px;
+		font-size: 30px;
 	}
 }
 </style>

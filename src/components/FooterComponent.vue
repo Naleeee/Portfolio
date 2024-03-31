@@ -73,7 +73,7 @@ function OpenDefaultMailApp() {
 
 @media (min-width: 1401px) {
 	.footerContainer {
-		flex-direction: row;
+		flex-direction: row-reverse;
 		justify-content: center;
 		align-items: center;
 	}

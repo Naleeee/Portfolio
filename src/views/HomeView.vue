@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { IconChevronDown } from '@tabler/icons-vue'
-import ContactButtonComponent from '../components/ContactButtonComponent.vue'
+import AboutButtonComponent from '../components/AboutButtonComponent.vue'
 import ProjectCard from '../components/ProjectCardComponent.vue'
 
 // Variables
@@ -31,13 +31,13 @@ function scrollToProjectsList() {
 					<div class="horizontalSeparator" />
 					<p class="homeMePresentationPrimaryText">
 						I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
-						<span class="highlighted">new discovery</span>!
+						<span class="highlighted">new discovery</span> !
 					</p>
 					<p class="homeMePresentationSecondaryText">
 						Currently studying at Epitech and exchange student at Keimyung University in South
 						Korea.
 					</p>
-					<ContactButtonComponent style="margin-top: 20px" />
+					<AboutButtonComponent style="margin-top: 20px" :text="'About me'" :link="'/about'" />
 				</div>
 			</div>
 			<div class="homeMeSubSection">
@@ -193,14 +193,12 @@ function scrollToProjectsList() {
 .homeWorkProjectsContainer {
 	display: flex;
 	flex-direction: column;
-	max-width: 344px;
 	gap: 70px;
 }
 
 .homeWorkDoubleProjectContainer {
 	display: flex;
 	flex-direction: column;
-	max-width: 344px;
 	gap: 70px;
 }
 
@@ -301,20 +299,20 @@ function scrollToProjectsList() {
 	}
 
 	.homeWorkContainer {
-		padding-top: 50px;
+		padding: 50px 0px 0px 0px;
 	}
 
 	.homeWorkHeader {
-		max-width: 749px;
+		max-width: 748px;
 	}
 
 	.homeWorkProjectsContainer {
-		max-width: 749px;
+		max-width: 748px;
 	}
 
 	.homeWorkDoubleProjectContainer {
 		flex-direction: row;
-		max-width: 749px;
+		max-width: 748px;
 		gap: 70px;
 	}
 }

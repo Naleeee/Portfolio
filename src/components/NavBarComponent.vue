@@ -19,6 +19,7 @@ const toggleBurgerMenuState = () => {
 }
 
 function OpenDefaultMailApp() {
+	toggleBurgerMenuState()
 	window.location.href = 'mailto:nthn.lemale@gmail.com?subject=Test%20subject&body=Test%message'
 }
 </script>
@@ -51,12 +52,16 @@ function OpenDefaultMailApp() {
 
 				<div ref="componentRef" class="menu-links" :class="{ 'is-active': isActive }">
 					<ul>
-						<router-link to="/" class="headerLink">Home</router-link>
-						<router-link to="/about" class="headerLink">About</router-link>
+						<router-link to="/" @click="toggleBurgerMenuState" class="headerLink">Home</router-link>
+
+						<router-link to="/about" @click="toggleBurgerMenuState" class="headerLink"
+							>About</router-link
+						>
 						<a
 							href="../../public/Files/CV_Nathan_Lemale.pdf"
 							download="CV Nathan LEMALE"
 							class="headerLink"
+							@click="toggleBurgerMenuState"
 							>Resume</a
 						>
 						<a href="#" @click="OpenDefaultMailApp" class="headerLink">Contact me</a>
