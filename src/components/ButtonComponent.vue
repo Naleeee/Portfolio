@@ -1,7 +1,6 @@
 <script setup lang="ts">
 interface ImageComponentProps {
 	text: string
-	icon: HTMLDivElement
 	link: string
 }
 
