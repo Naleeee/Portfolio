@@ -4,327 +4,304 @@ import { IconChevronDown } from '@tabler/icons-vue';
 import IconButtonComponent from '../components/IconButtonComponent.vue';
 import ProjectCard from '../components/ProjectCardComponent.vue';
 
-// Variables
 const projectsList = ref<null | HTMLDivElement>(null);
 
-// Methods
 function scrollToProjectsList() {
-  if (projectsList.value != null) {
-    projectsList.value.scrollIntoView({ behavior: 'smooth' });
-  }
+	if (projectsList.value != null) {
+		projectsList.value.scrollIntoView({ behavior: 'smooth' });
+	}
 }
 </script>
 
 <template>
-  <div class="homeContainer">
-    <div class="homeMeContainer">
-      <div class="homeMeContent">
-        <div class="homeMeIllustration">
-          <img
-            class="homeMeIllustrationImage"
-            src="../assets/images/ProfilePicture.jpg"
-            alt="SelfPicture"
-          />
-        </div>
-        <div class="homeMePresentation">
-          <p class="homeMePresentationTitle">Hey there, I'm Nathan &#128075;</p>
-          <div class="horizontalSeparator" />
-          <p class="homeMePresentationPrimaryText">
-            I'm a passionate <span class="highlighted">developer</span>, always on the lookout for a
-            <span class="highlighted">new discovery</span> !
-          </p>
-          <p class="homeMePresentationSecondaryText">
-            Currently studying at Epitech and exchange student at Keimyung University in South
-            Korea.
-          </p>
-          <IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
-        </div>
-      </div>
-      <div class="homeMeSubSection">
-        <IconChevronDown
-          color="var(--independance)"
-          :size="100"
-          stroke-width="0.5"
-          @click="scrollToProjectsList"
-        />
-      </div>
-    </div>
-    <div class="homeWorkContainer" ref="projectsList">
-      <div class="homeWorkHeader">
-        <p class="homeWorkTitle">Discover my work</p>
-      </div>
-      <div class="homeWorkProjectsContainer">
-        <ProjectCard
-          class="medaliProjectCard"
-          :title="'Medali'"
-          :description="'Hospital bed management software'"
-          :projectPage="'medali'"
-          :imagePath="'MedaliLogo'"
-          :imageAlt="'Medali project card'"
-        />
-        <div class="homeWorkDoubleProjectContainer">
-          <ProjectCard
-            class="flareProjectCard"
-            :title="'Flare'"
-            :description="'2D Platformer Video Game'"
-            :projectPage="'flare'"
-            :imagePath="'FlareLogo'"
-            :imageAlt="'Flare project card'"
-          />
-          <ProjectCard
-            class="area21ProjectCard"
-            :title="'Area 21'"
-            :description="'IFTTT like web page and mobile app'"
-            :projectPage="'area21'"
-            :imagePath="'Area21Logo'"
-            :imageAlt="'Area 21 project card'"
-          />
-        </div>
-        <div class="homeWorkDoubleProjectContainer">
-          <ProjectCard
-            class="dotfilesProjectCard"
-            :title="'Dotfiles'"
-            :description="'Personal work configuration'"
-            :projectPage="'dotfiles'"
-            :imagePath="'FlareLogo'"
-            :imageAlt="'Dotfiles project card'"
-          />
-          <ProjectCard
-            class="bombermanProjectCard"
-            :title="'Bomberman'"
-            :description="'3D video game + game engine'"
-            :projectPage="'bomberman'"
-            :imagePath="'BombermanLogo'"
-            :imageAlt="'Bomberman Project'"
-          />
-        </div>
-      </div>
-    </div>
-  </div>
+	<div class="home-container">
+		<div class="home-me-container">
+			<div class="home-me-content">
+				<img src="/src/assets/images/ProfilePicture.jpg" alt="Home profile picture" />
+				<div class="home-me-presentation">
+					<div class="header">
+						<p class="title">Hey there, I'm Nathan &#128075;</p>
+						<div class="horizontalSeparator" />
+						<p class="quote">
+							I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
+							a <span class="highlighted">new discovery</span> !
+						</p>
+						<p class="situation">
+							Currently studying at Epitech and exchange student at Keimyung University in South
+							Korea.
+						</p>
+					</div>
+					<IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
+				</div>
+			</div>
+			<IconChevronDown
+				color="var(--independance)"
+				:size="100"
+				stroke-width="0.5"
+				@click="scrollToProjectsList"
+			/>
+		</div>
+
+		<div class="home-work-container" ref="projectsList">
+			<div class="header">
+				<p class="title">Discover my work</p>
+			</div>
+			<div class="home-work-projects-container">
+				<ProjectCard
+					class="medaliProjectCard"
+					:title="'Medali'"
+					:description="'Hospital bed management software'"
+					:projectPage="'medali'"
+					:imagePath="'MedaliLogo'"
+					:imageAlt="'Medali project card'"
+				/>
+				<div class="double">
+					<ProjectCard
+						class="flareProjectCard"
+						:title="'Flare'"
+						:description="'2D Platformer Video Game'"
+						:projectPage="'flare'"
+						:imagePath="'FlareLogo'"
+						:imageAlt="'Flare project card'"
+					/>
+					<ProjectCard
+						class="area21ProjectCard"
+						:title="'Area 21'"
+						:description="'IFTTT like web page and mobile app'"
+						:projectPage="'area21'"
+						:imagePath="'Area21Logo'"
+						:imageAlt="'Area 21 project card'"
+					/>
+				</div>
+				<div class="double">
+					<ProjectCard
+						class="dotfilesProjectCard"
+						:title="'Dotfiles'"
+						:description="'Personal work configuration'"
+						:projectPage="'dotfiles'"
+						:imagePath="'FlareLogo'"
+						:imageAlt="'Dotfiles project card'"
+					/>
+					<ProjectCard
+						class="bombermanProjectCard"
+						:title="'Bomberman'"
+						:description="'3D video game + game engine'"
+						:projectPage="'bomberman'"
+						:imagePath="'BombermanLogo'"
+						:imageAlt="'Bomberman Project'"
+					/>
+				</div>
+			</div>
+		</div>
+	</div>
 </template>
 
-<style>
-.homeContainer {
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  width: 100%;
+<style lang="scss">
+.home-container {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	width: 100%;
 }
 
-.homeMeContainer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  padding: 50px 20px 0px 20px;
+.home-me-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	width: 100%;
+	padding: 20px 20px 0px 20px;
+	background-color: var(--dark-white);
 }
 
-.homeMeContent {
-  display: flex;
-  gap: 30px;
-  flex-direction: column;
-  align-items: center;
-  flex-grow: 1;
+.home-me-content {
+	display: flex;
+	gap: 30px;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+
+	img {
+		width: 80%;
+		height: auto;
+		border-radius: 20px;
+		object-fit: contain;
+		box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.4);
+	}
 }
 
-.homeMeIllustration {
-  display: flex;
-  width: 300px;
-  height: 300px;
+.home-me-presentation {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 0px 20px;
+	width: 100%;
+
+	.header {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+
+		.title {
+			font-weight: 800;
+			font-size: 30px;
+			color: var(--independance);
+			font-family: Montserrat;
+			text-transform: uppercase;
+		}
+
+		.quote {
+			font-size: 18px;
+			line-height: 28px;
+			color: black;
+			font-family: Montserrat;
+		}
+
+		.situation {
+			font-size: 14px;
+			color: black;
+			font-family: Montserrat;
+		}
+	}
 }
 
-.homeMeIllustrationImage {
-  border-radius: 10%;
-  object-fit: cover;
+.home-work-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 50px 20px;
+	gap: 70px;
+
+	.header {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+
+		.title {
+			font-weight: 500;
+			font-size: 32px;
+			font-family: Momcake;
+			color: var(--black);
+		}
+	}
 }
 
-.homeMePresentation {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  gap: 20px;
-}
+.home-work-projects-container {
+	display: flex;
+	flex-direction: column;
+	gap: 70px;
+	width: 100%;
 
-.homeMePresentationTitle {
-  font-weight: 600;
-  font-size: 26px;
-  color: black;
-  font-family: Montserrat;
-}
-
-.homeMePresentationPrimaryText {
-  font-size: 18px;
-  line-height: 28px;
-  color: black;
-  font-family: Montserrat;
-}
-
-.homeMePresentationSecondaryText {
-  font-size: 14px;
-  color: black;
-  font-family: Montserrat;
-}
-
-.homeMeSubSection {
-  display: flex;
-}
-
-.homeWorkContainer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0px 20px 50px 20px;
-  gap: 70px;
-}
-
-.homeWorkHeader {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-.homeWorkTitle {
-  font-weight: 500;
-  font-size: 32px;
-  font-family: Momcake;
-  color: var(--black);
-}
-
-.homeWorkProjectsContainer {
-  display: flex;
-  flex-direction: column;
-  gap: 70px;
-}
-
-.homeWorkDoubleProjectContainer {
-  display: flex;
-  flex-direction: column;
-  gap: 70px;
+	.double {
+		display: flex;
+		flex-direction: column;
+		gap: 70px;
+	}
 }
 
 .medaliProjectCard {
-  --primary-color: var(--medali-secondary);
+	--primary-color: var(--medali-secondary);
 }
 
 .flareProjectCard {
-  --primary-color: var(--flare-primary);
+	--primary-color: var(--flare-primary);
 }
 
 .area21ProjectCard {
-  --primary-color: var(--area-secondary);
+	--primary-color: var(--area-secondary);
 }
 
 .dotfilesProjectCard {
-  --primary-color: var(--dotfiles-secondary);
+	--primary-color: var(--dotfiles-secondary);
 }
 
 .bombermanProjectCard {
-  --primary-color: var(--bomberman-secondary);
+	--primary-color: var(--bomberman-secondary);
 }
 
 @media (min-width: 1401px) {
-  .homeMeContent {
-    gap: 150px;
-    padding-top: 100px;
-    flex-direction: row-reverse;
-    align-items: flex-start;
-  }
+	.home-me-container {
+		height: calc(100vh - 80px);
+		padding: 0px;
+	}
 
-  .homeMeIllustration {
-    width: 550px;
-    height: 550px;
-  }
+	.home-me-content {
+		gap: 150px;
+		align-items: center;
+		flex-direction: row-reverse;
+		flex-grow: 1;
+		width: 1320px;
+		padding-top: 50px;
 
-  .homeMePresentationTitle {
-    font-size: 40px;
-  }
+		img {
+			width: 40%;
+		}
+	}
 
-  .homeMePresentationPrimaryText {
-    font-size: 24px;
-    line-height: 32px;
-  }
+	.home-me-presentation {
+		width: 620px;
+		padding: 0px 0px;
+		gap: 40px;
 
-  .homeMePresentationSecondaryText {
-    font-size: 16px;
-  }
+		.header .title {
+			font-size: 40px;
+		}
+	}
 
-  .homeMePresentation {
-    width: 620px;
-  }
+	.home-work-container {
+		padding: 50px 0px;
+		.header {
+			max-width: 1320px;
 
-  .homeMeSubSection {
-    max-width: 1320px;
-  }
+			.title {
+				font-size: 40px;
+			}
+		}
+	}
 
-  .homeWorkContainer {
-    padding-top: 50px;
-  }
+	.home-work-projects-container {
+		max-width: 1320px;
 
-  .homeWorkTitle {
-    font-size: 40px;
-  }
-
-  .homeWorkHeader {
-    max-width: 1320px;
-  }
-
-  .homeWorkProjectsContainer {
-    max-width: 1320px;
-  }
-
-  .homeWorkDoubleProjectContainer {
-    flex-direction: row;
-    max-width: 1320px;
-    gap: 70px;
-  }
+		.double {
+			flex-direction: row;
+			gap: 70px;
+		}
+	}
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
-  .homeMeContent {
-    flex-direction: row-reverse;
-  }
+	.home-me-container {
+		padding: 20px 0px 0px 0px;
+	}
 
-  .homeMeIllustration {
-    width: 320px;
-    height: 320px;
-  }
+	.home-me-content {
+		gap: 100px;
+		align-items: center;
+		flex-direction: row-reverse;
+		width: 729px;
+		padding-top: 50px;
 
-  .homeMePresentation {
-    max-width: 368px;
-  }
+		img {
+			width: 30%;
+		}
+	}
 
-  .homeMeSubSection {
-    max-width: 749px;
-    padding: 50px 50px;
-  }
+	.home-work-container {
+		padding: 50px 0px;
 
-  .homeWorkContainer {
-    padding: 50px 0px 0px 0px;
-  }
+		.header {
+			max-width: 748px;
+		}
+	}
 
-  .homeWorkHeader {
-    max-width: 748px;
-  }
+	.home-work-projects-container {
+		max-width: 748px;
 
-  .homeWorkProjectsContainer {
-    max-width: 748px;
-  }
-
-  .homeWorkDoubleProjectContainer {
-    flex-direction: row;
-    max-width: 748px;
-    gap: 70px;
-  }
-}
-
-@media (max-width: 768px) {
-  .homeMeIllustrationImage {
-    object-fit: cover;
-    min-width: 100px;
-    width: 100%;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-  }
+		.double {
+			flex-direction: row;
+			gap: 70px;
+		}
+	}
 }
 </style>
