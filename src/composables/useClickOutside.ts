@@ -1,17 +1,17 @@
-import type { Ref } from 'vue'
-import { onMounted, onBeforeUnmount } from 'vue'
+import type { Ref } from 'vue';
+import { onBeforeUnmount, onMounted } from 'vue';
 
 export default function useClickOutside(
   component: Ref<HTMLElement | null>,
   callback: () => void,
-  excludeComponent: Ref<HTMLElement | null>
+  excludeComponent: Ref<HTMLElement | null>,
 ): void {
   if (!callback) {
-    throw new Error('A callback has to be provided.')
+    throw new Error('A callback has to be provided.');
   }
 
   const listener = (event: MouseEvent) => {
-    const target = event.target as HTMLElement
+    const target = event.target as HTMLElement;
 
     if (
       target === component.value ||
@@ -19,18 +19,18 @@ export default function useClickOutside(
       target === excludeComponent.value ||
       (event.composedPath && event.composedPath().includes(excludeComponent.value as EventTarget))
     ) {
-      return
+      return;
     }
     if (typeof callback === 'function') {
-      callback()
+      callback();
     }
-  }
+  };
 
   onMounted(() => {
-    window.addEventListener('click', listener)
-  })
+    window.addEventListener('click', listener);
+  });
 
   onBeforeUnmount(() => {
-    window.removeEventListener('click', listener)
-  })
+    window.removeEventListener('click', listener);
+  });
 }
