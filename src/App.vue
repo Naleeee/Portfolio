@@ -5,9 +5,9 @@ import Footer from '@/components/FooterComponent.vue';
 </script>
 
 <template>
-	<NavBar />
-	<RouterView />
-	<Footer />
+  <NavBar />
+  <RouterView />
+  <Footer />
 </template>
 
 <style lang="scss">
