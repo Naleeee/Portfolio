@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router';
-import NavBar from './components/NavBarComponent.vue';
-import Footer from './components/FooterComponent.vue';
+import NavBar from '@/components/NavBarComponent.vue';
+import Footer from '@/components/FooterComponent.vue';
 </script>
 
 <template>
@@ -11,5 +11,5 @@ import Footer from './components/FooterComponent.vue';
 </template>
 
 <style lang="scss">
-@import './styles/main.scss';
+@import '@/styles/main.scss';
 </style>
