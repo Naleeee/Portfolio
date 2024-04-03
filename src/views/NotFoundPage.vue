@@ -3,7 +3,7 @@ import IconButtonComponent from '@/components/IconButtonComponent.vue';
 </script>
 
 <template>
-  <div class="notFoundContainer">
+  <div class="not-found-container">
     <h1>4<span>0</span>4</h1>
     <p>The page you're looking for doesn't exist !</p>
     <IconButtonComponent :about="false" />
@@ -11,7 +11,7 @@ import IconButtonComponent from '@/components/IconButtonComponent.vue';
 </template>
 
 <style>
-.notFoundContainer {
+.not-found-container {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -45,13 +45,13 @@ import IconButtonComponent from '@/components/IconButtonComponent.vue';
 }
 
 @media (min-width: 1401px) {
-  .notFoundContainer {
+  .not-found-container {
     height: calc(100vh - 80px);
   }
 }
 
 @media screen and (min-width: 769px) and (max-width: 1400px) {
-  .notFoundContainer {
+  .not-found-container {
     height: calc(100vh - 80px);
   }
 }
