@@ -5,7 +5,6 @@ import ButtonComponent from '@/components/ButtonComponent.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
-const showElement = false;
 
 // Methods
 function scrollToContent() {
@@ -43,12 +42,6 @@ function scrollToContent() {
 						:text="'Try it now !'"
 						:link="'https://naleeee.itch.io/flare'"
 					/>
-					<button @click="!showElement">Toggle Animation</button>
-					<Transition name="fade-in-bottom">
-						<div v-if="showElement" class="fade-in-bottom">
-							<h1>Hello, World!</h1>
-						</div>
-					</Transition>
 				</div>
 				<Transition name="fade" appear>
 					<img src="/src/assets/images/Projects/FlareLogo.png" alt="Flare logo" />
