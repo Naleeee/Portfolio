@@ -55,7 +55,7 @@ function scrollToProjectsList() {
 						:title="'Medali'"
 						:description="'Hospital bed management software'"
 						:projectPage="'medali'"
-						:imagePath="'MedaliLogo'"
+						:imagePath="'MedaliLogo.png'"
 						:imageAlt="'Medali project card'"
 					/>
 					<div class="double">
@@ -64,7 +64,7 @@ function scrollToProjectsList() {
 							:title="'Flare'"
 							:description="'2D Platformer Video Game'"
 							:projectPage="'flare'"
-							:imagePath="'FlareLogo'"
+							:imagePath="'FlareLogo.png'"
 							:imageAlt="'Flare project card'"
 						/>
 						<ProjectCard
@@ -72,26 +72,26 @@ function scrollToProjectsList() {
 							:title="'Area 21'"
 							:description="'IFTTT like web page and mobile app'"
 							:projectPage="'area21'"
-							:imagePath="'Area21Logo'"
+							:imagePath="'Area21Logo.png'"
 							:imageAlt="'Area 21 project card'"
 						/>
 					</div>
 					<div class="double">
 						<ProjectCard
-							class="dotfilesProjectCard"
-							:title="'Dotfiles'"
-							:description="'Personal work configuration'"
-							:projectPage="'dotfiles'"
-							:imagePath="'FlareLogo'"
-							:imageAlt="'Dotfiles project card'"
-						/>
-						<ProjectCard
 							class="bombermanProjectCard"
 							:title="'Bomberman'"
 							:description="'3D video game + game engine'"
 							:projectPage="'bomberman'"
-							:imagePath="'BombermanLogo'"
+							:imagePath="'BombermanLogo.png'"
 							:imageAlt="'Bomberman Project'"
+						/>
+						<ProjectCard
+							class="dotfilesProjectCard"
+							:title="'Dotfiles'"
+							:description="'work configuration environment'"
+							:projectPage="'dotfiles'"
+							:imagePath="'DotfilesLogoOutline.svg'"
+							:imageAlt="'Dotfiles project card'"
 						/>
 					</div>
 				</div>
