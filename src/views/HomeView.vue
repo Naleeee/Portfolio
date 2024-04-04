@@ -17,7 +17,9 @@ function scrollToProjectsList() {
 	<div class="home-container">
 		<div class="home-me-container">
 			<div class="home-me-content">
-				<img src="/src/assets/images/BlossomFace.jpg" alt="Home profile picture" />
+				<Transition name="fade" appear>
+					<img src="/src/assets/images/BlossomFace.jpg" alt="Home profile picture" />
+				</Transition>
 				<div class="home-me-presentation">
 					<div class="header">
 						<p class="title">Hey there, I'm Nathan &#128075;</p>
@@ -46,52 +48,54 @@ function scrollToProjectsList() {
 			<div class="header">
 				<p class="title">Discover my work</p>
 			</div>
-			<div class="home-work-projects-container">
-				<ProjectCard
-					class="medaliProjectCard"
-					:title="'Medali'"
-					:description="'Hospital bed management software'"
-					:projectPage="'medali'"
-					:imagePath="'MedaliLogo'"
-					:imageAlt="'Medali project card'"
-				/>
-				<div class="double">
+			<Transition name="fade" appear>
+				<div class="home-work-projects-container">
 					<ProjectCard
-						class="flareProjectCard"
-						:title="'Flare'"
-						:description="'2D Platformer Video Game'"
-						:projectPage="'flare'"
-						:imagePath="'FlareLogo'"
-						:imageAlt="'Flare project card'"
+						class="medaliProjectCard"
+						:title="'Medali'"
+						:description="'Hospital bed management software'"
+						:projectPage="'medali'"
+						:imagePath="'MedaliLogo'"
+						:imageAlt="'Medali project card'"
 					/>
-					<ProjectCard
-						class="area21ProjectCard"
-						:title="'Area 21'"
-						:description="'IFTTT like web page and mobile app'"
-						:projectPage="'area21'"
-						:imagePath="'Area21Logo'"
-						:imageAlt="'Area 21 project card'"
-					/>
+					<div class="double">
+						<ProjectCard
+							class="flareProjectCard"
+							:title="'Flare'"
+							:description="'2D Platformer Video Game'"
+							:projectPage="'flare'"
+							:imagePath="'FlareLogo'"
+							:imageAlt="'Flare project card'"
+						/>
+						<ProjectCard
+							class="area21ProjectCard"
+							:title="'Area 21'"
+							:description="'IFTTT like web page and mobile app'"
+							:projectPage="'area21'"
+							:imagePath="'Area21Logo'"
+							:imageAlt="'Area 21 project card'"
+						/>
+					</div>
+					<div class="double">
+						<ProjectCard
+							class="dotfilesProjectCard"
+							:title="'Dotfiles'"
+							:description="'Personal work configuration'"
+							:projectPage="'dotfiles'"
+							:imagePath="'FlareLogo'"
+							:imageAlt="'Dotfiles project card'"
+						/>
+						<ProjectCard
+							class="bombermanProjectCard"
+							:title="'Bomberman'"
+							:description="'3D video game + game engine'"
+							:projectPage="'bomberman'"
+							:imagePath="'BombermanLogo'"
+							:imageAlt="'Bomberman Project'"
+						/>
+					</div>
 				</div>
-				<div class="double">
-					<ProjectCard
-						class="dotfilesProjectCard"
-						:title="'Dotfiles'"
-						:description="'Personal work configuration'"
-						:projectPage="'dotfiles'"
-						:imagePath="'FlareLogo'"
-						:imageAlt="'Dotfiles project card'"
-					/>
-					<ProjectCard
-						class="bombermanProjectCard"
-						:title="'Bomberman'"
-						:description="'3D video game + game engine'"
-						:projectPage="'bomberman'"
-						:imagePath="'BombermanLogo'"
-						:imageAlt="'Bomberman Project'"
-					/>
-				</div>
-			</div>
+			</Transition>
 		</div>
 	</div>
 </template>

@@ -5,7 +5,9 @@
 		<div class="about-container">
 			<div class="about-me-container">
 				<div class="about-me-content">
-					<img src="/src/assets/images/BlossomLeft.jpg" alt="Profile picture" />
+					<Transition name="fade" appear>
+						<img src="/src/assets/images/BlossomLeft.jpg" alt="Profile picture" />
+					</Transition>
 					<div class="about-me-presentation">
 						<p class="title">About me</p>
 						<p class="sectionText">
@@ -51,9 +53,14 @@
 							emotions they convey very touching. I can't wait classfor their next album!
 						</p>
 					</div>
-					<div class="about-hobby-illustration">
-						<img src="../assets/images/TwentyOnePilots.png" alt="Twenty One Pilots illustration" />
-					</div>
+					<Transition name="fade" appear>
+						<div class="about-hobby-illustration">
+							<img
+								src="../assets/images/TwentyOnePilots.png"
+								alt="Twenty One Pilots illustration"
+							/>
+						</div>
+					</Transition>
 					<div class="about-hobby-section">
 						<div class="header">
 							<img src="/src/assets/icons/EarthGlobe.svg" width="50" />
