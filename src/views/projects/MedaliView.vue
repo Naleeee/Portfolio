@@ -41,7 +41,7 @@ function scrollToContent() {
           </div>
           <ButtonComponent
             style="margin-top: 20px"
-            :text="'Discover project'"
+            :text="'Discover the project'"
             :link="'https://medali.fr/'"
           />
         </div>

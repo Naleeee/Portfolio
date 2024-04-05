@@ -24,11 +24,11 @@
   width: 100%;
 
   img {
-    width: 50%;
+    max-width: 100%;
     height: auto;
-    border-radius: 20px;
     object-fit: contain;
-    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.4);
   }
 
   video {
@@ -138,7 +138,7 @@
       gap: 30px;
 
       img {
-        max-width: 40%;
+        max-width: 20%;
         box-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
       }
     }
@@ -173,6 +173,7 @@
     width: 1320px;
     padding-top: 50px;
 
+    img,
     video {
       width: 50%;
     }

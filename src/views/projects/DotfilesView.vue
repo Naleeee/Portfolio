@@ -39,7 +39,7 @@ function scrollToContent() {
           </div>
           <ButtonComponent
             style="margin-top: 20px"
-            :text="'Discover project'"
+            :text="'Discover the project'"
             :link="'https://github.com/Naleeee/Dotfiles'"
           />
         </div>

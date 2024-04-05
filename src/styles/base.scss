@@ -27,7 +27,8 @@ span.highlighted {
 
 p.sectionText {
   font-family: Montserrat;
-  font-size: 12px;
+  font-size: 16px;
+  line-height: 28px;
 
   @media (min-width: 1401px) {
     font-size: 18px;
@@ -37,7 +38,8 @@ p.sectionText {
 
 p.quoteText {
   font-family: Montserrat;
-  font-size: 12px;
+  font-size: 16px;
+  line-height: 28px;
 
   @media (min-width: 1401px) {
     font-size: 18px;

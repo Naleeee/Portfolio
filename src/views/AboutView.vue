@@ -1,4 +1,8 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import EarthGlobe from '@/assets/icons/EarthGlobe.svg';
+import ModernJoystick from '@/assets/icons/ModernJoystick.svg';
+import MusicCd from '@/assets/icons/MusicCd.svg';
+</script>
 
 <template>
   <main>
@@ -40,7 +44,7 @@
         <div class="about-hobbies-list">
           <div class="about-hobby-section">
             <div class="header">
-              <img src="/src/assets/icons/MusicCd.svg" width="50" />
+              <MusicCd />
               <p class="title">Music fan</p>
             </div>
             <p class="sectionText">
@@ -56,14 +60,14 @@
           <Transition name="fade" appear>
             <div class="about-hobby-illustration">
               <img
-                src="../assets/images/TwentyOnePilots.png"
+                src="/src/assets/images/TwentyOnePilots.png"
                 alt="Twenty One Pilots illustration"
               />
             </div>
           </Transition>
           <div class="about-hobby-section">
             <div class="header">
-              <img src="/src/assets/icons/EarthGlobe.svg" width="50" />
+              <EarthGlobe height="64px" />
               <p class="title">Traveler</p>
             </div>
             <p class="sectionText">
@@ -78,7 +82,7 @@
           </div>
           <div class="about-hobby-section">
             <div class="header">
-              <img src="/src/assets/icons/ModernJoystick.svg" width="50" />
+              <ModernJoystick />
               <p class="title">Gamer</p>
             </div>
             <p class="sectionText">
