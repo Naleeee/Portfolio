@@ -23,7 +23,7 @@ function scrollToProjectsList() {
         <div class="home-me-presentation">
           <div class="header">
             <p class="title">Hey there, I'm Nathan &#128075;</p>
-            <div class="horizontalSeparator" />
+            <div class="horizontal-separator" />
             <p class="quote">
               I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
               a <span class="highlighted">new discovery</span> !

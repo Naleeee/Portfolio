@@ -63,7 +63,7 @@ function scrollToContent() {
         <div class="content">
           <div class="side-image">
             <div class="text-container">
-              <p class="sectionText">
+              <p class="section-text">
                 As a developer, I want to keep a maintainable development configuration. To do so,
                 creating a personalized working environment feel important to me since I like to use
                 NeoVim with a custom configuration as a text editor.
@@ -80,13 +80,13 @@ function scrollToContent() {
         <div class="content">
           <div class="text-container">
             <div class="quote">
-              <div class="verticalSeparator" />
-              <p class="quoteText">
+              <div class="vertical-separator" />
+              <p class="section-text">
                 Dotfiles are configuration files for various programs, and they help those programs
                 manage their functionality.
               </p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               What sets them apart from regular files and directories is their prefix. Most programs
               store their configurations in your home directory by default. In my case, I have a
               specific configuration for NeoVim, Zsh and Terminator.
@@ -98,14 +98,14 @@ function scrollToContent() {
         <p class="title">NeoVim</p>
         <div class="content">
           <div class="text-container">
-            <p class="sectionText">
+            <p class="section-text">
               NeoVim is a Vim-based text editor engineered for extensibility and usability. It is
               not a rewrite but a continuation and extension of Vim. It is extremely extensible,
               tons of plugins and configuration settings can be added to NeoVim.
             </p>
             <div class="quote">
-              <div class="verticalSeparator" />
-              <p class="quoteText">
+              <div class="vertical-separator" />
+              <p class="section-text">
                 I personally started using NeoVim in 2021 for its flexibility and time savings, but
                 also because I found it stylish to use. Nowadays, my configuration handle several
                 types of languages and I feel very satisfied by using it !
@@ -121,7 +121,7 @@ function scrollToContent() {
         <p class="title">Zsh</p>
         <div class="content">
           <div class="text-container">
-            <p class="sectionText">
+            <p class="section-text">
               Zsh (Z Shell) is a Unix shell that can be used as a command interpreter for shell
               scripting. It combine various features from Bash, Ksh and other making it a good tool
               in my opinion.

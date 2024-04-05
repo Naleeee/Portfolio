@@ -65,11 +65,11 @@ function scrollToContent() {
         <p class="title">Project details</p>
         <div class="content">
           <div class="text-container">
-            <p class="sectionText">
+            <p class="section-text">
               Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP).
               This is a graduation project students have to work on from 3rd year to 5th year.
             </p>
-            <p class="sectionText">
+            <p class="section-text">
               The aim is to respond to a concrete problem with an innovative project in its
               entirety. This includes not only the development of the solution, but also a market
               survey, a business model and a brand image for example. Everything that is required to
@@ -98,15 +98,15 @@ function scrollToContent() {
           <div class="side-image">
             <div class="text-container">
               <div class="quote">
-                <div class="verticalSeparator" />
-                <p class="quoteText">
+                <div class="vertical-separator" />
+                <p class="section-text">
                   Our objective was to get a real impact with our project. Give some strong solution
                   to a concrete issue. After some research, we realized that hospitals and clinics
                   in France were lagging behind technologically in a field where time is precious.
                 </p>
               </div>
 
-              <p class="sectionText">
+              <p class="section-text">
                 That's why, with the advice of specialists, we decided to create a desktop
                 application to manage and optimize hospital beds.
               </p>

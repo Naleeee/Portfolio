@@ -64,7 +64,7 @@ function scrollToContent() {
         <div class="content">
           <div class="side-image">
             <div class="text-container">
-              <p class="sectionText">
+              <p class="section-text">
                 Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4,
                 we created a mobile application, a website and a backend solution The goal of the
                 app is to manage an IFTTT like panel in order to create an element called an AREA
@@ -84,13 +84,13 @@ function scrollToContent() {
         <div class="content">
           <div class="text-container">
             <div class="quote">
-              <div class="verticalSeparator" />
-              <p class="quoteText">
+              <div class="vertical-separator" />
+              <p class="section-text">
                 An AREA is the combination of an action and a reaction. Whenever a specific element
                 happened then a specific action is automatically triggered.
               </p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               For exemple, whenever a mail is received, a new todo is added on my todo list which
               tell me to check my mail.
             </p>

@@ -1,8 +1,8 @@
-@import './base.scss';
-@import './fonts.scss';
-@import './themes.scss';
-@import './project.scss';
-@import './animations.scss';
+@import './base';
+@import './fonts';
+@import './themes';
+@import './project';
+@import './animations';
 
 #app {
   min-width: 100%;
@@ -42,7 +42,7 @@ body {
     'Droid Sans',
     'Helvetica Neue',
     sans-serif;
-  text-rendering: optimizeLegibility;
+  text-rendering: optimizelegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

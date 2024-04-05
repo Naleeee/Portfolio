@@ -61,12 +61,12 @@ function scrollToContent() {
         <div class="content">
           <div class="side-image">
             <div class="text-container">
-              <p class="sectionText">
+              <p class="section-text">
                 The purpose of the project is to create a complete game, it includes the main
                 concept, the graphics and everything linked to a videogame. As a group of 4, we
                 created a complete game with its design, story and mechanics.
               </p>
-              <p class="sectionText">
+              <p class="section-text">
                 Flare has been created during the fall semester 2023 of my exchange with the
                 Keimyung University in South Korea.
               </p>
@@ -90,15 +90,15 @@ function scrollToContent() {
         <div class="content">
           <div class="text-container">
             <div class="quote">
-              <div class="verticalSeparator" />
-              <p class="quoteText">
+              <div class="vertical-separator" />
+              <p class="section-text">
                 Five thousand years ago, five suns ruled the world. However, one grew jealous of his
                 brothers and attempted to take all the power. As they fought, one of his brothers
                 pushed him off the sky right into a deep cavern. Fuming with desire for revenge, the
                 fallen sun now wants to go back up to the sky and beat his brothers.
               </p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               To do so, he will need to travel through many caverns, avoid obstacles and fight his
               way back to the top, acquiring more power and abilities on his quest for revenge.
             </p>
@@ -119,13 +119,13 @@ function scrollToContent() {
         <p class="title">Game flow</p>
         <div class="content">
           <div class="text-container">
-            <p class="sectionText">
+            <p class="section-text">
               The player embarks on a quest for revenge against his four brothers, each tied to a
               specific element (movement, water, wind and cheetah), in a desire to take the power
               back. In this 2D platformer, he will have to explore different caverns, avoid
               obstacles and fight different enemies on his way to the top.
             </p>
-            <p class="sectionText">
+            <p class="section-text">
               However, weakened from falling from the sun, the player’s health, represented through
               light, decreases when using attacks and movement. He will have to carefully think and
               navigate in this labyrinth of caverns.

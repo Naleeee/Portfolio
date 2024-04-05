@@ -14,7 +14,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
           </Transition>
           <div class="about-me-presentation">
             <p class="title">About me</p>
-            <p class="sectionText">
+            <p class="section-text">
               My name is Nathan. I'm a French <span class="highlighted">developer</span> currently
               studying at Epitech Technology. <br /><br />
               My passion for <span class="highlighted">technology</span> and
@@ -28,7 +28,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
           </div>
         </div>
         <div class="about-me-sub-section">
-          <p class="sectionText">
+          <p class="section-text">
             Nowadays, I'm fascinated by the almost infinite
             <span class="highlighted">possibilities</span> that technology offers. I love working on
             great projects that have a real impact on society and I'm always ready to discover new
@@ -39,7 +39,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
       <div class="about-hobbies-container">
         <div class="about-hobbies-header">
           <p class="title">Outside work, I'm a ...</p>
-          <div class="horizontalSeparator" />
+          <div class="horizontal-separator" />
         </div>
         <div class="about-hobbies-list">
           <div class="about-hobby-section">
@@ -47,7 +47,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
               <MusicCd />
               <p class="title">Music fan</p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               I find the amount of <span class="highlighted">emotion</span> that music can convey
               fascinating and the <span class="highlighted">diversity</span> of styles that make up
               this great art. I'm always keen to <span class="highlighted">discover</span> new
@@ -70,7 +70,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
               <EarthGlobe height="64px" />
               <p class="title">Traveler</p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               I've been lucky enough to <span class="highlighted">travel</span> to a number of
               countries, including South Korea, where I spent an exchange year at Keimyung
               University. I've also visited Sweden, Cyprus, the Azores archipelago and England on
@@ -85,7 +85,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
               <ModernJoystick />
               <p class="title">Gamer</p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               Passionate about video games since a very young age, I love spending time with friends
               <span class="highlighted">exploring</span> beautiful environments or finding the most
               <span class="highlighted">original</span> way to achieve my goal. <br />
@@ -289,9 +289,6 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
 
   .about-hobbies-list {
     gap: 100px;
-
-    .header {
-    }
   }
 
   .about-hobby-section {
