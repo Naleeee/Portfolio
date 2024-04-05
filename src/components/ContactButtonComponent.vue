@@ -20,6 +20,7 @@ function OpenDefaultMailApp() {
   background: var(--very-light-tangelo);
   transition: all 0.1s linear;
   box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+  cursor: pointer;
 }
 
 .contact-button-container:active {
