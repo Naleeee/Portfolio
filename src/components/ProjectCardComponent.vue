@@ -53,7 +53,7 @@ const redirectToProjectPage = (projectPage: string) => {
 <template>
 	<div class="project-card-container">
 		<div class="illustration" @click="redirectToProjectPage(projectPage)">
-			<img src="`/src/assets/images/Projects/FlareLogo.png`" :alt="`${imageAlt} logo`" />
+			<img src="/src/assets/images/Projects/FlareLogo.png" :alt="`${imageAlt} logo`" />
 		</div>
 		<div class="details">
 			<p class="description">{{ description }}</p>
