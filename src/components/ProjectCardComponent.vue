@@ -2,6 +2,7 @@
 import { onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import type { Router } from 'vue-router';
+import DotfilesLogoOutline from '@/assets/images/Projects/DotfilesLogoOutline.svg';
 
 // Component props
 interface ImageComponentProps {
@@ -53,7 +54,27 @@ const redirectToProjectPage = (projectPage: string) => {
 <template>
 	<div class="project-card-container">
 		<div class="illustration" @click="redirectToProjectPage(projectPage)">
-			<img :src="`../assets/images/Projects/${imagePath}.png`" :alt="`${imageAlt} logo`" />
+			<img
+				v-if="projectPage === 'medali'"
+				src="/src/assets/images/Projects/MedaliLogo.png"
+				:alt="`${imageAlt} logo`"
+			/>
+			<img
+				v-else-if="projectPage === 'flare'"
+				src="/src/assets/images/Projects/FlareLogo.png"
+				:alt="`${imageAlt} logo`"
+			/>
+			<img
+				v-else-if="projectPage === 'area21'"
+				src="/src/assets/images/Projects/Area21Logo.png"
+				:alt="`${imageAlt} logo`"
+			/>
+			<img
+				v-else-if="projectPage === 'bomberman'"
+				src="/src/assets/images/Projects/BombermanLogo.png"
+				:alt="`${imageAlt} logo`"
+			/>
+			<DotfilesLogoOutline class="project-image" v-else-if="projectPage === 'dotfiles'" />
 		</div>
 		<div class="details">
 			<p class="description">{{ description }}</p>
@@ -94,6 +115,16 @@ const redirectToProjectPage = (projectPage: string) => {
 		max-width: 70%;
 		max-height: 70%;
 	}
+}
+
+.project-image {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	max-width: 70%;
+	max-height: 70%;
+	object-fit: contain;
 }
 
 .illustration:hover {
