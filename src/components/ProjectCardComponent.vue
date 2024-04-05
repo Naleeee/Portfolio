@@ -2,7 +2,6 @@
 import { onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import type { Router } from 'vue-router';
-import DotfilesLogoOutline from '@/assets/images/Projects/DotfilesLogoOutline.svg';
 
 // Component props
 interface ImageComponentProps {
@@ -74,7 +73,11 @@ const redirectToProjectPage = (projectPage: string) => {
 				src="/src/assets/images/Projects/BombermanLogo.png"
 				:alt="`${imageAlt} logo`"
 			/>
-			<DotfilesLogoOutline class="project-image" v-else-if="projectPage === 'dotfiles'" />
+			<img
+				v-else-if="projectPage === 'dotfiles'"
+				src="/src/assets/images/Projects/DotfilesLogoOutline.png"
+				:alt="`${imageAlt} logo`"
+			/>
 		</div>
 		<div class="details">
 			<p class="description">{{ description }}</p>
