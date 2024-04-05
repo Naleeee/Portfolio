@@ -6,12 +6,12 @@
   font-weight: normal;
 }
 
-div.horizontalSeparator {
+div.horizontal-separator {
   height: 1px;
   background-color: var(--black);
 }
 
-div.verticalSeparator {
+div.vertical-separator {
   min-width: 2px;
   background-color: var(--very-light-tangelo);
 }
@@ -25,23 +25,12 @@ span.highlighted {
   color: var(--independance);
 }
 
-p.sectionText {
-  font-family: Montserrat;
+p.section-text {
+  font-family: Montserrat, sans-serif;
   font-size: 16px;
   line-height: 28px;
 
-  @media (min-width: 1401px) {
-    font-size: 18px;
-    line-height: 28px;
-  }
-}
-
-p.quoteText {
-  font-family: Montserrat;
-  font-size: 16px;
-  line-height: 28px;
-
-  @media (min-width: 1401px) {
+  @media (width >= 1401px) {
     font-size: 18px;
     line-height: 28px;
   }

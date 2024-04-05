@@ -63,7 +63,7 @@ function scrollToContent() {
         <div class="content">
           <div class="side-image">
             <div class="text-container">
-              <p class="sectionText">
+              <p class="section-text">
                 Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a
                 group of 6, we created a game engine based on an ECSE style. This game engine is
                 built using the Raylib graphic library. With this game engine, we needed to create a
@@ -89,14 +89,14 @@ function scrollToContent() {
         <div class="content">
           <div class="text-container">
             <div class="quote">
-              <div class="verticalSeparator" />
-              <p class="quoteText">
+              <div class="vertical-separator" />
+              <p class="section-text">
                 The game takes place in a child’s room where everything is modelized in 3D. The
                 camera only move between different elements to display the different menus and the
                 game scene.
               </p>
             </div>
-            <p class="sectionText">
+            <p class="section-text">
               Either in solo or multiplayer game, the goal is to drop bombs on the playground to
               kill every enemies and be the last player alive. By breaking walls, players can obtain
               power-ups such as increased speed, more range or more bombs.
