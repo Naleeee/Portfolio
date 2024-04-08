@@ -40,8 +40,7 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Discover the project'"
-            :link="'https://github.com/Naleeee/Dotfiles'"
-          />
+            :link="'https://github.com/Naleeee/Dotfiles'" />
         </div>
         <Transition name="fade" appear>
           <video controls autoplay loop muted>
@@ -54,8 +53,7 @@ function scrollToContent() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToContent"
-        class="icon"
-      />
+        class="icon" />
     </div>
     <div class="project-content-container" ref="content">
       <div class="project-section-container">

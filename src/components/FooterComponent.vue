@@ -23,15 +23,13 @@ function OpenDefaultMailApp() {
         :size="40"
         stroke-width="1"
         style="cursor: pointer"
-        @click="OpenGithub"
-      />
+        @click="OpenGithub" />
       <IconBrandLinkedin
         color="var(--white)"
         :size="40"
         stroke-width="1"
         style="cursor: pointer"
-        @click="OpenLinkedin"
-      />
+        @click="OpenLinkedin" />
     </div>
     <div class="footer-links-container">
       <router-link to="/" class="footer-link">Home</router-link>

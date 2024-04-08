@@ -41,8 +41,7 @@ function scrollToProjectsList() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToProjectsList"
-        class="icon"
-      />
+        class="icon" />
     </div>
 
     <div class="home-work-container" ref="projectsList">
@@ -57,8 +56,7 @@ function scrollToProjectsList() {
             :description="'Hospital bed management software'"
             :projectPage="'medali'"
             :imagePath="'MedaliLogo'"
-            :imageAlt="'Medali project card'"
-          />
+            :imageAlt="'Medali project card'" />
           <div class="double">
             <ProjectCard
               class="flareProjectCard"
@@ -66,16 +64,14 @@ function scrollToProjectsList() {
               :description="'2D Platformer Video Game'"
               :projectPage="'flare'"
               :imagePath="'FlareLogo'"
-              :imageAlt="'Flare project card'"
-            />
+              :imageAlt="'Flare project card'" />
             <ProjectCard
               class="area21ProjectCard"
               :title="'Area 21'"
               :description="'IFTTT like web page and mobile app'"
               :projectPage="'area21'"
               :imagePath="'Area21Logo'"
-              :imageAlt="'Area 21 project card'"
-            />
+              :imageAlt="'Area 21 project card'" />
           </div>
           <div class="double">
             <ProjectCard
@@ -84,16 +80,14 @@ function scrollToProjectsList() {
               :description="'3D video game + game engine'"
               :projectPage="'bomberman'"
               :imagePath="'BombermanLogo'"
-              :imageAlt="'Bomberman Project'"
-            />
+              :imageAlt="'Bomberman Project'" />
             <ProjectCard
               class="dotfilesProjectCard"
               :title="'Dotfiles'"
               :description="'work configuration environment'"
               :projectPage="'dotfiles'"
               :imagePath="'DotfilesLogoOutline.svg'"
-              :imageAlt="'Dotfiles project card'"
-            />
+              :imageAlt="'Dotfiles project card'" />
           </div>
         </div>
       </Transition>

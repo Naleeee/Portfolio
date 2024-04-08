@@ -1,11 +1,21 @@
 {
   "$schema": "https://json.schemastore.org/prettierrc",
-  "plugins": [
-    "prettier-plugin-organize-imports"
-  ],
-  "semi": true,
-  "tabWidth": 2,
-  "singleQuote": true,
+  "plugins": ["prettier-plugin-organize-imports"],
+  "arrowParens": "always",
+  "bracketSpacing": true,
+  "bracketSameLine": true,
+  "embeddedLanguageFormatting": "auto",
+  "endOfLine": "lf",
+  "htmlWhitespaceSensitivity": "css",
+  "jsxSingleQuote": false,
   "printWidth": 100,
-  "trailingComma": "all"
+  "proseWrap": "preserve",
+  "quoteProps": "as-needed",
+  "semi": true,
+  "singleAttributePerLine": false,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "useTabs": false,
+  "vueIndentScriptAndStyle": false
 }

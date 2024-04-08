@@ -43,8 +43,7 @@ function OpenDefaultMailApp() {
         <button
           @click="toggleBurgerMenuState"
           :class="{ hamburger: true, 'hamburger--collapse': true, 'is-active': isActive }"
-          type="button"
-        >
+          type="button">
           <span class="hamburger-box">
             <span class="hamburger-inner"></span>
           </span>
