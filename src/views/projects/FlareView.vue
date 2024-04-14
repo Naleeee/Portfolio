@@ -100,14 +100,11 @@ function scrollToContent() {
               way back to the top, acquiring more power and abilities on his quest for revenge.
             </p>
           </div>
-          <Transition name="fade" appear>
-            <img
-              class="player-preview"
-              src="/src/assets/images/Projects/Flare/PlayerPreview.gif"
-              alt="Player preview" />
-          </Transition>
         </div>
       </div>
+      <Transition name="fade" appear>
+        <img src="/src/assets/images/Projects/Flare/PlayerPreview.gif" alt="Player preview" />
+      </Transition>
       <Transition name="fade" appear>
         <img src="/src/assets/images/Projects/Flare/MapPreview.png" alt="Map preview" />
       </Transition>
