@@ -17,6 +17,11 @@ const router = createRouter({
       component: HomeView,
     },
     {
+      path: '/projects',
+      name: 'projects',
+      component: HomeView,
+    },
+    {
       path: '/about',
       name: 'about',
       component: AboutView,
