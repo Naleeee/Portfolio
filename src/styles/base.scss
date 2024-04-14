@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+div.horizontal-separator {
+  height: 1px;
+  background-color: var(--black);
+}
+
+div.vertical-separator {
+  min-width: 2px;
+  background-color: var(--very-light-tangelo);
+}
+
+p.default {
+  color: var(--black);
+}
+
+span.highlighted {
+  font-weight: bold;
+  color: var(--independance);
+}
+
+p.section-text {
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  line-height: 28px;
+
+  @media (width >= 1401px) {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+.icon {
+  cursor: pointer;
+}
