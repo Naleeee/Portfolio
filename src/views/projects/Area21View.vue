@@ -40,7 +40,7 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Discover the project'"
-            :link="'https://gitlab.com/epitech-it-2025/benjamin/area-21'" />
+            :link="'https://github.com/Naleeee/Area-21'" />
         </div>
         <Transition name="fade" appear>
           <img
