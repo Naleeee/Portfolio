@@ -23,7 +23,7 @@ const toggleBurgerMenuState = () => {
 
 function OpenDefaultMailApp() {
   toggleBurgerMenuState();
-  window.location.href = 'mailto:nthn.lemale@gmail.com?subject=Test%20subject&body=Test%message';
+  window.location.href = 'mailto:nthn.lemale@gmail.com';
 }
 </script>
 
@@ -180,11 +180,15 @@ function OpenDefaultMailApp() {
     top: 0;
     right: 0;
     height: 100%;
-    width: 250px; /* Adjust width as needed */
-    background-color: var(--white); /* Adjust background color as needed */
-    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1); /* Optional: Add box shadow for a nicer effect */
+    width: 250px;
+    /* Adjust width as needed */
+    background-color: var(--white);
+    /* Adjust background color as needed */
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    /* Optional: Add box shadow for a nicer effect */
     transform: translateX(100%);
-    transition: transform 0.3s ease-out; /* Transition for smooth sliding animation */
+    transition: transform 0.3s ease-out;
+    /* Transition for smooth sliding animation */
   }
 
   .menu-links ul {

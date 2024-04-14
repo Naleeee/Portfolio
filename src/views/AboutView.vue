@@ -13,7 +13,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
             <img src="/src/assets/images/BlossomLeft.jpg" alt="Profile picture" />
           </Transition>
           <div class="about-me-presentation">
-            <p class="title">About me</p>
+            <h1 class="title">About me</h1>
             <p class="section-text">
               My name is Nathan. I'm a French <span class="highlighted">developer</span> currently
               studying at Epitech Technology. <br /><br />
@@ -198,6 +198,7 @@ import MusicCd from '@/assets/icons/MusicCd.svg';
 .about-hobby-illustration {
   display: inline-block;
   width: fit-content;
+
   img {
     max-width: 100%;
     height: auto;

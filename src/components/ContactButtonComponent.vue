@@ -1,6 +1,6 @@
 <script setup lang="ts">
 function OpenDefaultMailApp() {
-  window.location.href = 'mailto:nthn.lemale@gmail.com?subject=Test%20subject&body=Test%message';
+  window.location.href = 'mailto:nthn.lemale@gmail.com';
 }
 </script>
 

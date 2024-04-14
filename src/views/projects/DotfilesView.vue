@@ -20,7 +20,7 @@ function scrollToContent() {
       <div class="project-home-content">
         <div class="project-home-presentation">
           <div class="header">
-            <p class="title">Dotfiles</p>
+            <h1 class="title">Dotfiles</h1>
             <p class="description">Personal configuration of development tools</p>
           </div>
           <div class="summary">

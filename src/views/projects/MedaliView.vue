@@ -20,7 +20,7 @@ function scrollToContent() {
       <div class="project-home-content">
         <div class="project-home-presentation">
           <div class="header">
-            <p class="title">Medali</p>
+            <h1 class="title">Medali</h1>
             <p class="description">
               Windows desktop application to optimize hospital bed management
             </p>

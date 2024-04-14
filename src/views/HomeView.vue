@@ -22,7 +22,7 @@ function scrollToProjectsList() {
         </Transition>
         <div class="home-me-presentation">
           <div class="header">
-            <p class="title">Hey there, I'm Nathan &#128075;</p>
+            <h1 class="title">Hey there, I'm Nathan &#128075;</h1>
             <div class="horizontal-separator" />
             <p class="quote">
               I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
@@ -250,6 +250,7 @@ function scrollToProjectsList() {
 
   .home-work-container {
     padding: 50px 0px;
+
     .header {
       max-width: 1320px;
 

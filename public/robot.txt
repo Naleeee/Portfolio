@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nathanlemale.com/sitemap.xml
