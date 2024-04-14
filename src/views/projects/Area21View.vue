@@ -20,7 +20,7 @@ function scrollToContent() {
       <div class="project-home-content">
         <div class="project-home-presentation">
           <div class="header">
-            <p class="title">Area 21</p>
+            <h1 class="title">Area 21</h1>
             <p class="description">Mobile app and web page recreating self IFTTT management</p>
           </div>
           <div class="summary">

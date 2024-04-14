@@ -20,7 +20,7 @@ function scrollToContent() {
       <div class="project-home-content">
         <div class="project-home-presentation">
           <div class="header">
-            <p class="title">Flare</p>
+            <h1 class="title">Flare</h1>
             <p class="description">A 2D platformer game based on light management</p>
           </div>
           <div class="summary">
