@@ -27,33 +27,41 @@ const router = createRouter({
       component: NotFoundView,
     },
     {
-      path: '/medali',
+      path: '/projects/medali',
       name: 'medali',
       component: MedaliView,
     },
     {
-      path: '/flare',
+      path: '/projects/flare',
       name: 'flare',
       component: FlareView,
     },
     {
-      path: '/area21',
+      path: '/projects/area21',
       name: 'area21',
       component: Area21View,
     },
     {
-      path: '/dotfiles',
+      path: '/projects/dotfiles',
       name: 'dotfiles',
       component: DotfilesView,
     },
     {
-      path: '/bomberman',
-      name: 'bomberma',
+      path: '/projects/bomberman',
+      name: 'bomberman',
       component: BombermanView,
     },
   ],
-  scrollBehavior() {
-    return { top: 0, left: 0 };
+  scrollBehavior(to) {
+    if (to.path === '/projects' || to.path === '/projects/') {
+      return new Promise(() => {
+        setTimeout(() => {
+          router.push('/');
+        }, 500);
+      });
+    } else {
+      return { top: 0, left: 0 };
+    }
   },
 });
 

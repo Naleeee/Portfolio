@@ -26,19 +26,19 @@ const redirectToProjectPage = (projectPage: string) => {
   if (router) {
     switch (projectPage) {
       case 'medali':
-        router.push('/medali');
+        router.push('/projects/medali');
         break;
       case 'flare':
-        router.push('/flare');
+        router.push('/projects/flare');
         break;
       case 'area21':
-        router.push('/area21');
+        router.push('/projects/area21');
         break;
       case 'dotfiles':
-        router.push('/dotfiles');
+        router.push('/projects/dotfiles');
         break;
       case 'bomberman':
-        router.push('/bomberman');
+        router.push('/projects/bomberman');
         break;
       default:
         console.error('Invalid projectPage parameter', projectPage);
@@ -56,28 +56,23 @@ const redirectToProjectPage = (projectPage: string) => {
       <img
         v-if="projectPage === 'medali'"
         src="/src/assets/images/Projects/MedaliLogo.png"
-        :alt="`${imageAlt} logo`"
-      />
+        :alt="`${imageAlt} logo`" />
       <img
         v-else-if="projectPage === 'flare'"
         src="/src/assets/images/Projects/FlareLogo.png"
-        :alt="`${imageAlt} logo`"
-      />
+        :alt="`${imageAlt} logo`" />
       <img
         v-else-if="projectPage === 'area21'"
         src="/src/assets/images/Projects/Area21Logo.png"
-        :alt="`${imageAlt} logo`"
-      />
+        :alt="`${imageAlt} logo`" />
       <img
         v-else-if="projectPage === 'bomberman'"
         src="/src/assets/images/Projects/BombermanLogo.png"
-        :alt="`${imageAlt} logo`"
-      />
+        :alt="`${imageAlt} logo`" />
       <img
         v-else-if="projectPage === 'dotfiles'"
         src="/src/assets/images/Projects/DotfilesLogoOutline.png"
-        :alt="`${imageAlt} logo`"
-      />
+        :alt="`${imageAlt} logo`" />
     </div>
     <div class="details">
       <p class="description">{{ description }}</p>

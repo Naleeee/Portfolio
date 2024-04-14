@@ -40,8 +40,7 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Discover the project'"
-            :link="'https://github.com/Naleeee/Bomberman'"
-          />
+            :link="'https://github.com/Naleeee/Bomberman'" />
         </div>
         <Transition name="fade" appear>
           <video controls autoplay loop muted>
@@ -54,8 +53,7 @@ function scrollToContent() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToContent"
-        class="icon"
-      />
+        class="icon" />
     </div>
     <div class="project-content-container" ref="content">
       <div class="project-section-container">
@@ -82,8 +80,7 @@ function scrollToContent() {
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      />
+        allowfullscreen />
       <div class="project-section-container">
         <p class="title">Game Design</p>
         <div class="content">

@@ -42,14 +42,12 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Discover the project'"
-            :link="'https://medali.fr/'"
-          />
+            :link="'https://medali.fr/'" />
         </div>
         <Transition name="fade" appear>
           <img
             src="/src/assets/images/Projects/Medali/Service.png"
-            alt="Medali home illustration"
-          />
+            alt="Medali home illustration" />
         </Transition>
       </div>
       <IconChevronDown
@@ -57,8 +55,7 @@ function scrollToContent() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToContent"
-        class="icon"
-      />
+        class="icon" />
     </div>
     <div class="project-content-container" ref="content">
       <div class="project-section-container">
@@ -79,8 +76,7 @@ function scrollToContent() {
           <Transition name="fade" appear>
             <img
               src="/src/assets/images/Projects/Medali/Login.png"
-              alt="medali home illustration"
-            />
+              alt="medali home illustration" />
           </Transition>
         </div>
       </div>
@@ -90,8 +86,7 @@ function scrollToContent() {
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      />
+        allowfullscreen />
       <div class="project-section-container">
         <p class="title">What is MEDALI ?</p>
         <div class="content">
@@ -114,8 +109,7 @@ function scrollToContent() {
             <Transition name="fade" appear>
               <img
                 src="/src/assets/images/Projects/Medali/LogoSmall.png"
-                alt="medali home illustration"
-              />
+                alt="medali home illustration" />
             </Transition>
           </div>
         </div>

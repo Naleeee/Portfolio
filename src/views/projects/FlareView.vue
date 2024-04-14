@@ -40,8 +40,7 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Try it now !'"
-            :link="'https://naleeee.itch.io/flare'"
-          />
+            :link="'https://naleeee.itch.io/flare'" />
         </div>
         <Transition name="fade" appear>
           <img src="/src/assets/images/Projects/FlareLogo.png" alt="Flare logo" />
@@ -52,8 +51,7 @@ function scrollToContent() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToContent"
-        class="icon"
-      />
+        class="icon" />
     </div>
     <div class="project-content-container" ref="content">
       <div class="project-section-container">
@@ -83,8 +81,7 @@ function scrollToContent() {
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      />
+        allowfullscreen />
       <div class="project-section-container">
         <p class="title">Game story</p>
         <div class="content">
@@ -107,8 +104,7 @@ function scrollToContent() {
             <img
               class="player-preview"
               src="/src/assets/images/Projects/Flare/PlayerPreview.gif"
-              alt="Player preview"
-            />
+              alt="Player preview" />
           </Transition>
         </div>
       </div>

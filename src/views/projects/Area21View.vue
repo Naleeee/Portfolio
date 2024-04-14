@@ -40,14 +40,12 @@ function scrollToContent() {
           <ButtonComponent
             style="margin-top: 20px"
             :text="'Discover the project'"
-            :link="'https://gitlab.com/epitech-it-2025/benjamin/area-21'"
-          />
+            :link="'https://gitlab.com/epitech-it-2025/benjamin/area-21'" />
         </div>
         <Transition name="fade" appear>
           <img
             src="/src/assets/images/Projects/Area21/WhatIsAnArea.png"
-            alt="Area 21 home illustration"
-          />
+            alt="Area 21 home illustration" />
         </Transition>
       </div>
       <IconChevronDown
@@ -55,8 +53,7 @@ function scrollToContent() {
         :size="100"
         stroke-width="0.5"
         @click="scrollToContent"
-        class="icon"
-      />
+        class="icon" />
     </div>
     <div class="project-content-container" ref="content">
       <div class="project-section-container">
@@ -73,8 +70,7 @@ function scrollToContent() {
             <Transition name="fade" appear>
               <img
                 src="/src/assets/images/Projects/Area21Logo.png"
-                alt="Area 21 home illustration"
-              />
+                alt="Area 21 home illustration" />
             </Transition>
           </div>
         </div>
@@ -100,8 +96,7 @@ function scrollToContent() {
       <Transition name="fade" appear>
         <img
           src="/src/assets/images/Projects/Area21/WebPreview.png"
-          alt="Area 21 home illustration"
-        />
+          alt="Area 21 home illustration" />
       </Transition>
     </div>
   </div>
