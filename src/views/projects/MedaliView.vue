@@ -21,9 +21,7 @@ function scrollToContent() {
         <div class="project-home-presentation">
           <div class="header">
             <h1 class="title">Medali</h1>
-            <p class="description">
-              Windows desktop application to optimize hospital bed management
-            </p>
+            <p class="description">Hospital bed management tool optimizer</p>
           </div>
           <div class="summary">
             <div class="point">
@@ -36,7 +34,7 @@ function scrollToContent() {
             </div>
             <div class="point">
               <IconCode color="var(--black)" :size="40" stroke-width="1" />
-              <p>C# Maui, Dotnet 7.0, Docker</p>
+              <p>Vue, Dotnet 7.0, Docker</p>
             </div>
           </div>
           <ButtonComponent
@@ -81,7 +79,7 @@ function scrollToContent() {
         </div>
       </div>
       <iframe
-        src="https://www.youtube.com/embed/dCrQlYroNXI?si=NElnwAKqSOgr8HEb"
+        src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
         title="YouTube video player"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
@@ -102,8 +100,8 @@ function scrollToContent() {
               </div>
 
               <p class="section-text">
-                That's why, with the advice of specialists, we decided to create a desktop
-                application to manage and optimize hospital beds.
+                That's why, with the advice of specialists, we decided to create a website to manage
+                and optimize hospital beds.
               </p>
             </div>
             <Transition name="fade" appear>
