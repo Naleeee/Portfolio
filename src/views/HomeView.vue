@@ -28,9 +28,9 @@ function scrollToProjectsList() {
               I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
               a <span class="highlighted">new discovery</span> !
             </p>
-            <p class="situation">
-              Currently studying at Epitech and exchange student at Keimyung University in South
-              Korea.
+            <p class="quote">
+              Currently studying at <span class="highlighted">Epitech</span> for my 5th year and
+              working at <span class="highlighted">Yalink</span>.
             </p>
           </div>
           <IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
