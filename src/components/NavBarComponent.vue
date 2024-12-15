@@ -181,14 +181,11 @@ function OpenDefaultMailApp() {
     right: 0;
     height: 100%;
     width: 250px;
-    /* Adjust width as needed */
     background-color: var(--white);
-    /* Adjust background color as needed */
     box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
-    /* Optional: Add box shadow for a nicer effect */
     transform: translateX(100%);
     transition: transform 0.3s ease-out;
-    /* Transition for smooth sliding animation */
+    z-index: 1;
   }
 
   .menu-links ul {
