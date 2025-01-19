@@ -17,9 +17,10 @@ useClickOutside(
   },
   excludeRef,
 );
-const toggleBurgerMenuState = () => {
+
+function toggleBurgerMenuState() {
   isActive.value = !isActive.value;
-};
+}
 
 function OpenDefaultMailApp() {
   toggleBurgerMenuState();
@@ -34,8 +35,8 @@ function OpenDefaultMailApp() {
       <div class="header-links-container">
         <router-link to="/" class="header-link">Home</router-link>
         <router-link to="/about" class="header-link">About</router-link>
-        <a href="/Public/Files/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE" class="header-link"
-          >Resume</a
+        <a href="/Files/CV_Nathan_Lemale.pdf" download="CV_Nathan_Lemale.pdf" class="header-link"
+          >Download CV</a
         >
         <ContactButtonComponent />
       </div>
