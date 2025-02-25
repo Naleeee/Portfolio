@@ -35,9 +35,8 @@ function OpenDefaultMailApp() {
       <div class="header-links-container">
         <router-link to="/" class="header-link">Home</router-link>
         <router-link to="/about" class="header-link">About</router-link>
-        <a href="/Files/CV_Nathan_Lemale.pdf" download="CV_Nathan_Lemale.pdf" class="header-link"
-          >Download CV</a
-        >
+
+        <a href="/CV_Nathan_Lemale.pdf" target="_blank" class="header-link">View CV</a>
         <ContactButtonComponent />
       </div>
       <div class="burger-menu-container">
