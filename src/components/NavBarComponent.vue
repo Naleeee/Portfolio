@@ -57,13 +57,7 @@ function OpenDefaultMailApp() {
             <router-link to="/about" @click="toggleBurgerMenuState" class="header-link"
               >About</router-link
             >
-            <a
-              href="/src/public/Files/CV_Nathan_Lemale.pdf"
-              download="CV Nathan LEMALE"
-              class="header-link"
-              @click="toggleBurgerMenuState"
-              >Resume</a
-            >
+            <a href="/CV_Nathan_Lemale.pdf" target="_blank" class="header-link">View CV</a>
             <a href="#" @click="OpenDefaultMailApp" class="header-link">Contact me</a>
           </ul>
         </div>
