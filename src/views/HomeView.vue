@@ -3,6 +3,7 @@ import { ref } from 'vue';
 import { IconChevronDown } from '@tabler/icons-vue';
 import IconButtonComponent from '../components/IconButtonComponent.vue';
 import ProjectCard from '../components/ProjectCardComponent.vue';
+import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 
@@ -44,6 +45,12 @@ function scrollToProjectsList() {
         class="icon" />
     </div>
 
+    <div class="home-work-container" ref="projectsList">
+      <div class="header">
+        <p class="title">Explore my experiences</p>
+      </div>
+      <ExperienceSection />
+    </div>
     <div class="home-work-container" ref="projectsList">
       <div class="header">
         <p class="title">Discover my work</p>
