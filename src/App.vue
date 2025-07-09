@@ -11,7 +11,3 @@ import { Analytics } from '@vercel/analytics/vue';
   <RouterView />
   <Footer />
 </template>
-
-<style lang="scss">
-@import '@/styles/main.scss';
-</style>

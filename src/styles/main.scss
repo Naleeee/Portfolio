@@ -1,8 +1,8 @@
-@import './base';
-@import './fonts';
-@import './themes';
-@import './project';
-@import './animations';
+@use './base';
+@use './fonts';
+@use './themes';
+@use './project';
+@use './animations';
 
 #app {
   min-width: 100%;
