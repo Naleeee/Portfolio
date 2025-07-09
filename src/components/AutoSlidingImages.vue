@@ -17,7 +17,7 @@ const visibleImages = ref([]);
 const translateX = ref(0);
 
 const ITEM_WIDTH = 90;
-const SPEED = 1;
+const SPEED = 0.8;
 
 let animationFrame;
 let imagesNeeded = 0;
@@ -34,7 +34,7 @@ function getDisplayName(path) {
 function fillImages() {
   if (!container.value) return;
   const containerWidth = container.value.offsetWidth;
-  imagesNeeded = Math.ceil(containerWidth / ITEM_WIDTH) + 1;
+  imagesNeeded = Math.ceil(containerWidth / ITEM_WIDTH) + 2;
   visibleImages.value = [];
   let i = 0;
   while (visibleImages.value.length < imagesNeeded) {

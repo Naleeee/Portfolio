@@ -110,5 +110,3 @@ function scrollToContent() {
     </div>
   </div>
 </template>
-
-<style></style>

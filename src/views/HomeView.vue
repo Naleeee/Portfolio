@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { IconChevronDown } from '@tabler/icons-vue';
-import IconButtonComponent from '../components/IconButtonComponent.vue';
-import ProjectCard from '../components/ProjectCardComponent.vue';
+import IconButtonComponent from '@/components/IconButtonComponent.vue';
+import ProjectCard from '@/components/ProjectCardComponent.vue';
 import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
 import AutoSlidingImages from '@/components/AutoSlidingImages.vue';
 
@@ -95,19 +95,19 @@ function scrollToProjectsList() {
           </div>
           <div class="double">
             <ProjectCard
-              class="bombermanProjectCard"
-              :title="'Bomberman'"
-              :description="'3D video game + game engine'"
-              :projectPage="'bomberman'"
-              :imagePath="'BombermanLogo'"
-              :imageAlt="'Bomberman Project'" />
-            <ProjectCard
               class="dotfilesProjectCard"
               :title="'Dotfiles'"
               :description="'work configuration environment'"
               :projectPage="'dotfiles'"
               :imagePath="'DotfilesLogoOutline.svg'"
               :imageAlt="'Dotfiles project card'" />
+            <ProjectCard
+              class="bombermanProjectCard"
+              :title="'Bomberman'"
+              :description="'3D video game + game engine'"
+              :projectPage="'bomberman'"
+              :imagePath="'BombermanLogo'"
+              :imageAlt="'Bomberman Project'" />
           </div>
         </div>
       </Transition>
