@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import { IconUser, IconClock, IconCode, IconChevronDown } from '@tabler/icons-vue';
-import ButtonComponent from '../../components/ButtonComponent.vue';
+import { IconUser, IconClock, IconChevronDown } from '@tabler/icons-vue';
+import AutoSlidingImages from '@/components/AutoSlidingImages.vue';
+import ButtonComponent from '@/components/ButtonComponent.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -32,10 +33,22 @@ function scrollToContent() {
               <IconClock color="var(--black)" :size="40" stroke-width="1" />
               <p>Started September 2022</p>
             </div>
-            <div class="point">
-              <IconCode color="var(--black)" :size="40" stroke-width="1" />
-              <p>Vue, Dotnet 7.0, Docker</p>
-            </div>
+            <AutoSlidingImages
+              :images="[
+                '/src/assets/images/Projects/TechIcons/Vue.js.svg',
+                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
+                '/src/assets/images/Projects/TechIcons/Bulma.svg',
+                '/src/assets/images/Projects/TechIcons/Vite.js.svg',
+                '/src/assets/images/Projects/TechIcons/NET core.svg',
+                '/src/assets/images/Projects/TechIcons/Docker.svg',
+                '/src/assets/images/Projects/TechIcons/Jira.svg',
+                '/src/assets/images/Projects/TechIcons/Gitlab.svg',
+                '/src/assets/images/Projects/TechIcons/Figma.svg',
+                '/src/assets/images/Projects/TechIcons/Cypress.svg',
+                '/src/assets/images/Projects/TechIcons/SonarQube.svg',
+                '/src/assets/images/Projects/TechIcons/MySQL.svg',
+                '/src/assets/images/Projects/TechIcons/Confluence.svg',
+              ]" />
           </div>
           <ButtonComponent
             style="margin-top: 20px"

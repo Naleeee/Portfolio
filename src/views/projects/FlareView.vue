@@ -2,6 +2,7 @@
 import { ref } from 'vue';
 import { IconUser, IconClock, IconBrandUnity, IconChevronDown } from '@tabler/icons-vue';
 import ButtonComponent from '@/components/ButtonComponent.vue';
+import AutoSlidingImages from '@/components/AutoSlidingImages.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -32,6 +33,13 @@ function scrollToContent() {
               <IconClock color="var(--black)" :size="40" stroke-width="1" />
               <p>12 weeks</p>
             </div>
+            <AutoSlidingImages
+              :images="[
+                '/src/assets/images/Projects/TechIcons/Unity.svg',
+                '/src/assets/images/Projects/TechIcons/CSharp.svg',
+                '/src/assets/images/Projects/TechIcons/Jira.svg',
+                '/src/assets/images/Projects/TechIcons/GitHub.svg',
+              ]" />
             <div class="point">
               <IconBrandUnity color="var(--black)" :size="40" stroke-width="1" />
               <p>Unity Game Engine, C#</p>
