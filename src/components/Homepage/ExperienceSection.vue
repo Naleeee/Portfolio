@@ -3,6 +3,7 @@ import { ref, computed } from 'vue';
 import TagComponent from '@/components/TagComponent.vue';
 import ExperienceRow from '@/components/Homepage/ExperienceRow.vue';
 import { ExperiencesList } from '@/staticData/experiences';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 
 const activeExperience = ref(0);
 
@@ -32,7 +33,8 @@ function setActiveExperience(index: number) {
       <div class="description-container">
         <h2>{{ currentExperience.title }}</h2>
         <p v-html="currentExperience.description"></p>
-        <div class="tags">
+        <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
+        <div v-if="currentExperience.tags" class="tags">
           <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
         </div>
       </div>
@@ -74,6 +76,7 @@ function setActiveExperience(index: number) {
   gap: 20px;
   padding: 0px 30px;
   height: 100%;
+  width: 100%;
 
   p {
     text-align: justify;
@@ -87,7 +90,6 @@ function setActiveExperience(index: number) {
   flex-direction: column;
   max-height: 350px;
   overflow-y: auto;
-  scrollbar-gutter: stable;
 }
 
 .logo-container {
@@ -103,6 +105,7 @@ function setActiveExperience(index: number) {
 }
 .tags {
   display: flex;
+  width: 25vw;
   flex-wrap: wrap;
   gap: 10px;
 }
@@ -114,12 +117,12 @@ function setActiveExperience(index: number) {
   }
 
   .details-container {
-    width: 60%;
+    width: 24vw;
   }
 
   .list-container {
     width: 100%;
-    max-height: 450px;
+    max-height: 520px;
   }
 }
 
@@ -130,12 +133,12 @@ function setActiveExperience(index: number) {
   }
 
   .details-container {
-    width: 60%;
+    width: 24vw;
   }
 
   .list-container {
     width: 100%;
-    max-height: 450px;
+    max-height: 520px;
   }
 }
 </style>

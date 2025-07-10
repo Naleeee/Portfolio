@@ -13,4 +13,12 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  css: {
+    preprocessorOptions: {
+      scss: {
+        //@ts-expect-error
+        api: 'modern-compiler', // or 'modern'
+      },
+    },
+  },
 });
