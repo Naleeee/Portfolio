@@ -4,7 +4,7 @@ import { IconChevronDown } from '@tabler/icons-vue';
 import IconButtonComponent from '@/components/IconButtonComponent.vue';
 import ProjectCard from '@/components/ProjectCardComponent.vue';
 import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
-import AutoSlidingImages from '@/components/AutoSlidingImages.vue';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 
@@ -35,7 +35,7 @@ function scrollToProjectsList() {
               working at <span class="highlighted">Treefrog Therapeutics</span>.
             </p>
             <p class="quote">Favorite technologies:</p>
-            <AutoSlidingImages
+            <AutoSlidingPictures
               :images="[
                 '/src/assets/images/Projects/TechIcons/Vue.js.svg',
                 '/src/assets/images/Projects/TechIcons/TypeScript.svg',

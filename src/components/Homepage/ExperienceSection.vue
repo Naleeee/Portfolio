@@ -3,7 +3,7 @@ import { ref, computed } from 'vue';
 import TagComponent from '@/components/TagComponent.vue';
 import ExperienceRow from '@/components/Homepage/ExperienceRow.vue';
 import { ExperiencesList } from '@/staticData/experiences';
-import AutoSlidingImages from '@/components/AutoSlidingImages.vue';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 
 const activeExperience = ref(0);
 
@@ -33,7 +33,7 @@ function setActiveExperience(index: number) {
       <div class="description-container">
         <h2>{{ currentExperience.title }}</h2>
         <p v-html="currentExperience.description"></p>
-        <AutoSlidingImages v-if="currentExperience.technos" :images="currentExperience.technos" />
+        <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
         <div v-if="currentExperience.tags" class="tags">
           <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
         </div>

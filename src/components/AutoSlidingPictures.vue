@@ -1,28 +1,24 @@
-<script setup>
+<script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue';
 
 const props = defineProps({
   images: {
-    type: Array,
+    type: Array<string>,
     required: true,
-  },
-  title: {
-    type: String,
-    default: '',
   },
 });
 
-const container = ref(null);
-const visibleImages = ref([]);
+const container = ref<HTMLDivElement | null>(null);
+const visibleImages = ref<string[]>([]);
 const translateX = ref(0);
 
 const ITEM_WIDTH = 90;
 const SPEED = 0.8;
 
-let animationFrame;
+let animationFrame: number;
 let imagesNeeded = 0;
 
-function getDisplayName(path) {
+function getDisplayName(path: string) {
   const fileName = path.split('/').pop() || '';
   const baseName = fileName.replace(/\.[^/.]+$/, '');
   return baseName
