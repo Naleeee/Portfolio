@@ -1,6 +1,7 @@
 export const ExperiencesList = [
   {
     company: 'Treefrog Therapeutics',
+    link: 'https://treefrog.fr/',
     startDate: 'Apr 2025',
     endDate: 'Present',
     logo: 'TreefrogLogo.png',
@@ -21,6 +22,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Yalink',
+    link: 'https://yalink.fr/',
     startDate: 'Sep 2024',
     endDate: 'Feb 2025',
     logo: 'YalinkLogo.svg',
@@ -36,6 +38,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Keimyung University',
+    link: 'https://www.kmu.ac.kr/uni/eng/main.jsp',
     startDate: 'Aug 2023',
     endDate: 'Jun 2024',
     logo: 'KeimyungLogo.png',
@@ -52,6 +55,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Yalink',
+    link: 'https://yalink.fr/',
     startDate: 'Apr 2023',
     endDate: 'Aug 2023',
     logo: 'YalinkLogo.svg',
@@ -67,6 +71,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Medali',
+    link: 'https://medali.fr/',
     startDate: 'Sep 2023',
     endDate: 'Present',
     logo: 'MedaliLogo.png',
@@ -91,6 +96,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Epitech - Innovation Hub',
+    link: 'https://www.epitech.eu/',
     startDate: 'Jan 2022',
     endDate: 'Jul 2022',
     logo: 'EpitechLogo.png',
@@ -101,6 +107,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Premier Tech Digital',
+    link: 'https://www.ptdigital.com/',
     startDate: 'Jul 2021',
     endDate: 'Dec 2021',
     logo: 'PremierTechLogo.png',
@@ -111,6 +118,7 @@ export const ExperiencesList = [
   },
   {
     company: 'Epitech',
+    link: 'https://www.epitech.eu/',
     startDate: 'Sep 2020',
     endDate: 'Sep 2025',
     logo: 'EpitechLogo.png',

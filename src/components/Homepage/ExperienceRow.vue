@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { IconChevronRight } from '@tabler/icons-vue';
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 
 defineEmits(['click']);
 
@@ -12,17 +12,27 @@ const props = defineProps({
 });
 
 const isHovered = ref(false);
+
+const containerClass = computed(() => ({
+  container: true,
+  'is-active': props.isActive,
+}));
 </script>
 
 <template>
   <div
+    :class="containerClass"
     class="container"
     @mouseenter="isHovered = true"
     @mouseleave="isHovered = false"
     @click="$emit('click')">
-    <IconChevronRight v-if="isActive || isHovered" color="var(--black)" />
-    <h1>{{ props.companyName }}</h1>
-    <p>{{ props.startDate }} - {{ props.endDate }}</p>
+    <div class="icon-wrapper" :class="{ visible: isHovered || props.isActive }">
+      <IconChevronRight color="var(--black)" />
+    </div>
+    <div class="text-content">
+      <h1>{{ props.companyName }}</h1>
+      <p>{{ props.startDate }} - {{ props.endDate }}</p>
+    </div>
   </div>
 </template>
 
@@ -34,10 +44,10 @@ const isHovered = ref(false);
   flex-direction: row;
   width: 100%;
   height: 100%;
-  padding: 20px;
+  padding: 0px 20px;
   cursor: pointer;
   gap: 10px;
-  border-bottom: 1px solid var(--independance);
+  transition: background-color 0.3s ease;
 
   h1 {
     font-size: 20px;
@@ -50,6 +60,40 @@ const isHovered = ref(false);
     font-size: 12px;
     white-space: nowrap;
     flex-wrap: nowrap;
+  }
+
+  .container.is-active {
+    background-color: var(--dark-white);
+  }
+
+  .icon-wrapper {
+    opacity: 0;
+    transform: translateX(-10px);
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease;
+    display: flex;
+    align-items: center;
+  }
+
+  .icon-wrapper.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.text-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 65px;
+  border-bottom: 1px solid var(--independance);
+  padding: 0px 10px;
+
+  &:hover {
+    background-color: var(--dark-white);
   }
 }
 

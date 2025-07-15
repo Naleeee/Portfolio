@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue';
-import TagComponent from '@/components/TagComponent.vue';
-import ExperienceRow from '@/components/Homepage/ExperienceRow.vue';
-import { ExperiencesList } from '@/staticData/experiences';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import ExperienceRow from '@/components/Homepage/ExperienceRow.vue';
+import TagComponent from '@/components/TagComponent.vue';
+import { ExperiencesList } from '@/staticData/experiences';
+import { computed, ref } from 'vue';
 
 const activeExperience = ref(0);
 
@@ -17,8 +17,10 @@ const logoUrl = computed(() =>
 );
 
 function setActiveExperience(index: number) {
-  console.log('Setting active experience to:', index);
   activeExperience.value = index;
+}
+function OpenLink(link: string) {
+  window.open(link, '_blank');
 }
 </script>
 
@@ -29,7 +31,8 @@ function setActiveExperience(index: number) {
         v-if="logoUrl"
         :src="logoUrl"
         :alt="currentExperience.title + ' logo'"
-        style="max-width: 100%; max-height: 200px" />
+        style="max-width: 100%; max-height: 200px"
+        @click="OpenLink(currentExperience.link)" />
       <div class="description-container">
         <h2>{{ currentExperience.title }}</h2>
         <p v-html="currentExperience.description"></p>
@@ -68,6 +71,15 @@ function setActiveExperience(index: number) {
   align-items: center;
   justify-content: space-between;
   gap: 30px;
+
+  img {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
 }
 
 .description-container {
@@ -92,17 +104,6 @@ function setActiveExperience(index: number) {
   overflow-y: auto;
 }
 
-.logo-container {
-  width: 100%;
-  height: 200px;
-  background-color: var(--independance);
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 24px;
-}
 .tags {
   display: flex;
   width: 25vw;
