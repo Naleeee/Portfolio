@@ -15,7 +15,7 @@
     "css:lint:check": "npx stylelint '**/*.scss'"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "dependencies": {
     "@tabler/icons-vue": "^3.34.0",
