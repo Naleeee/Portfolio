@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import { IconUser, IconClock, IconCode, IconChevronDown } from '@tabler/icons-vue';
+import { IconUser, IconClock, IconChevronDown } from '@tabler/icons-vue';
 import ButtonComponent from '@/components/ButtonComponent.vue';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -26,16 +27,24 @@ function scrollToContent() {
           <div class="summary">
             <div class="point">
               <IconUser color="var(--black)" :size="40" stroke-width="1" />
-              <p>Mobile front-end developer, UX/UI Designer</p>
+              <p>Desktop/mobile front-end developer, UX/UI Designer</p>
             </div>
             <div class="point">
               <IconClock color="var(--black)" :size="40" stroke-width="1" />
               <p>8 weeks</p>
             </div>
-            <div class="point">
-              <IconCode color="var(--black)" :size="40" stroke-width="1" />
-              <p>Typescript, React Nativem, Next Js, Express Js</p>
-            </div>
+            <AutoSlidingPictures
+              :images="[
+                '/src/assets/images/Projects/TechIcons/React.svg',
+                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
+                '/src/assets/images/Projects/TechIcons/Android.svg',
+                '/src/assets/images/Projects/TechIcons/Next.js.svg',
+                '/src/assets/images/Projects/TechIcons/Express.svg',
+                '/src/assets/images/Projects/TechIcons/Docker.svg',
+                '/src/assets/images/Projects/TechIcons/Jira.svg',
+                '/src/assets/images/Projects/TechIcons/Gitlab.svg',
+                '/src/assets/images/Projects/TechIcons/Figma.svg',
+              ]" />
           </div>
           <ButtonComponent
             style="margin-top: 20px"
@@ -101,5 +110,3 @@ function scrollToContent() {
     </div>
   </div>
 </template>
-
-<style></style>

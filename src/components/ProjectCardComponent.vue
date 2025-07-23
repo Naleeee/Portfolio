@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted } from 'vue';
-import { useRouter } from 'vue-router';
 import type { Router } from 'vue-router';
+import { useRouter } from 'vue-router';
 
 // Component props
 interface ImageComponentProps {
@@ -112,6 +112,7 @@ const redirectToProjectPage = (projectPage: string) => {
     transform: translate(-50%, -50%);
     max-width: 70%;
     max-height: 70%;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
@@ -127,6 +128,10 @@ const redirectToProjectPage = (projectPage: string) => {
 
 .illustration:hover {
   box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.3);
+
+  img {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
 }
 
 .details {

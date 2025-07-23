@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { IconChevronDown } from '@tabler/icons-vue';
-import IconButtonComponent from '../components/IconButtonComponent.vue';
-import ProjectCard from '../components/ProjectCardComponent.vue';
+import IconButtonComponent from '@/components/IconButtonComponent.vue';
+import ProjectCard from '@/components/ProjectCardComponent.vue';
+import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 
@@ -25,13 +27,25 @@ function scrollToProjectsList() {
             <h1 class="title">Hey there, I'm Nathan &#128075;</h1>
             <div class="horizontal-separator" />
             <p class="quote">
-              I'm a passionate <span class="highlighted">developer</span>, always on the lookout for
-              a <span class="highlighted">new discovery</span> !
+              I'm a passionate <span class="highlighted">fullstack developer</span>, always on the
+              lookout for a <span class="highlighted">new discovery</span> !
             </p>
             <p class="quote">
               Currently studying at <span class="highlighted">Epitech</span> for my 5th year and
-              working at <span class="highlighted">Yalink</span>.
+              working at <span class="highlighted">Treefrog Therapeutics</span>.
             </p>
+            <p class="quote">Favorite technologies:</p>
+            <AutoSlidingPictures
+              :images="[
+                '/src/assets/images/Projects/TechIcons/Vue.js.svg',
+                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
+                '/src/assets/images/Projects/TechIcons/Express.svg',
+                '/src/assets/images/Projects/TechIcons/Lua.svg',
+                '/src/assets/images/Projects/TechIcons/Vim.svg',
+                '/src/assets/images/Projects/TechIcons/Jira.svg',
+                '/src/assets/images/Projects/TechIcons/Github.svg',
+                '/src/assets/images/Projects/TechIcons/Figma.svg',
+              ]" />
           </div>
           <IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
         </div>
@@ -44,6 +58,12 @@ function scrollToProjectsList() {
         class="icon" />
     </div>
 
+    <div class="home-work-container" ref="projectsList">
+      <div class="header">
+        <p class="title">Explore my experiences</p>
+      </div>
+      <ExperienceSection />
+    </div>
     <div class="home-work-container" ref="projectsList">
       <div class="header">
         <p class="title">Discover my work</p>
@@ -75,19 +95,19 @@ function scrollToProjectsList() {
           </div>
           <div class="double">
             <ProjectCard
-              class="bombermanProjectCard"
-              :title="'Bomberman'"
-              :description="'3D video game + game engine'"
-              :projectPage="'bomberman'"
-              :imagePath="'BombermanLogo'"
-              :imageAlt="'Bomberman Project'" />
-            <ProjectCard
               class="dotfilesProjectCard"
               :title="'Dotfiles'"
               :description="'work configuration environment'"
               :projectPage="'dotfiles'"
               :imagePath="'DotfilesLogoOutline.svg'"
               :imageAlt="'Dotfiles project card'" />
+            <ProjectCard
+              class="bombermanProjectCard"
+              :title="'Bomberman'"
+              :description="'3D video game + game engine'"
+              :projectPage="'bomberman'"
+              :imagePath="'BombermanLogo'"
+              :imageAlt="'Bomberman Project'" />
           </div>
         </div>
       </Transition>
