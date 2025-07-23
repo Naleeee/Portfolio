@@ -50,7 +50,7 @@ export const ExperiencesList = [
       '/src/assets/images/Projects/TechIcons/CSharp.svg',
       '/src/assets/images/Projects/TechIcons/C++.svg',
       '/src/assets/images/Projects/TechIcons/Jira.svg',
-      '/src/assets/images/Projects/TechIcons/Github.svg',
+      '/src/assets/images/Projects/TechIcons/GitHub.svg',
     ],
   },
   {

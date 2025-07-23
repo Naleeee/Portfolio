@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconChevronDown } from '@tabler/icons-vue';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
 import IconButtonComponent from '@/components/IconButtonComponent.vue';
 import ProjectCard from '@/components/ProjectCardComponent.vue';
-import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
-import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import { IconChevronDown } from '@tabler/icons-vue';
+import { ref } from 'vue';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 
@@ -43,7 +43,7 @@ function scrollToProjectsList() {
                 '/src/assets/images/Projects/TechIcons/Lua.svg',
                 '/src/assets/images/Projects/TechIcons/Vim.svg',
                 '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/Github.svg',
+                '/src/assets/images/Projects/TechIcons/GitHub.svg',
                 '/src/assets/images/Projects/TechIcons/Figma.svg',
               ]" />
           </div>
