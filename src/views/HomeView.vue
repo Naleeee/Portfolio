@@ -1,10 +1,18 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconChevronDown } from '@tabler/icons-vue';
+import ExpressLogo from '@/assets/images/Projects/TechIcons/Express.svg?url';
+import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
+import GitHubLogo from '@/assets/images/Projects/TechIcons/GitHub.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
+import LuaLogo from '@/assets/images/Projects/TechIcons/Lua.svg?url';
+import TypeScriptLogo from '@/assets/images/Projects/TechIcons/TypeScript.svg?url';
+import VimLogo from '@/assets/images/Projects/TechIcons/Vim.svg?url';
+import VueLogo from '@/assets/images/Projects/TechIcons/Vue.js.svg?url';
+import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
 import IconButtonComponent from '@/components/IconButtonComponent.vue';
 import ProjectCard from '@/components/ProjectCardComponent.vue';
-import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
-import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import { IconChevronDown } from '@tabler/icons-vue';
+import { ref } from 'vue';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 
@@ -37,14 +45,14 @@ function scrollToProjectsList() {
             <p class="quote">Favorite technologies:</p>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/Vue.js.svg',
-                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-                '/src/assets/images/Projects/TechIcons/Express.svg',
-                '/src/assets/images/Projects/TechIcons/Lua.svg',
-                '/src/assets/images/Projects/TechIcons/Vim.svg',
-                '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/Github.svg',
-                '/src/assets/images/Projects/TechIcons/Figma.svg',
+                { url: VueLogo, name: 'Vue.js' },
+                { url: TypeScriptLogo, name: 'TypeScript' },
+                { url: ExpressLogo, name: 'Express' },
+                { url: LuaLogo, name: 'Lua' },
+                { url: VimLogo, name: 'Vim' },
+                { url: JiraLogo, name: 'Jira' },
+                { url: GitHubLogo, name: 'GitHub' },
+                { url: FigmaLogo, name: 'Figma' },
               ]" />
           </div>
           <IconButtonComponent style="margin-top: 20px" :about="true" :link="'/about'" />
@@ -64,7 +72,7 @@ function scrollToProjectsList() {
       </div>
       <ExperienceSection />
     </div>
-    <div class="home-work-container" ref="projectsList">
+    <div class="home-work-container">
       <div class="header">
         <p class="title">Discover my work</p>
       </div>

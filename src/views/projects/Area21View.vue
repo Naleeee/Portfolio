@@ -1,8 +1,17 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconUser, IconClock, IconChevronDown } from '@tabler/icons-vue';
-import ButtonComponent from '@/components/ButtonComponent.vue';
+import AndroidLogo from '@/assets/images/Projects/TechIcons/Android.svg?url';
+import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
+import ExpressLogo from '@/assets/images/Projects/TechIcons/Express.svg?url';
+import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
+import GitLabLogo from '@/assets/images/Projects/TechIcons/GitLab.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
+import NextJsLogo from '@/assets/images/Projects/TechIcons/Next.js.svg?url';
+import ReactLogo from '@/assets/images/Projects/TechIcons/React.svg?url';
+import TypeScriptLogo from '@/assets/images/Projects/TechIcons/TypeScript.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import ButtonComponent from '@/components/ButtonComponent.vue';
+import { IconChevronDown, IconClock, IconUser } from '@tabler/icons-vue';
+import { ref } from 'vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -35,15 +44,15 @@ function scrollToContent() {
             </div>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/React.svg',
-                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-                '/src/assets/images/Projects/TechIcons/Android.svg',
-                '/src/assets/images/Projects/TechIcons/Next.js.svg',
-                '/src/assets/images/Projects/TechIcons/Express.svg',
-                '/src/assets/images/Projects/TechIcons/Docker.svg',
-                '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/Gitlab.svg',
-                '/src/assets/images/Projects/TechIcons/Figma.svg',
+                { url: ReactLogo, name: 'React' },
+                { url: TypeScriptLogo, name: 'TypeScript' },
+                { url: AndroidLogo, name: 'Android' },
+                { url: NextJsLogo, name: 'Next.js' },
+                { url: ExpressLogo, name: 'Express.js' },
+                { url: DockerLogo, name: 'Docker' },
+                { url: JiraLogo, name: 'Jira' },
+                { url: GitLabLogo, name: 'GitLab' },
+                { url: FigmaLogo, name: 'Figma' },
               ]" />
           </div>
           <ButtonComponent
