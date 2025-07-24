@@ -1,18 +1,18 @@
 <script setup lang="ts">
+import ExpressLogo from '@/assets/images/Projects/TechIcons/Express.svg?url';
+import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
+import GitHubLogo from '@/assets/images/Projects/TechIcons/GitHub.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
+import LuaLogo from '@/assets/images/Projects/TechIcons/Lua.svg?url';
+import TypeScriptLogo from '@/assets/images/Projects/TechIcons/TypeScript.svg?url';
+import VimLogo from '@/assets/images/Projects/TechIcons/Vim.svg?url';
+import VueLogo from '@/assets/images/Projects/TechIcons/Vue.js.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 import ExperienceSection from '@/components/Homepage/ExperienceSection.vue';
 import IconButtonComponent from '@/components/IconButtonComponent.vue';
 import ProjectCard from '@/components/ProjectCardComponent.vue';
 import { IconChevronDown } from '@tabler/icons-vue';
 import { ref } from 'vue';
-import ExpressLogo from '/src/assets/images/Projects/TechIcons/Express.svg?url';
-import FigmaLogo from '/src/assets/images/Projects/TechIcons/Figma.svg?url';
-import GitHubLogo from '/src/assets/images/Projects/TechIcons/GitHub.svg?url';
-import JiraLogo from '/src/assets/images/Projects/TechIcons/Jira.svg?url';
-import LuaLogo from '/src/assets/images/Projects/TechIcons/Lua.svg?url';
-import TypeScriptLogo from '/src/assets/images/Projects/TechIcons/TypeScript.svg?url';
-import VimLogo from '/src/assets/images/Projects/TechIcons/Vim.svg?url';
-import VueLogo from '/src/assets/images/Projects/TechIcons/Vue.js.svg?url';
 
 const projectsList = ref<null | HTMLDivElement>(null);
 

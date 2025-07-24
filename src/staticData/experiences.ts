@@ -1,3 +1,9 @@
+import CypressLogo from '@/assets/images/Projects/TechIcons/Cypress.svg?url';
+import ExpressLogo from '@/assets/images/Projects/TechIcons/Express.svg?url';
+import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
+import PostgreSQLLogo from '@/assets/images/Projects/TechIcons/PostgreSQL.svg?url';
+import TypeScriptLogo from '@/assets/images/Projects/TechIcons/TypeScript.svg?url';
+import VueLogo from '@/assets/images/Projects/TechIcons/Vue.js.svg?url';
 export const ExperiencesList = [
   {
     company: 'Treefrog Therapeutics',
@@ -12,12 +18,12 @@ export const ExperiencesList = [
       Easily import and centralize data throughout many teams.
     `,
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/Vue.js.svg', name: 'Vue.js' },
-      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
-      { url: '/src/assets/images/Projects/TechIcons/Express.svg', name: 'Express' },
-      { url: '/src/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
-      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
-      { url: '/src/assets/images/Projects/TechIcons/PostgreSQL.svg', name: 'Postgres SQL' },
+      { url: VueLogo, name: 'Vue.js' },
+      { url: TypeScriptLogo, name: 'TypeScript' },
+      { url: ExpressLogo, name: 'Express' },
+      { url: CypressLogo, name: 'Cypress' },
+      { url: FigmaLogo, name: 'Figma' },
+      { url: PostgreSQLLogo, name: 'Postgres SQL' },
     ],
   },
   {
@@ -30,10 +36,10 @@ export const ExperiencesList = [
     description:
       'Development of a web application to help freelancers find jobs and manage their projects. Uses nhost and hasura for simple backend and database management. Integration of AI features to enhance salesman experience and productivity.',
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
-      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
-      { url: '/src/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
-      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
+      { url: '@/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
+      { url: '@/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '@/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
+      { url: '@/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
     ],
   },
   {
@@ -46,11 +52,11 @@ export const ExperiencesList = [
     description:
       'Exchange program in South Korea. Development of multiple 2D and 3D games using Unity and C#. IA bosses, level design multiplayer and game mechanics implementation.',
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/Unity.svg', name: 'Unity' },
-      { url: '/src/assets/images/Projects/TechIcons/CSharp.svg', name: 'CSharp' },
-      { url: '/src/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
-      { url: '/src/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
-      { url: '/src/assets/images/Projects/TechIcons/GitHub.svg', name: 'GitHub' },
+      { url: '@/assets/images/Projects/TechIcons/Unity.svg', name: 'Unity' },
+      { url: '@/assets/images/Projects/TechIcons/CSharp.svg', name: 'CSharp' },
+      { url: '@/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
+      { url: '@/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
+      { url: '@/assets/images/Projects/TechIcons/GitHub.svg', name: 'GitHub' },
     ],
   },
   {
@@ -63,10 +69,10 @@ export const ExperiencesList = [
     description:
       'Creation of a web application to help freelancers find jobs and manage their projects. UI design and improvement of existing project.',
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
-      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
-      { url: '/src/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
-      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
+      { url: '@/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
+      { url: '@/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '@/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
+      { url: '@/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
     ],
   },
   {
@@ -79,19 +85,19 @@ export const ExperiencesList = [
     description:
       "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare profesionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/Vue.js.svg', name: 'Vue.js' },
-      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
-      { url: '/src/assets/images/Projects/TechIcons/Bulma.svg', name: 'Bulma' },
-      { url: '/src/assets/images/Projects/TechIcons/Vite.js.svg', name: 'Vite.js' },
-      { url: '/src/assets/images/Projects/TechIcons/NET core.svg', name: '.NET Core' },
-      { url: '/src/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
-      { url: '/src/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
-      { url: '/src/assets/images/Projects/TechIcons/GitLab.svg', name: 'GitLab' },
-      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
-      { url: '/src/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
-      { url: '/src/assets/images/Projects/TechIcons/SonarQube.svg', name: 'SonarQube' },
-      { url: '/src/assets/images/Projects/TechIcons/MySQL.svg', name: 'MySQL' },
-      { url: '/src/assets/images/Projects/TechIcons/Confluence.svg', name: 'Confluence' },
+      { url: '@/assets/images/Projects/TechIcons/Vue.js.svg', name: 'Vue.js' },
+      { url: '@/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '@/assets/images/Projects/TechIcons/Bulma.svg', name: 'Bulma' },
+      { url: '@/assets/images/Projects/TechIcons/Vite.js.svg', name: 'Vite.js' },
+      { url: '@/assets/images/Projects/TechIcons/NET core.svg', name: '.NET Core' },
+      { url: '@/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
+      { url: '@/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
+      { url: '@/assets/images/Projects/TechIcons/GitLab.svg', name: 'GitLab' },
+      { url: '@/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
+      { url: '@/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
+      { url: '@/assets/images/Projects/TechIcons/SonarQube.svg', name: 'SonarQube' },
+      { url: '@/assets/images/Projects/TechIcons/MySQL.svg', name: 'MySQL' },
+      { url: '@/assets/images/Projects/TechIcons/Confluence.svg', name: 'Confluence' },
     ],
   },
   {
@@ -126,13 +132,13 @@ export const ExperiencesList = [
     description:
       '5 years diplome including multiple IT sectors like low-level programming, object oriented, devops, web, cybersecurity...',
     technos: [
-      { url: '/src/assets/images/Projects/TechIcons/C.svg', name: 'C' },
-      { url: '/src/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
-      { url: '/src/assets/images/Projects/TechIcons/React.svg', name: 'React' },
-      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
-      { url: '/src/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
-      { url: '/src/assets/images/Projects/TechIcons/Python.svg', name: 'Python' },
-      { url: '/src/assets/images/Projects/TechIcons/Kubernetes.svg', name: 'Kubernetes' },
+      { url: '@/assets/images/Projects/TechIcons/C.svg', name: 'C' },
+      { url: '@/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
+      { url: '@/assets/images/Projects/TechIcons/React.svg', name: 'React' },
+      { url: '@/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '@/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
+      { url: '@/assets/images/Projects/TechIcons/Python.svg', name: 'Python' },
+      { url: '@/assets/images/Projects/TechIcons/Kubernetes.svg', name: 'Kubernetes' },
     ],
   },
 ];
