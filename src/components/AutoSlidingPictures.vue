@@ -13,7 +13,7 @@ const visibleImages = ref<Array<{ url: string; name: string }>>([]);
 const translateX = ref(0);
 
 const ITEM_WIDTH = 90;
-const SPEED = 0.8;
+const SPEED = 0.6;
 
 let animationFrame: number;
 let imagesNeeded = 0;
