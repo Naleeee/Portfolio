@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { IconBrandGithub } from '@tabler/icons-vue';
-import { IconBrandLinkedin } from '@tabler/icons-vue';
+import { IconBrandGithub, IconBrandLinkedin } from '@tabler/icons-vue';
 
 function OpenGithub() {
   window.open('https://github.com/Naleeee', '_blank');
@@ -37,7 +36,7 @@ function OpenDefaultMailApp() {
       <a href="/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE" class="footer-link">Resume</a>
       <a href="#" @click="OpenDefaultMailApp" class="footer-link">Contact me</a>
     </div>
-    <p class="footer-link">Nathan LEMALE - 2024</p>
+    <p class="footer-link">Nathan LEMALE - 2025</p>
   </div>
 </template>
 
