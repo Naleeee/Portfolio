@@ -1,7 +1,20 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconUser, IconClock, IconChevronDown } from '@tabler/icons-vue';
+import BulmaLogo from '@/assets/images/Projects/TechIcons/Bulma.svg?url';
+import ConfluenceLogo from '@/assets/images/Projects/TechIcons/Confluence.svg';
+import CypressLogo from '@/assets/images/Projects/TechIcons/Cypress.svg?url';
+import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
+import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
+import GitlabLogo from '@/assets/images/Projects/TechIcons/Gitlab.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
+import MySQLLogo from '@/assets/images/Projects/TechIcons/MySQL.svg?url';
+import DotNetLogo from '@/assets/images/Projects/TechIcons/NET core.svg?url';
+import SonarQubeLogo from '@/assets/images/Projects/TechIcons/SonarQube.svg?url';
+import TypeScriptLogo from '@/assets/images/Projects/TechIcons/TypeScript.svg?url';
+import ViteLogo from '@/assets/images/Projects/TechIcons/Vite.js.svg?url';
+import VueLogo from '@/assets/images/Projects/TechIcons/Vue.js.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import { IconChevronDown, IconClock, IconUser } from '@tabler/icons-vue';
+import { ref } from 'vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -34,19 +47,19 @@ function scrollToContent() {
             </div>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/Vue.js.svg',
-                '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-                '/src/assets/images/Projects/TechIcons/Bulma.svg',
-                '/src/assets/images/Projects/TechIcons/Vite.js.svg',
-                '/src/assets/images/Projects/TechIcons/NET core.svg',
-                '/src/assets/images/Projects/TechIcons/Docker.svg',
-                '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/Gitlab.svg',
-                '/src/assets/images/Projects/TechIcons/Figma.svg',
-                '/src/assets/images/Projects/TechIcons/Cypress.svg',
-                '/src/assets/images/Projects/TechIcons/SonarQube.svg',
-                '/src/assets/images/Projects/TechIcons/MySQL.svg',
-                '/src/assets/images/Projects/TechIcons/Confluence.svg',
+                { url: VueLogo, name: 'Vue.js' },
+                { url: TypeScriptLogo, name: 'TypeScript' },
+                { url: BulmaLogo, name: 'Bulma' },
+                { url: ViteLogo, name: 'Vite.js' },
+                { url: DotNetLogo, name: '.NET Core' },
+                { url: DockerLogo, name: 'Docker' },
+                { url: JiraLogo, name: 'Jira' },
+                { url: GitlabLogo, name: 'Gitlab' },
+                { url: FigmaLogo, name: 'Figma' },
+                { url: CypressLogo, name: 'Cypress' },
+                { url: SonarQubeLogo, name: 'SonarQube' },
+                { url: MySQLLogo, name: 'MySQL' },
+                { url: ConfluenceLogo, name: 'Confluence' },
               ]" />
           </div>
           <ButtonComponent

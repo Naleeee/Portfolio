@@ -1,10 +1,13 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconUser, IconClock, IconBrandUnity, IconChevronDown } from '@tabler/icons-vue';
-import ButtonComponent from '@/components/ButtonComponent.vue';
+import CSharpLogo from '@/assets/images/Projects/TechIcons/CSharp.svg?url';
+import GitHubLogo from '@/assets/images/Projects/TechIcons/GitHub.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
+import UnityLogo from '@/assets/images/Projects/TechIcons/Unity.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import ButtonComponent from '@/components/ButtonComponent.vue';
+import { IconBrandUnity, IconChevronDown, IconClock, IconUser } from '@tabler/icons-vue';
+import { ref } from 'vue';
 
-// Variables
 const content = ref<null | HTMLDivElement>(null);
 
 // Methods
@@ -35,10 +38,10 @@ function scrollToContent() {
             </div>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/Unity.svg',
-                '/src/assets/images/Projects/TechIcons/CSharp.svg',
-                '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/GitHub.svg',
+                { url: UnityLogo, name: 'Unity' },
+                { url: CSharpLogo, name: 'CSharp' },
+                { url: JiraLogo, name: 'Jira' },
+                { url: GitHubLogo, name: 'GitHub' },
               ]" />
             <div class="point">
               <IconBrandUnity color="var(--black)" :size="40" stroke-width="1" />

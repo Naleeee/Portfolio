@@ -1,8 +1,14 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconUser, IconClock, IconCode, IconChevronDown } from '@tabler/icons-vue';
-import ButtonComponent from '../../components/ButtonComponent.vue';
+import ArchLinuxLogo from '@/assets/images/Projects/TechIcons/Arch Linux.svg?url';
+import BashLogo from '@/assets/images/Projects/TechIcons/Bash.svg?url';
+import LinuxLogo from '@/assets/images/Projects/TechIcons/Linux.svg?url';
+import LuaLogo from '@/assets/images/Projects/TechIcons/Lua.svg?url';
+import OhMyZshLogo from '@/assets/images/Projects/TechIcons/Oh my zsh.svg?url';
+import VimLogo from '@/assets/images/Projects/TechIcons/Vim.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import { IconChevronDown, IconClock, IconCode, IconUser } from '@tabler/icons-vue';
+import { ref } from 'vue';
+import ButtonComponent from '../../components/ButtonComponent.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -35,12 +41,12 @@ function scrollToContent() {
             </div>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/Vim.svg',
-                '/src/assets/images/Projects/TechIcons/Lua.svg',
-                '/src/assets/images/Projects/TechIcons/Arch Linux.svg',
-                '/src/assets/images/Projects/TechIcons/Bash.svg',
-                '/src/assets/images/Projects/TechIcons/Oh my zsh.svg',
-                '/src/assets/images/Projects/TechIcons/Linux.svg',
+                { url: VimLogo, name: 'Vim' },
+                { url: LuaLogo, name: 'Lua' },
+                { url: ArchLinuxLogo, name: 'Arch Linux' },
+                { url: BashLogo, name: 'Bash' },
+                { url: OhMyZshLogo, name: 'Oh My Zsh' },
+                { url: LinuxLogo, name: 'Linux' },
               ]" />
             <div class="point">
               <IconCode color="var(--black)" :size="40" stroke-width="1" />

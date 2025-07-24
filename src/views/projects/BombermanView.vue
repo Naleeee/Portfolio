@@ -1,8 +1,14 @@
 <script setup lang="ts">
-import { ref } from 'vue';
-import { IconUser, IconClock, IconCode, IconChevronDown } from '@tabler/icons-vue';
-import ButtonComponent from '../../components/ButtonComponent.vue';
+import BlenderLogo from '@/assets/images/Projects/TechIcons/Blender.svg?url';
+import CPlusPlusLogo from '@/assets/images/Projects/TechIcons/C++.svg?url';
+import CMakeLogo from '@/assets/images/Projects/TechIcons/CMake.svg?url';
+import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
+import GitLabLogo from '@/assets/images/Projects/TechIcons/Gitlab.svg?url';
+import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
+import { IconChevronDown, IconClock, IconCode, IconUser } from '@tabler/icons-vue';
+import { ref } from 'vue';
+import ButtonComponent from '../../components/ButtonComponent.vue';
 
 // Variables
 const content = ref<null | HTMLDivElement>(null);
@@ -35,12 +41,12 @@ function scrollToContent() {
             </div>
             <AutoSlidingPictures
               :images="[
-                '/src/assets/images/Projects/TechIcons/C++.svg',
-                '/src/assets/images/Projects/TechIcons/Docker.svg',
-                '/src/assets/images/Projects/TechIcons/Jira.svg',
-                '/src/assets/images/Projects/TechIcons/CMake.svg',
-                '/src/assets/images/Projects/TechIcons/Gitlab.svg',
-                '/src/assets/images/Projects/TechIcons/Blender.svg',
+                { url: CPlusPlusLogo, name: 'C++' },
+                { url: CMakeLogo, name: 'CMake' },
+                { url: BlenderLogo, name: 'Blender' },
+                { url: DockerLogo, name: 'Docker' },
+                { url: JiraLogo, name: 'Jira' },
+                { url: GitLabLogo, name: 'GitLab' },
               ]" />
             <div class="point">
               <IconCode color="var(--black)" :size="40" stroke-width="1" />
