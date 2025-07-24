@@ -44,9 +44,7 @@ const containerClass = computed(() => ({
   flex-direction: row;
   width: 100%;
   height: 100%;
-  padding: 0px 20px;
   cursor: pointer;
-  gap: 10px;
   transition: background-color 0.3s ease;
 
   h1 {
@@ -91,6 +89,7 @@ const containerClass = computed(() => ({
   min-height: 65px;
   border-bottom: 1px solid var(--independance);
   padding: 0px 10px;
+  gap: 10px;
 
   &:hover {
     background-color: var(--dark-white);

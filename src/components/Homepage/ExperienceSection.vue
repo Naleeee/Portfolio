@@ -60,9 +60,10 @@ function OpenLink(link: string) {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 30px;
+  padding: 20px;
   width: 100%;
   max-width: 1400px;
+  gap: 20px;
 }
 
 .details-container {
@@ -86,7 +87,6 @@ function OpenLink(link: string) {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 0px 30px;
   height: 100%;
   width: 100%;
 
@@ -106,7 +106,6 @@ function OpenLink(link: string) {
 
 .tags {
   display: flex;
-  width: 25vw;
   flex-wrap: wrap;
   gap: 10px;
 }
@@ -119,6 +118,10 @@ function OpenLink(link: string) {
 
   .details-container {
     width: 24vw;
+  }
+
+  .description-container {
+    padding: 0px 30px;
   }
 
   .list-container {
@@ -135,6 +138,10 @@ function OpenLink(link: string) {
 
   .details-container {
     width: 24vw;
+  }
+
+  .description-container {
+    padding: 0px 30px;
   }
 
   .list-container {
