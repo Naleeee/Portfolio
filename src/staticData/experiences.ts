@@ -12,12 +12,12 @@ export const ExperiencesList = [
       Easily import and centralize data throughout many teams.
     `,
     technos: [
-      '/src/assets/images/Projects/TechIcons/Vue.js.svg',
-      '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-      '/src/assets/images/Projects/TechIcons/Express.svg',
-      '/src/assets/images/Projects/TechIcons/Cypress.svg',
-      '/src/assets/images/Projects/TechIcons/Figma.svg',
-      '/src/assets/images/Projects/TechIcons/PostGreSQL.svg',
+      { url: '/src/assets/images/Projects/TechIcons/Vue.js.svg', name: 'Vue.js' },
+      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '/src/assets/images/Projects/TechIcons/Express.svg', name: 'Express' },
+      { url: '/src/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
+      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
+      { url: '/src/assets/images/Projects/TechIcons/PostgreSQL.svg', name: 'Postgres SQL' },
     ],
   },
   {
@@ -30,10 +30,10 @@ export const ExperiencesList = [
     description:
       'Development of a web application to help freelancers find jobs and manage their projects. Uses nhost and hasura for simple backend and database management. Integration of AI features to enhance salesman experience and productivity.',
     technos: [
-      '/src/assets/images/Projects/TechIcons/Next.js.svg',
-      '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-      '/src/assets/images/Projects/TechIcons/GraphQL.svg',
-      '/src/assets/images/Projects/TechIcons/Figma.svg',
+      { url: '/src/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
+      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '/src/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
+      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
     ],
   },
   {
@@ -46,11 +46,11 @@ export const ExperiencesList = [
     description:
       'Exchange program in South Korea. Development of multiple 2D and 3D games using Unity and C#. IA bosses, level design multiplayer and game mechanics implementation.',
     technos: [
-      '/src/assets/images/Projects/TechIcons/Unity.svg',
-      '/src/assets/images/Projects/TechIcons/CSharp.svg',
-      '/src/assets/images/Projects/TechIcons/C++.svg',
-      '/src/assets/images/Projects/TechIcons/Jira.svg',
-      '/src/assets/images/Projects/TechIcons/GitHub.svg',
+      { url: '/src/assets/images/Projects/TechIcons/Unity.svg', name: 'Unity' },
+      { url: '/src/assets/images/Projects/TechIcons/CSharp.svg', name: 'CSharp' },
+      { url: '/src/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
+      { url: '/src/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
+      { url: '/src/assets/images/Projects/TechIcons/GitHub.svg', name: 'GitHub' },
     ],
   },
   {
@@ -63,10 +63,10 @@ export const ExperiencesList = [
     description:
       'Creation of a web application to help freelancers find jobs and manage their projects. UI design and improvement of existing project.',
     technos: [
-      '/src/assets/images/Projects/TechIcons/Next.js.svg',
-      '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-      '/src/assets/images/Projects/TechIcons/GraphQL.svg',
-      '/src/assets/images/Projects/TechIcons/Figma.svg',
+      { url: '/src/assets/images/Projects/TechIcons/Next.js.svg', name: 'Next.js' },
+      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '/src/assets/images/Projects/TechIcons/GraphQL.svg', name: 'GraphQL' },
+      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
     ],
   },
   {
@@ -79,19 +79,19 @@ export const ExperiencesList = [
     description:
       "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare profesionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
     technos: [
-      '/src/assets/images/Projects/TechIcons/Vue.js.svg',
-      '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-      '/src/assets/images/Projects/TechIcons/Bulma.svg',
-      '/src/assets/images/Projects/TechIcons/Vite.js.svg',
-      '/src/assets/images/Projects/TechIcons/NET core.svg',
-      '/src/assets/images/Projects/TechIcons/Docker.svg',
-      '/src/assets/images/Projects/TechIcons/Jira.svg',
-      '/src/assets/images/Projects/TechIcons/Gitlab.svg',
-      '/src/assets/images/Projects/TechIcons/Figma.svg',
-      '/src/assets/images/Projects/TechIcons/Cypress.svg',
-      '/src/assets/images/Projects/TechIcons/SonarQube.svg',
-      '/src/assets/images/Projects/TechIcons/MySQL.svg',
-      '/src/assets/images/Projects/TechIcons/Confluence.svg',
+      { url: '/src/assets/images/Projects/TechIcons/Vue.js.svg', name: 'Vue.js' },
+      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '/src/assets/images/Projects/TechIcons/Bulma.svg', name: 'Bulma' },
+      { url: '/src/assets/images/Projects/TechIcons/Vite.js.svg', name: 'Vite.js' },
+      { url: '/src/assets/images/Projects/TechIcons/NET core.svg', name: '.NET Core' },
+      { url: '/src/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
+      { url: '/src/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
+      { url: '/src/assets/images/Projects/TechIcons/Gitlab.svg', name: 'Gitlab' },
+      { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
+      { url: '/src/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
+      { url: '/src/assets/images/Projects/TechIcons/SonarQube.svg', name: 'SonarQube' },
+      { url: '/src/assets/images/Projects/TechIcons/MySQL.svg', name: 'MySQL' },
+      { url: '/src/assets/images/Projects/TechIcons/Confluence.svg', name: 'Confluence' },
     ],
   },
   {
@@ -126,13 +126,13 @@ export const ExperiencesList = [
     description:
       '5 years diplome including multiple IT sectors like low-level programming, object oriented, devops, web, cybersecurity...',
     technos: [
-      '/src/assets/images/Projects/TechIcons/C.svg',
-      '/src/assets/images/Projects/TechIcons/C++.svg',
-      '/src/assets/images/Projects/TechIcons/React.svg',
-      '/src/assets/images/Projects/TechIcons/TypeScript.svg',
-      '/src/assets/images/Projects/TechIcons/Docker.svg',
-      '/src/assets/images/Projects/TechIcons/Python.svg',
-      '/src/assets/images/Projects/TechIcons/Kubernetes.svg',
+      { url: '/src/assets/images/Projects/TechIcons/C.svg', name: 'C' },
+      { url: '/src/assets/images/Projects/TechIcons/C++.svg', name: 'C++' },
+      { url: '/src/assets/images/Projects/TechIcons/React.svg', name: 'React' },
+      { url: '/src/assets/images/Projects/TechIcons/TypeScript.svg', name: 'TypeScript' },
+      { url: '/src/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
+      { url: '/src/assets/images/Projects/TechIcons/Python.svg', name: 'Python' },
+      { url: '/src/assets/images/Projects/TechIcons/Kubernetes.svg', name: 'Kubernetes' },
     ],
   },
 ];

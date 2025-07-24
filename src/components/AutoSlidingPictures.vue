@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue';
+import { nextTick, onBeforeUnmount, onMounted, ref, watch, type PropType } from 'vue';
 
 const props = defineProps({
   images: {
-    type: Array<string>,
+    type: Array as PropType<Array<{ url: string; name: string }>>,
     required: true,
   },
 });
 
 const container = ref<HTMLDivElement | null>(null);
-const visibleImages = ref<string[]>([]);
+const visibleImages = ref<Array<{ url: string; name: string }>>([]);
 const translateX = ref(0);
 
 const ITEM_WIDTH = 90;
@@ -18,24 +18,18 @@ const SPEED = 0.8;
 let animationFrame: number;
 let imagesNeeded = 0;
 
-function getDisplayName(path: string) {
-  const fileName = path.split('/').pop() || '';
-  const baseName = fileName.replace(/\.[^/.]+$/, '');
-  return baseName
-    .replace(/[-_]+/g, ' ')
-    .replace(/([a-z])([A-Z])/g, '$1 $2')
-    .replace(/\b\w/g, (c) => c.toUpperCase());
-}
+let currentIndex = 0;
 
 function fillImages() {
   if (!container.value) return;
   const containerWidth = container.value.offsetWidth;
   imagesNeeded = Math.ceil(containerWidth / ITEM_WIDTH) + 2;
   visibleImages.value = [];
-  let i = 0;
+  currentIndex = 0;
+
   while (visibleImages.value.length < imagesNeeded) {
-    visibleImages.value.push(props.images[i % props.images.length]);
-    i++;
+    visibleImages.value.push(props.images[currentIndex % props.images.length]);
+    currentIndex++;
   }
 }
 
@@ -44,10 +38,8 @@ function animate() {
   if (Math.abs(translateX.value) >= ITEM_WIDTH) {
     translateX.value += ITEM_WIDTH;
     visibleImages.value.shift();
-    const nextIndex =
-      (props.images.indexOf(visibleImages.value[visibleImages.value.length - 1]) + 1) %
-      props.images.length;
-    visibleImages.value.push(props.images[nextIndex]);
+    visibleImages.value.push(props.images[currentIndex % props.images.length]);
+    currentIndex++;
   }
   animationFrame = requestAnimationFrame(animate);
 }
@@ -73,10 +65,13 @@ watch(
   <div class="slider-wrapper">
     <div class="slider-container" ref="container">
       <div class="slider-track" :style="{ transform: `translateX(${translateX}px)` }" ref="track">
-        <div v-for="(img, idx) in visibleImages" :key="idx + '-' + img" class="slider-item">
-          <img :src="img" class="slider-image" alt="Sliding Image" />
+        <div
+          v-for="(imgObj, idx) in visibleImages"
+          :key="idx + '-' + imgObj.url"
+          class="slider-item">
+          <img :src="imgObj.url" class="slider-image" alt="Sliding Image" width="70" height="70" />
           <div class="slider-caption">
-            {{ getDisplayName(img) }}
+            {{ imgObj.name }}
           </div>
         </div>
       </div>
