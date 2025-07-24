@@ -4,7 +4,7 @@ import ConfluenceLogo from '@/assets/images/Projects/TechIcons/Confluence.svg';
 import CypressLogo from '@/assets/images/Projects/TechIcons/Cypress.svg?url';
 import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
 import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
-import GitlabLogo from '@/assets/images/Projects/TechIcons/Gitlab.svg?url';
+import GitLabLogo from '@/assets/images/Projects/TechIcons/GitLab.svg?url';
 import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
 import MySQLLogo from '@/assets/images/Projects/TechIcons/MySQL.svg?url';
 import DotNetLogo from '@/assets/images/Projects/TechIcons/NET core.svg?url';
@@ -54,7 +54,7 @@ function scrollToContent() {
                 { url: DotNetLogo, name: '.NET Core' },
                 { url: DockerLogo, name: 'Docker' },
                 { url: JiraLogo, name: 'Jira' },
-                { url: GitlabLogo, name: 'Gitlab' },
+                { url: GitLabLogo, name: 'GitLab' },
                 { url: FigmaLogo, name: 'Figma' },
                 { url: CypressLogo, name: 'Cypress' },
                 { url: SonarQubeLogo, name: 'SonarQube' },

@@ -3,7 +3,7 @@ import AndroidLogo from '@/assets/images/Projects/TechIcons/Android.svg?url';
 import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
 import ExpressLogo from '@/assets/images/Projects/TechIcons/Express.svg?url';
 import FigmaLogo from '@/assets/images/Projects/TechIcons/Figma.svg?url';
-import GitlabLogo from '@/assets/images/Projects/TechIcons/Gitlab.svg?url';
+import GitLabLogo from '@/assets/images/Projects/TechIcons/GitLab.svg?url';
 import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
 import NextJsLogo from '@/assets/images/Projects/TechIcons/Next.js.svg?url';
 import ReactLogo from '@/assets/images/Projects/TechIcons/React.svg?url';
@@ -51,7 +51,7 @@ function scrollToContent() {
                 { url: ExpressLogo, name: 'Express.js' },
                 { url: DockerLogo, name: 'Docker' },
                 { url: JiraLogo, name: 'Jira' },
-                { url: GitlabLogo, name: 'Gitlab' },
+                { url: GitLabLogo, name: 'GitLab' },
                 { url: FigmaLogo, name: 'Figma' },
               ]" />
           </div>

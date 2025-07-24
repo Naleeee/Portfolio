@@ -3,7 +3,7 @@ import BlenderLogo from '@/assets/images/Projects/TechIcons/Blender.svg?url';
 import CPlusPlusLogo from '@/assets/images/Projects/TechIcons/C++.svg?url';
 import CMakeLogo from '@/assets/images/Projects/TechIcons/CMake.svg?url';
 import DockerLogo from '@/assets/images/Projects/TechIcons/Docker.svg?url';
-import GitLabLogo from '@/assets/images/Projects/TechIcons/Gitlab.svg?url';
+import GitLabLogo from '@/assets/images/Projects/TechIcons/GitLab.svg?url';
 import JiraLogo from '@/assets/images/Projects/TechIcons/Jira.svg?url';
 import AutoSlidingPictures from '@/components/AutoSlidingPictures.vue';
 import { IconChevronDown, IconClock, IconCode, IconUser } from '@tabler/icons-vue';

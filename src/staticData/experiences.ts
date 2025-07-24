@@ -86,7 +86,7 @@ export const ExperiencesList = [
       { url: '/src/assets/images/Projects/TechIcons/NET core.svg', name: '.NET Core' },
       { url: '/src/assets/images/Projects/TechIcons/Docker.svg', name: 'Docker' },
       { url: '/src/assets/images/Projects/TechIcons/Jira.svg', name: 'Jira' },
-      { url: '/src/assets/images/Projects/TechIcons/Gitlab.svg', name: 'Gitlab' },
+      { url: '/src/assets/images/Projects/TechIcons/GitLab.svg', name: 'GitLab' },
       { url: '/src/assets/images/Projects/TechIcons/Figma.svg', name: 'Figma' },
       { url: '/src/assets/images/Projects/TechIcons/Cypress.svg', name: 'Cypress' },
       { url: '/src/assets/images/Projects/TechIcons/SonarQube.svg', name: 'SonarQube' },
