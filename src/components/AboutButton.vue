@@ -18,7 +18,7 @@ const router = useRouter();
       aria-hidden="true"
     >
       <IconArrowRight
-        class="text-text-secondary relative h-5 w-5 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+        class="text-text-secondary relative h-5 w-5 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 md:opacity-0"
       />
     </span>
   </button>
