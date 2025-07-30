@@ -17,8 +17,10 @@ function OpenDefaultMailApp() {
 </script>
 
 <template>
-  <header class="bg-background-100 fixed top-0 left-0 z-30 flex h-[70px] w-full flex-row items-center border-b px-6">
-    <div class="flex h-[4vh] w-full items-center md:px-[2vw]">
+  <header
+    class="bg-background-100 fixed top-0 left-0 z-30 flex h-[70px] w-full flex-row items-center border-b px-[10vw] md:px-[15vw]"
+  >
+    <div class="flex h-[4vh] w-full items-center">
       <img class="cursor-pointer" :src="LogoName" alt="Logo" @click="router.push({ name: 'Home' })" />
     </div>
 
@@ -35,7 +37,7 @@ function OpenDefaultMailApp() {
     <div v-if="menuOpen" class="fixed inset-0 z-40 bg-black/30 md:hidden" @click="menuOpen = false"></div>
     <nav>
       <div
-        class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:shadow-none"
+        class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
         :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
       >
         <router-link class="cursor-pointer" to="/">Home</router-link>

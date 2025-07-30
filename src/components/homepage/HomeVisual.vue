@@ -1,11 +1,24 @@
 <script setup lang="ts">
 import BlossomFace from "@/assets/images/BlossomFace.jpg";
+
+import ExpressLogo from "@/assets/images/Projects/TechIcons/Express.svg?url";
+import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
+import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";
+import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
+import LuaLogo from "@/assets/images/Projects/TechIcons/Lua.svg?url";
+import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
+import VimLogo from "@/assets/images/Projects/TechIcons/Vim.svg?url";
+import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
+import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
+import AboutButton from "../AboutButton.vue";
 </script>
 <template>
-  <div class="bg-background-200 flex h-[100vh] w-full flex-col items-center justify-start gap-6 px-[10vw] pt-[10vw]">
-    <img class="h-auto w-[600px] rounded-xl shadow-2xl" :src="BlossomFace" alt="Hero Image" />
-    <div class="flex flex-col gap-4">
-      <p class="text-secondary-300 text-3xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</p>
+  <div
+    class="bg-background-200 flex w-full flex-col items-center justify-start gap-6 px-[10vw] py-[10vw] lg:h-[100vh] lg:flex-row-reverse lg:justify-center lg:gap-20 lg:px-[15vw] lg:pt-0"
+  >
+    <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Hero Image" />
+    <div class="flex w-full max-w-[600px] flex-col gap-4">
+      <p class="text-secondary-300 text-4xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</p>
       <hr class="border-secondary-300 border-t-0.5" />
 
       <p>
@@ -17,6 +30,19 @@ import BlossomFace from "@/assets/images/BlossomFace.jpg";
         <span class="font-bold">Treefrog Therapeutics</span>.
       </p>
       <p>Favorite technologies:</p>
+      <AutoSlidingPictures
+        :images="[
+          { url: VueLogo, name: 'Vue.js' },
+          { url: TypeScriptLogo, name: 'TypeScript' },
+          { url: ExpressLogo, name: 'Express' },
+          { url: LuaLogo, name: 'Lua' },
+          { url: VimLogo, name: 'Vim' },
+          { url: JiraLogo, name: 'Jira' },
+          { url: GitHubLogo, name: 'GitHub' },
+          { url: FigmaLogo, name: 'Figma' },
+        ]"
+      />
+      <AboutButton />
     </div>
   </div>
 </template>
