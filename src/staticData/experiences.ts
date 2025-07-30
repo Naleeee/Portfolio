@@ -23,6 +23,7 @@ import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?ur
 import UnityLogo from "@/assets/images/Projects/TechIcons/Unity.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
+
 export const ExperiencesList = [
   {
     company: "Treefrog Therapeutics",

@@ -20,21 +20,21 @@
   --color-background-100: #ffffff;
   --color-background-200: #fafafa;
 
-  /* Flare project */
-  --color-flare-primary: #0e022f;
-  --color-flare-secondary: #39305d;
-
   /* Medali project */
   --color-medali-primary: #064789;
   --color-medali-secondary: #9ed0ff;
 
-  /* Area project */
-  --color-area-primary: #8860d0;
-  --color-area-secondary: #bee9ff;
+  /* Flare project */
+  --color-flare-primary: #0e022f;
+  --color-flare-secondary: #39305d;
 
   /* Dotfiles project */
   --color-dotfiles-primary: #2e3e76;
   --color-dotfiles-secondary: #efeae3;
+
+  /* Area project */
+  --color-area-primary: #8860d0;
+  --color-area-secondary: #bee9ff;
 
   /* Bomberman project */
   --color-bomberman-primary: #b09378;
