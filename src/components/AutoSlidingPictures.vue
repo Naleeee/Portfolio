@@ -78,7 +78,9 @@ watch(
             height="70"
           />
           <div class="mt-1 text-center text-[14px] font-medium">
-            {{ imgObj.name }}
+            <p>
+              {{ imgObj.name }}
+            </p>
           </div>
         </div>
       </div>
