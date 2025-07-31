@@ -14,6 +14,10 @@ function toggleMenu() {
 function OpenDefaultMailApp() {
   window.location.href = "mailto:nthn.lemale@gmail.com";
 }
+function switchPage(page: string) {
+  menuOpen.value = false;
+  router.push({ name: page });
+}
 </script>
 
 <template>
@@ -40,8 +44,8 @@ function OpenDefaultMailApp() {
         class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
         :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
       >
-        <router-link class="cursor-pointer" to="/">Home</router-link>
-        <router-link class="cursor-pointer" to="/about">About</router-link>
+        <a class="cursor-pointer" @click="switchPage('Home')">Home</a>
+        <a class="cursor-pointer" @click="switchPage('About')">About</a>
         <a href="/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE">Resume</a>
         <a
           class="bg-primary-400 inline-block transform cursor-pointer rounded-3xl bg-gradient-to-r px-6 py-2 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl focus:outline-none active:scale-95 active:shadow-inner"

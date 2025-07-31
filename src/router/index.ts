@@ -1,5 +1,5 @@
+import AboutView from "@/views/AboutView.vue";
 import HomeView from "@/views/HomeView.vue";
-// import ComparatorView from "@/views/ComparatorView.vue";
 // import CSVLoaderView from "@/views/CSVLoaderView.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -15,11 +15,11 @@ const router = createRouter({
       name: "Home",
       component: HomeView,
     },
-    // {
-    //   path: "/comparator",
-    //   name: "Comparator",
-    //   component: ComparatorView,
-    // },
+    {
+      path: "/about",
+      name: "About",
+      component: AboutView,
+    },
     // {
     //   path: "/csv-loader",
     //   name: "CSV Loader",

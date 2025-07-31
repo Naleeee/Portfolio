@@ -21,11 +21,11 @@ import AboutButton from "../AboutButton.vue";
       <p class="text-secondary-300 text-4xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</p>
       <hr class="border-secondary-300 border-t-0.5" />
 
-      <p>
+      <p class="text-justify">
         I'm a passionate <span class="font-bold">fullstack developer</span>, always on the lookout for a
         <span class="font-bold">new discovery</span> !
       </p>
-      <p>
+      <p class="text-justify">
         Currently studying at <span class="font-bold">Epitech</span> for my 5th year and working at
         <span class="font-bold">Treefrog Therapeutics</span>.
       </p>
