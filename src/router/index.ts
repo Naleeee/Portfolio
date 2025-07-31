@@ -1,6 +1,6 @@
 import AboutView from "@/views/AboutView.vue";
 import HomeView from "@/views/HomeView.vue";
-// import CSVLoaderView from "@/views/CSVLoaderView.vue";
+import MedaliView from "@/views/Projects/MedaliView.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
 const router = createRouter({
@@ -20,11 +20,11 @@ const router = createRouter({
       name: "About",
       component: AboutView,
     },
-    // {
-    //   path: "/csv-loader",
-    //   name: "CSV Loader",
-    //   component: CSVLoaderView,
-    // },
+    {
+      path: "/projects/medali",
+      name: "Medali",
+      component: MedaliView,
+    },
   ],
 });
 

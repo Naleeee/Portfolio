@@ -51,7 +51,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
             are really powerful and the emotions they convey very touching. I can't wait classfor their next album!
           </p>
         </PassionSection>
-        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="w-[50%] rounded-lg shadow-2xl" />
+        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-[50%]" />
       </div>
       <div class="flex w-full flex-col gap-6 md:flex-row">
         <PassionSection title="Traveler" :imagePath="EarthGlobe">

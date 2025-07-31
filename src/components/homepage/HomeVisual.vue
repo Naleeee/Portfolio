@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import BlossomFace from "@/assets/images/BlossomFace.jpg";
+import { useRouter } from "vue-router";
 
+import BlossomFace from "@/assets/images/BlossomFace.jpg";
 import ExpressLogo from "@/assets/images/Projects/TechIcons/Express.svg?url";
 import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
 import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";
@@ -10,7 +11,14 @@ import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?ur
 import VimLogo from "@/assets/images/Projects/TechIcons/Vim.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import AboutButton from "../AboutButton.vue";
+import ButtonComponent from "@/components/ButtonComponent.vue";
+import { IconUser } from "@tabler/icons-vue";
+
+const router = useRouter();
+
+function navigateToAbout() {
+  router.push({ name: "About" });
+}
 </script>
 <template>
   <div
@@ -42,7 +50,7 @@ import AboutButton from "../AboutButton.vue";
           { url: FigmaLogo, name: 'Figma' },
         ]"
       />
-      <AboutButton />
+      <ButtonComponent title="About me" :icon="IconUser" colorClass="bg-secondary-300" :link="navigateToAbout" />
     </div>
   </div>
 </template>

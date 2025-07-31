@@ -1,18 +1,32 @@
 <script setup lang="ts">
 import { IconUser, IconArrowRight } from "@tabler/icons-vue";
-import { useRouter } from "vue-router";
 
-const router = useRouter();
+const props = defineProps({
+  title: {
+    type: String,
+  },
+  icon: {
+    type: Object,
+    default: IconUser,
+  },
+  link: {
+    type: Function,
+  },
+  colorClass: {
+    type: String,
+  },
+});
 </script>
 
 <template>
   <button
-    class="text-text-secondary bg-secondary-300 relative flex cursor-pointer items-center gap-2 overflow-hidden rounded-4xl border px-5 py-3 font-semibold transition duration-300 outline-none md:w-[250px]"
+    class="whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 font-semibold transition duration-300 outline-none md:w-[300px]"
+    :class="colorClass"
     type="button"
-    @click="router.push('/about')"
+    @click="props.link && props.link()"
   >
-    <IconUser class="h-7 w-7 flex-shrink-0" />
-    <span class="!text-text-secondary">About me</span>
+    <component :is="icon" class="text-text-secondary h-7 w-7" v-if="icon" />
+    <span class="!text-text-secondary">{{ props.title }}</span>
     <span
       class="text-text-secondary absolute top-1/2 right-5 flex -translate-y-1/2 items-center overflow-visible"
       aria-hidden="true"
