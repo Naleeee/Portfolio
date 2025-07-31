@@ -4,10 +4,6 @@ const props = defineProps({
     type: String,
     required: true,
   },
-  description: {
-    type: String,
-    required: true,
-  },
   imagePath: {
     type: String,
     required: true,
@@ -16,13 +12,13 @@ const props = defineProps({
 </script>
 
 <template>
-  <div>
-    <div>
-      <img :src="props.imagePath" alt="Project Image" />
-      <p>{{ props.title }}</p>
+  <div class="flex w-full flex-col gap-4">
+    <div class="flex flex-row items-center gap-4">
+      <img :src="props.imagePath" class="w-15" alt="Project Image" />
+      <h2 class="text-xl font-bold">{{ props.title }}</h2>
     </div>
     <div>
-      <p>{{ props.description }}</p>
+      <slot />
     </div>
   </div>
 </template>
