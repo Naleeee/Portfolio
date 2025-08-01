@@ -1,6 +1,7 @@
 import AboutView from "@/views/AboutView.vue";
 import HomeView from "@/views/HomeView.vue";
 import Area21View from "@/views/Projects/Area21View.vue";
+import BombermanView from "@/views/Projects/BombermanView.vue";
 import DotfilesView from "@/views/Projects/DotfilesView.vue";
 import FlareView from "@/views/Projects/FlareView.vue";
 import MedaliView from "@/views/Projects/MedaliView.vue";
@@ -42,6 +43,11 @@ const router = createRouter({
       path: "/projects/area-21",
       name: "Area 21",
       component: Area21View,
+    },
+    {
+      path: "/projects/bomberman",
+      name: "Bomberman",
+      component: BombermanView,
     },
   ],
 

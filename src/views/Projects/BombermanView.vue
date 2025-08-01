@@ -1,0 +1,92 @@
+<script setup lang="ts">
+import { IconExternalLink } from "@tabler/icons-vue";
+
+import Preview from "@/assets/images/Projects/Bomberman/Preview.mkv?url";
+import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mkv?url";
+import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.png";
+
+import ProjectHeader from "@/components/projects/ProjectHeader.vue";
+import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
+import ButtonComponent from "@/components/ButtonComponent.vue";
+
+import BlenderLogo from "@/assets/images/Projects/TechIcons/Blender.svg?url";
+import CPlusPlusLogo from "@/assets/images/Projects/TechIcons/C++.svg?url";
+import CMakeLogo from "@/assets/images/Projects/TechIcons/CMake.svg?url";
+import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
+import GitLabLogo from "@/assets/images/Projects/TechIcons/GitLab.svg?url";
+import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
+
+function openProject() {
+  window.open("https://github.com/Naleeee/Bomberman", "_blank");
+}
+</script>
+
+<template>
+  <div class="flex flex-col">
+    <ProjectHeader
+      title="Bomberman"
+      description="3D game created with self developed game engine"
+      role="Game engine developer, game developer"
+      duration="4 weeks"
+      :illustration="Preview"
+      illustrationType="video"
+    >
+      <AutoSlidingPictures
+        :images="[
+          { url: CPlusPlusLogo, name: 'C++' },
+          { url: CMakeLogo, name: 'CMake' },
+          { url: BlenderLogo, name: 'Blender' },
+          { url: DockerLogo, name: 'Docker' },
+          { url: JiraLogo, name: 'Jira' },
+          { url: GitLabLogo, name: 'GitLab' },
+        ]"
+      />
+      <ButtonComponent
+        :icon="IconExternalLink"
+        title="Discover the project"
+        colorClass="bg-bomberman-primary text-text-secondary"
+        :link="openProject"
+      />
+    </ProjectHeader>
+    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+      <div class="flex flex-col gap-4 md:gap-8">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <p>
+          Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group of 6, we created a
+          game engine based on an ECSE style. This game engine is built using the Raylib graphic library. With this game
+          engine, we needed to create a 3D game in the style of a bomberman.
+        </p>
+        <iframe
+          src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          class="aspect-video w-full rounded-lg"
+        />
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game design</h2>
+        <div class="flex flex-col gap-4">
+          <div class="flex flex-row items-stretch gap-4">
+            <div class="bg-medali-primary w-px self-stretch"></div>
+            <p>
+              The game takes place in a child’s room where everything is modelized in 3D. The camera only move between
+              different elements to display the different menus and the game scene.
+            </p>
+          </div>
+          <p>
+            Either in solo or multiplayer game, the goal is to drop bombs on the playground to kill every enemies and be
+            the last player alive. By breaking walls, players can obtain power-ups such as increased speed, more range
+            or more bombs.
+          </p>
+        </div>
+      </div>
+      <img :src="GameIntro" alt="Medali admin page" class="rounded-lg shadow-2xl" />
+      <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted>
+        <source :src="Gameplay" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+</template>
