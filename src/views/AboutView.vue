@@ -40,7 +40,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
     </div>
     <h1 class="text-2xl font-bold underline">Outside work, I'm a ...</h1>
     <div class="flex flex-col gap-6">
-      <div class="flex w-full flex-col gap-6 md:flex-row">
+      <div class="flex w-full flex-col items-start gap-6 md:flex-row">
         <PassionSection title="Music fan" :imagePath="MusicCd">
           <p>
             I find the amount of <span class="font-bold">emotion</span> that music can convey fascinating and the
@@ -51,7 +51,8 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
             are really powerful and the emotions they convey very touching. I can't wait classfor their next album!
           </p>
         </PassionSection>
-        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-[50%]" />
+
+        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />
       </div>
       <div class="flex w-full flex-col gap-6 md:flex-row">
         <PassionSection title="Traveler" :imagePath="EarthGlobe">
