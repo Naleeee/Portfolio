@@ -25,7 +25,7 @@ function OpenLink(link: string) {
 
 <template>
   <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:gap-7 xl:gap-12">
-    <div class="flex flex-col items-center justify-between gap-7 md:w-[24vw]">
+    <div class="flex flex-col items-center justify-between gap-7  md:w-[300px]">
       <img
         v-if="logoUrl"
         class="max-h-[200px] max-w-full cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105"
@@ -37,14 +37,17 @@ function OpenLink(link: string) {
       <div class="flex h-full w-full flex-col gap-5">
         <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
         <p class="text-justify text-base leading-relaxed" v-html="currentExperience.description"></p>
-        <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
-        <div v-if="currentExperience.tags" class="flex flex-wrap gap-2.5">
+        <AutoSlidingPictures
+          v-if="currentExperience.technos"
+          :images="currentExperience.technos"
+        />
+        <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5 ">
           <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
         </div>
       </div>
     </div>
 
-    <div class="flex max-h-[350px] w-full flex-col overflow-y-auto md:max-h-[520px]">
+    <div class="flex max-h-[350px] w-full flex-col overflow-y-auto md:max-h-[520px] md:w-[70%]">
       <ExperienceRow
         v-for="(experience, idx) in ExperiencesList"
         :key="experience.company + '-' + idx"

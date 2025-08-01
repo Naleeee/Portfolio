@@ -62,26 +62,24 @@ watch(
 </script>
 
 <template>
-  <div class="">
-    <div ref="container" class="relative h-[110px] w-full overflow-x-hidden">
-      <div class="flex transition-none will-change-transform" :style="{ transform: `translateX(${translateX}px)` }">
-        <div
-          v-for="(imgObj, idx) in visibleImages"
-          :key="idx + '-' + imgObj.url"
-          class="mr-[10px] flex w-[80px] flex-shrink-0 flex-col items-center"
-        >
-          <img
-            class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
-            :src="imgObj.url"
-            alt="Sliding Image"
-            width="70"
-            height="70"
-          />
-          <div class="mt-1 text-center text-[14px] font-medium">
-            <p class="!text-sm">
-              {{ imgObj.name }}
-            </p>
-          </div>
+  <div ref="container" class="overflow-x-hidden">
+    <div class="flex transition-none will-change-transform" :style="{ transform: `translateX(${translateX}px)` }">
+      <div
+        v-for="(imgObj, idx) in visibleImages"
+        :key="idx + '-' + imgObj.url"
+        class="mr-[10px] flex w-[80px] flex-shrink-0 flex-col items-center"
+      >
+        <img
+          class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
+          :src="imgObj.url"
+          alt="Sliding Image"
+          width="70"
+          height="70"
+        />
+        <div class="mt-1 text-center text-[14px] font-medium">
+          <p class="!text-sm">
+            {{ imgObj.name }}
+          </p>
         </div>
       </div>
     </div>

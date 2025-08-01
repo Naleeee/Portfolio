@@ -150,7 +150,7 @@ export const ExperiencesList = [
     logo: "EpitechLogo.png",
     title: "Informatic developer student",
     description:
-      "5 years diplome including multiple IT sectors like low-level programming, object oriented, devops, web, cybersecurity...",
+      "5 years diplome including multiple IT sectors like low-level programming, object oriented, web, devops,  cybersecurity...",
     technos: [
       { url: CLogo, name: "C" },
       { url: CppLogo, name: "C++" },
