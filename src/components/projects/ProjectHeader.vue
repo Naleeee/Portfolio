@@ -20,7 +20,10 @@ const props = defineProps({
   },
   illustration: {
     type: String,
-    required: true,
+  },
+  illustrationType: {
+    type: String as () => "image" | "video",
+    default: "image",
   },
 });
 </script>
@@ -48,6 +51,14 @@ const props = defineProps({
       </div>
       <slot class="w-full" />
     </div>
-    <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" :src="props.illustration" alt="Medali illustration" />
+    <img
+      v-if="props.illustrationType == 'image'"
+      class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
+      :src="props.illustration"
+      alt="Medali illustration"
+    />
+    <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted>
+      <source :src="illustration" type="video/mp4" />
+    </video>
   </div>
 </template>
