@@ -33,16 +33,16 @@ const props = defineProps({
       <div class="flex w-full flex-col gap-4">
         <div class="flex flex-col gap-2">
           <h1 class="text-3xl font-bold uppercase">{{ props.title }}</h1>
-          <p class="">{{ props.description }}</p>
+          <p class="!text-start">{{ props.description }}</p>
         </div>
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-2">
-            <IconUser class="h-auto min-w-[50px]" stroke-width="1" />
-            <h2 class="text-md text-gray-600">{{ props.role }}</h2>
+            <IconUser class="h-auto min-w-[40px]" stroke-width="1" />
+            <p class="!text-start !text-base text-gray-600">{{ props.role }}</p>
           </div>
           <div class="flex items-center gap-2">
-            <IconClock class="h-auto min-w-[50px]" stroke-width="1" />
-            <p class="text-md text-gray-600">{{ props.duration }}</p>
+            <IconClock class="h-auto min-w-[40px]" stroke-width="1" />
+            <p class="!text-start !text-base text-gray-600">{{ props.duration }}</p>
           </div>
         </div>
       </div>

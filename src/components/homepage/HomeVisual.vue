@@ -26,14 +26,14 @@ function navigateToAbout() {
   >
     <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Hero Image" />
     <div class="flex w-full max-w-[600px] flex-col gap-4">
-      <p class="text-secondary-300 text-4xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</p>
+      <h1 class="text-secondary-300 text-4xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</h1>
       <hr class="border-secondary-300 border-t-0.5" />
 
-      <p class="text-justify">
+      <p>
         I'm a passionate <span class="font-bold">fullstack developer</span>, always on the lookout for a
         <span class="font-bold">new discovery</span> !
       </p>
-      <p class="text-justify">
+      <p>
         Currently studying at <span class="font-bold">Epitech</span> for my 5th year and working at
         <span class="font-bold">Treefrog Therapeutics</span>.
       </p>

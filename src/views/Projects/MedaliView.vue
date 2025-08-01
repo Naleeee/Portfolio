@@ -1,6 +1,14 @@
 <script setup lang="ts">
+import { IconExternalLink } from "@tabler/icons-vue";
+
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
+import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";
+import MedaliLogo from "@/assets/images/Projects/Medali/LogoSmall.png";
+import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.png";
+
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
+import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
+import ButtonComponent from "@/components/ButtonComponent.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
 import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg";
@@ -15,9 +23,6 @@ import SonarQubeLogo from "@/assets/images/Projects/TechIcons/SonarQube.svg?url"
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
-import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import { IconExternalLink } from "@tabler/icons-vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 
 function openProject() {
   window.open("https://medali.fr", "_blank");
@@ -25,7 +30,7 @@ function openProject() {
 </script>
 
 <template>
-  <div class="flex">
+  <div class="flex flex-col">
     <ProjectHeader
       title="Medali"
       description="Hostpital bed management tool optimizer"
@@ -57,5 +62,47 @@ function openProject() {
         :link="openProject"
       />
     </ProjectHeader>
+    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+      <div class="flex flex-col gap-4 md:gap-8">
+        <h2 class="text-2xl font-extrabold uppercase">Project Details</h2>
+        <p>
+          Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
+          project students have to work on from 3rd year to 5th year.<br /><br />
+          The aim is to respond to a concrete problem with an innovative project in its entirety. This includes not only
+          the development of the solution, but also a market survey, a business model and a brand image for example.
+          Everything that is required to build a great project.
+        </p>
+        <img :src="MedaliLogin" alt="Medali Login Page" class="rounded-lg shadow-lg" />
+
+        <iframe
+          src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          class="aspect-video w-full rounded-lg"
+        />
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="text-2xl font-extrabold uppercase">What is Medali ?</h2>
+        <div class="flex flex-col gap-4">
+          <div class="flex flex-row items-stretch gap-4">
+            <div class="bg-medali-primary w-px self-stretch"></div>
+            <p>
+              Our goal was to get a real impact with our project. Give some strong solution to a concrete issue. After
+              some research, we realized that hospitals and clinics in France were lagging behind technologically in a
+              field where time is precious.
+            </p>
+          </div>
+          <p>
+            That's why, with the advice of specialists, we decided to create a website to manage and optimize hospital
+            beds.
+          </p>
+        </div>
+      </div>
+
+      <img :src="MedaliAdmin" alt="Medali admin page" class="rounded-lg shadow-2xl" />
+    </div>
   </div>
 </template>

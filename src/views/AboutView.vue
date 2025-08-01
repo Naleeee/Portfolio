@@ -20,7 +20,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
           <h1 class="text-3xl font-bold">About me</h1>
-          <p class="text-justify">
+          <p>
             My name is Nathan. I'm a French <span class="font-bold">developer</span> currently studying at Epitech
             Technology. <br /><br />
             My passion for <span class="font-bold">technology</span> and
@@ -32,7 +32,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
           </p>
         </div>
       </div>
-      <p class="text-justify">
+      <p>
         Nowadays, I'm fascinated by the almost infinite <span class="font-bold">possibilities</span> that technology
         offers. I love working on great projects that have a real impact on society and I'm always ready to discover new
         and exciting horizons.
@@ -42,7 +42,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
     <div class="flex flex-col gap-6">
       <div class="flex w-full flex-col gap-6 md:flex-row">
         <PassionSection title="Music fan" :imagePath="MusicCd">
-          <p class="text-justify">
+          <p>
             I find the amount of <span class="font-bold">emotion</span> that music can convey fascinating and the
             <span class="font-bold">diversity</span> of styles that make up this great art. I'm always keen to
             <span class="font-bold">discover</span>
@@ -55,7 +55,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
       </div>
       <div class="flex w-full flex-col gap-6 md:flex-row">
         <PassionSection title="Traveler" :imagePath="EarthGlobe">
-          <p class="text-justify">
+          <p>
             I've been lucky enough to <span class="font-bold">travel</span> a number of countries, including South
             Korea, where I spent an exchange year at Keimyung University. I've also visited Sweden, Cyprus, the Azores
             archipelago and England on several occasions. I like to think that this has given me the ability to
@@ -64,7 +64,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
           </p>
         </PassionSection>
         <PassionSection title="Gamer" :imagePath="ModernJoystick">
-          <p class="text-justify">
+          <p>
             Passionate about video games since a very young age, I love spending time with friends
             <span class="font-bold">exploring</span> beautiful environments or finding the most
             <span class="font-bold">original</span> way to achieve my goal. I really enjoy strategy games like

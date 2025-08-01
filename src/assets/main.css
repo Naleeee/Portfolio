@@ -77,10 +77,21 @@ h6 {
   color: var(--color-secondary-300);
 }
 
+p {
+  font-size: 0.875rem; /* 18px */
+  text-align: justify;
+}
+
 a,
 router-link {
   font-family: "Montserrat", sans-serif;
   white-space: nowrap;
+}
+
+@media (min-width: 1401px) {
+  p {
+    font-size: 1rem; /* 20px */
+  }
 }
 
 @font-face {

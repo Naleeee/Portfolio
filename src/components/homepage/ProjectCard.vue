@@ -37,7 +37,7 @@ const props = defineProps({
     </div>
     <div class="family-momcake flex flex-col uppercase">
       <h2 class="text-lg">{{ props.description }}</h2>
-      <p class="text-3xl font-bold">{{ props.name }}</p>
+      <p class="!text-3xl font-bold">{{ props.name }}</p>
     </div>
   </div>
 </template>
