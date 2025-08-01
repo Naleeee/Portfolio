@@ -81,7 +81,7 @@ function openProject() {
           </p>
         </div>
         <div class="flex flex-col justify-center gap-4 md:flex-row">
-          <img :src="MapPreview" alt="Map preview" class="w-full rounded-lg shadow-2xl" />
+          <img :src="MapPreview" alt="Map preview" class="w-full rounded-lg shadow-2xl md:max-w-[70%]" />
           <img :src="PlayerPreview" alt="Player preview" class="rounded-lg shadow-2xl md:max-w-[30%]" />
         </div>
       </div>
