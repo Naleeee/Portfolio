@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { IconExternalLink } from "@tabler/icons-vue";
 
-import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mkv?url";
+import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
 import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.png";
 import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.png";
 

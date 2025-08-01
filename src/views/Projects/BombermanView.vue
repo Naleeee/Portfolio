@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { IconExternalLink } from "@tabler/icons-vue";
 
-import Preview from "@/assets/images/Projects/Bomberman/Preview.mkv?url";
-import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mkv?url";
+import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
+import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";
 import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.png";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
