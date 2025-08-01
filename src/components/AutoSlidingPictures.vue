@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, onBeforeUnmount, onMounted, ref, watch, type PropType } from 'vue';
+import { nextTick, onBeforeUnmount, onMounted, ref, watch, type PropType } from "vue";
 
 const props = defineProps({
   images: {
@@ -62,58 +62,26 @@ watch(
 </script>
 
 <template>
-  <div class="slider-wrapper">
-    <div class="slider-container" ref="container">
-      <div class="slider-track" :style="{ transform: `translateX(${translateX}px)` }" ref="track">
-        <div
-          v-for="(imgObj, idx) in visibleImages"
-          :key="idx + '-' + imgObj.url"
-          class="slider-item">
-          <img :src="imgObj.url" class="slider-image" alt="Sliding Image" width="70" height="70" />
-          <div class="slider-caption">
+  <div ref="container" class="overflow-x-hidden">
+    <div class="flex transition-none will-change-transform" :style="{ transform: `translateX(${translateX}px)` }">
+      <div
+        v-for="(imgObj, idx) in visibleImages"
+        :key="idx + '-' + imgObj.url"
+        class="mr-[10px] flex w-[80px] flex-shrink-0 flex-col items-center"
+      >
+        <img
+          class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
+          :src="imgObj.url"
+          alt="Sliding Image"
+          width="70"
+          height="70"
+        />
+        <div class="mt-1 text-center text-[14px] font-medium">
+          <p class="!text-sm">
             {{ imgObj.name }}
-          </div>
+          </p>
         </div>
       </div>
     </div>
   </div>
 </template>
-
-<style scoped>
-.slider-wrapper {
-  width: 100%;
-  height: 100%;
-}
-.slider-container {
-  width: 100%;
-  overflow-x: hidden;
-  position: relative;
-  height: 110px;
-}
-.slider-track {
-  display: flex;
-  transition: none;
-  will-change: transform;
-}
-.slider-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 80px;
-  margin-right: 10px;
-  flex-shrink: 0;
-}
-.slider-image {
-  height: 70px !important;
-  object-fit: cover !important;
-  width: 70px;
-  box-shadow: none !important;
-  border-radius: 0px !important;
-}
-.slider-caption {
-  font-size: 14px;
-  font-weight: 500;
-  margin-top: 4px;
-  text-align: center;
-}
-</style>

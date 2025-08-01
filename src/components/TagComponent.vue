@@ -5,17 +5,7 @@ const props = defineProps({
 </script>
 
 <template>
-  <div>
+  <div class="bg-primary-400 text-text-primary inline-block rounded-4xl px-[15px] py-[10px] text-base">
     {{ props.title }}
   </div>
 </template>
-
-<style scoped>
-div {
-  padding: 10px 15px;
-  background-color: var(--very-light-tangelo);
-  border-radius: 20px;
-  font-size: 16px;
-  color: #000000;
-}
-</style>

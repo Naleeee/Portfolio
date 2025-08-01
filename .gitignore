@@ -7,19 +7,17 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-.DS_Store
-dist
+# Build output
+dist/
+build/
 dist-ssr
-coverage
-*.local
 
-/cypress/videos/
-/cypress/screenshots/
+# Environment variables
+.env
+.env.production
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
+# IDE-specific files
+.vscode/
 .idea
 *.suo
 *.ntvs*
@@ -27,4 +25,32 @@ coverage
 *.sln
 *.sw?
 
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
 *.tsbuildinfo
+
+# Coverage reports
+coverage/
+*.local
+
+# Temporary files
+tmp/
+temp/
+
+# Node
+node_modules
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+/cypress/downloads/
+/tests-results/
+
+/doc/
+.nyc_output/
+.vite/
+/coverage-unit/
+vite.config.ts.timestamp-*

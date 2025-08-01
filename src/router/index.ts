@@ -1,67 +1,68 @@
-import AboutView from '@/views/AboutView.vue';
-import HomeView from '@/views/HomeView.vue';
-import NotFoundView from '@/views/NotFoundPage.vue';
-import Area21View from '@/views/projects/Area21View.vue';
-import BombermanView from '@/views/projects/BombermanView.vue';
-import DotfilesView from '@/views/projects/DotfilesView.vue';
-import FlareView from '@/views/projects/FlareView.vue';
-import MedaliView from '@/views/projects/MedaliView.vue';
-import { createRouter, createWebHistory } from 'vue-router';
+import AboutView from "@/views/AboutView.vue";
+import HomeView from "@/views/HomeView.vue";
+import NotFoundView from "@/views/NotFoundView.vue";
+import Area21View from "@/views/Projects/Area21View.vue";
+import BombermanView from "@/views/Projects/BombermanView.vue";
+import DotfilesView from "@/views/Projects/DotfilesView.vue";
+import FlareView from "@/views/Projects/FlareView.vue";
+import MedaliView from "@/views/Projects/MedaliView.vue";
+import { createRouter, createWebHistory } from "vue-router";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
-      path: '/',
-      name: 'home',
+      path: "/",
+      redirect: { name: "Home" },
+    },
+    {
+      path: "/home",
+      name: "Home",
       component: HomeView,
     },
     {
-      path: '/projects',
-      name: 'projects',
-      component: HomeView,
-    },
-    {
-      path: '/about',
-      name: 'about',
+      path: "/about",
+      name: "About",
       component: AboutView,
     },
     {
-      path: '/:pathMatch(.*)*',
-      name: 'notFound',
-      component: NotFoundView,
-    },
-    {
-      path: '/projects/medali',
-      name: 'medali',
+      path: "/projects/medali",
+      name: "Medali",
       component: MedaliView,
     },
     {
-      path: '/projects/flare',
-      name: 'flare',
+      path: "/projects/flare",
+      name: "Flare",
       component: FlareView,
     },
     {
-      path: '/projects/area21',
-      name: 'area21',
-      component: Area21View,
-    },
-    {
-      path: '/projects/dotfiles',
-      name: 'dotfiles',
+      path: "/projects/dotfiles",
+      name: "Dotfiles",
       component: DotfilesView,
     },
     {
-      path: '/projects/bomberman',
-      name: 'bomberman',
+      path: "/projects/area-21",
+      name: "Area 21",
+      component: Area21View,
+    },
+    {
+      path: "/projects/bomberman",
+      name: "Bomberman",
       component: BombermanView,
     },
+
+    {
+      path: "/:pathMatch(.*)*",
+      name: "notFound",
+      component: NotFoundView,
+    },
   ],
+
   scrollBehavior(to) {
-    if (to.path === '/projects' || to.path === '/projects/') {
+    if (to.path === "/projects" || to.path === "/projects/") {
       return new Promise(() => {
         setTimeout(() => {
-          router.push('/');
+          router.push("/");
         }, 500);
       });
     } else {
