@@ -1,0 +1,84 @@
+<script setup lang="ts">
+import { IconExternalLink } from "@tabler/icons-vue";
+
+import WhatIsAnArea from "@/assets/images/Projects/Area21/WhatIsAnArea.png";
+import WebPreview from "@/assets/images/Projects/Area21/WebPreview.png";
+
+import ProjectHeader from "@/components/projects/ProjectHeader.vue";
+import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
+import ButtonComponent from "@/components/ButtonComponent.vue";
+
+import AndroidLogo from "@/assets/images/Projects/TechIcons/Android.svg?url";
+import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
+import ExpressLogo from "@/assets/images/Projects/TechIcons/Express.svg?url";
+import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
+import GitLabLogo from "@/assets/images/Projects/TechIcons/GitLab.svg?url";
+import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
+import NextJsLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
+import ReactLogo from "@/assets/images/Projects/TechIcons/React.svg?url";
+import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
+
+function openProject() {
+  window.open("https://github.com/Naleeee/Area-21", "_blank");
+}
+</script>
+
+<template>
+  <div class="flex flex-col">
+    <ProjectHeader
+      title="Area 21"
+      description="Mobile app and web oage recreating self IFTTT management"
+      role="Desktop/mobile front-end developer, UX/UI Designer"
+      duration="8 weeks"
+      :illustration="WhatIsAnArea"
+    >
+      <AutoSlidingPictures
+        :images="[
+          { url: ReactLogo, name: 'React' },
+          { url: TypeScriptLogo, name: 'TypeScript' },
+          { url: AndroidLogo, name: 'Android' },
+          { url: NextJsLogo, name: 'Next.js' },
+          { url: ExpressLogo, name: 'Express.js' },
+          { url: DockerLogo, name: 'Docker' },
+          { url: JiraLogo, name: 'Jira' },
+          { url: GitLabLogo, name: 'GitLab' },
+          { url: FigmaLogo, name: 'Figma' },
+        ]"
+      />
+      <ButtonComponent
+        :icon="IconExternalLink"
+        title="Discover the project"
+        colorClass="bg-area-primary text-text-secondary"
+        :link="openProject"
+      />
+    </ProjectHeader>
+    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+      <div class="flex flex-col gap-4 md:gap-8">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <p>
+          Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
+          application, a website and a backend solution The goal of the app is to manage an IFTTT like panel in order to
+          create an element called an AREA
+        </p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">What is an area ?</h2>
+        <div class="flex flex-col gap-4">
+          <div class="flex flex-row items-stretch gap-4">
+            <div class="bg-area-primary w-px self-stretch"></div>
+            <p>
+              An AREA is the combination of an action and a reaction. Whenever a specific element happened then a
+              specific action is automatically triggered.
+            </p>
+          </div>
+          <p>
+            For exemple, whenever a mail is received, a new todo is added on my todo list which tell me to check my
+            mail.
+          </p>
+        </div>
+      </div>
+
+      <img :src="WebPreview" alt="Web preview" class="rounded-lg shadow-2xl" />
+    </div>
+  </div>
+</template>
