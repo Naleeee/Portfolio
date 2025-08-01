@@ -1,5 +1,6 @@
 import AboutView from "@/views/AboutView.vue";
 import HomeView from "@/views/HomeView.vue";
+import FlareView from "@/views/Projects/FlareView.vue";
 import MedaliView from "@/views/Projects/MedaliView.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -24,6 +25,11 @@ const router = createRouter({
       path: "/projects/medali",
       name: "Medali",
       component: MedaliView,
+    },
+    {
+      path: "/projects/flare",
+      name: "Flare",
+      component: FlareView,
     },
   ],
 });

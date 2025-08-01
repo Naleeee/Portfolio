@@ -3,7 +3,6 @@ import { IconExternalLink } from "@tabler/icons-vue";
 
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
 import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";
-import MedaliLogo from "@/assets/images/Projects/Medali/LogoSmall.png";
 import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.png";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
@@ -64,7 +63,7 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase">Project Details</h2>
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
         <p>
           Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
           project students have to work on from 3rd year to 5th year.<br /><br />
@@ -85,7 +84,7 @@ function openProject() {
         />
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase">What is Medali ?</h2>
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">What is Medali ?</h2>
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-medali-primary w-px self-stretch"></div>

@@ -1,0 +1,102 @@
+<script setup lang="ts">
+import { IconDeviceGamepad2 } from "@tabler/icons-vue";
+
+import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
+import MapPreview from "@/assets/images/Projects/Flare/MapPreview.png";
+import FlarePathfinding from "@/assets/images/Projects/Flare/FlarePathfinding.gif";
+import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.gif";
+
+import ProjectHeader from "@/components/projects/ProjectHeader.vue";
+import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
+import ButtonComponent from "@/components/ButtonComponent.vue";
+
+import CSharpLogo from "@/assets/images/Projects/TechIcons/CSharp.svg?url";
+import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";
+import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
+import UnityLogo from "@/assets/images/Projects/TechIcons/Unity.svg?url";
+
+function openProject() {
+  window.open("https://naleeee.itch.io/flare", "_blank");
+}
+</script>
+
+<template>
+  <div class="flex flex-col">
+    <ProjectHeader
+      title="Flare"
+      description="2D platformer game based on light management"
+      role="Game developer, game designer"
+      duration="12 weeks"
+      :illustration="FlareLogo"
+    >
+      <AutoSlidingPictures
+        :images="[
+          { url: UnityLogo, name: 'Unity' },
+          { url: CSharpLogo, name: 'CSharp' },
+          { url: JiraLogo, name: 'Jira' },
+          { url: GitHubLogo, name: 'GitHub' },
+        ]"
+      />
+      <ButtonComponent
+        :icon="IconDeviceGamepad2"
+        title="Try the game"
+        colorClass="bg-flare-primary text-text-secondary"
+        :link="openProject"
+      />
+    </ProjectHeader>
+    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+      <div class="flex flex-col gap-4 md:gap-8">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <p>
+          The purpose of the project is to create a complete game, it includes the main concept, the graphics and
+          everything linked to a videogame. As a group of 4, we created a complete game with its design, story and
+          mechanics.<br /><br />Flare has been created during the fall semester 2023 of my exchange with the Keimyung
+          University in South Korea.
+        </p>
+        <iframe
+          src="https://www.youtube.com/embed/qgHc6x0Rla4?si=NofD1YfFMaWvS7OV"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          class="aspect-video w-full rounded-lg"
+        />
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game story</h2>
+        <div class="flex flex-col gap-4">
+          <div class="flex flex-row items-stretch gap-4">
+            <div class="bg-flare-primary w-px self-stretch"></div>
+            <p>
+              Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and
+              attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a
+              deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat
+              his brothers.
+            </p>
+          </div>
+          <p>
+            To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top,
+            acquiring more power and abilities on his quest for revenge.
+          </p>
+        </div>
+        <div class="flex flex-col justify-center gap-4 md:flex-row">
+          <img :src="MapPreview" alt="Map preview" class="w-full rounded-lg shadow-2xl" />
+          <img :src="PlayerPreview" alt="Player preview" class="rounded-lg shadow-2xl md:max-w-[30%]" />
+        </div>
+      </div>
+      <div class="flex flex-col gap-4 md:gap-8">
+        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game flow</h2>
+        <p>
+          The player embarks on a quest for revenge against his four brothers, each tied to a specific element
+          (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have
+          to explore different caverns, avoid obstacles and fight different enemies on his way to the top.
+          <br /><br />
+          However, weakened from falling from the sun, the player’s health, represented through light, decreases when
+          using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns.
+        </p>
+        <img :src="FlarePathfinding" alt="Flare pathfinding" class="rounded-lg shadow-2xl" />
+      </div>
+    </div>
+  </div>
+</template>

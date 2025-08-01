@@ -27,7 +27,7 @@ const props = defineProps({
 
 <template>
   <div
-    class="bg-background-200 flex w-full flex-col items-center justify-start gap-6 px-[10vw] py-[10vw] lg:h-[100vh] lg:flex-row-reverse lg:justify-center lg:gap-20 lg:px-[15vw] lg:pt-0"
+    class="bg-background-200 flex w-full flex-col items-center justify-start gap-6 px-[10vw] py-[10vw] lg:h-[100vh] lg:flex-row-reverse lg:justify-center lg:gap-20 lg:px-[15vw] lg:pt-[10vh]"
   >
     <div class="flex w-full max-w-[450px] flex-col gap-4">
       <div class="flex w-full flex-col gap-4">
