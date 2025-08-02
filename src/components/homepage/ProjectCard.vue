@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 import { useRouter } from "vue-router";
 
 const router = useRouter();
@@ -28,7 +29,8 @@ const props = defineProps({
 </script>
 
 <template>
-  <div
+  <FadeContent
+    :blur="true"
     class="flex w-full cursor-pointer flex-col gap-6 transition-transform duration-300 ease-in-out hover:scale-105"
     @click="router.push(`/projects/${props.route}`)"
   >
@@ -36,8 +38,8 @@ const props = defineProps({
       <img class="h-full w-full rounded-md object-contain" :src="props.logo" alt="Project Logo" />
     </div>
     <div class="family-momcake flex flex-col uppercase">
-      <h2 class="text-lg">{{ props.description }}</h2>
+      <h2 class="text-sm md:text-lg">{{ props.description }}</h2>
       <p class="!text-3xl font-bold">{{ props.name }}</p>
     </div>
-  </div>
+  </FadeContent>
 </template>

@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
+import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import { IconClock, IconUser } from "@tabler/icons-vue";
+import AnimatedContent from "@/Animations/AnimatedContent/AnimatedContent.vue";
 
 const props = defineProps({
   title: {
@@ -35,28 +38,46 @@ const props = defineProps({
     <div class="flex w-full max-w-[450px] flex-col gap-4">
       <div class="flex w-full flex-col gap-4">
         <div class="flex flex-col gap-2">
-          <h1 class="text-3xl font-bold uppercase">{{ props.title }}</h1>
-          <p class="!text-start">{{ props.description }}</p>
+          <SplitText
+            class="!text-start !text-[3rem] font-bold md:!text-[4rem]"
+            :text="props.title"
+            :split="true"
+            :animation-duration="0.5"
+          />
+          <SplitText class="!text-start" :text="props.description" :split="true" :delay="30" />
         </div>
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-2">
             <IconUser class="h-auto min-w-[40px]" stroke-width="1" />
-            <p class="!text-start !text-base text-gray-600">{{ props.role }}</p>
+            <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
           </div>
           <div class="flex items-center gap-2">
             <IconClock class="h-auto min-w-[40px]" stroke-width="1" />
-            <p class="!text-start !text-base text-gray-600">{{ props.duration }}</p>
+            <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
           </div>
         </div>
       </div>
       <slot class="w-full" />
     </div>
-    <img
+    <AnimatedContent
       v-if="props.illustrationType == 'image'"
-      class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
-      :src="props.illustration"
-      alt="Medali illustration"
-    />
+      :distance="700"
+      direction="horizontal"
+      :reverse="true"
+      :duration="1.4"
+      ease="power3.out"
+      :initial-opacity="0"
+      :animate-opacity="true"
+      :scale="1"
+      :threshold="0.1"
+      :delay="0"
+    >
+      <img
+        class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
+        :src="props.illustration"
+        alt="Medali illustration"
+      />
+    </AnimatedContent>
     <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted>
       <source :src="illustration" type="video/mp4" />
     </video>

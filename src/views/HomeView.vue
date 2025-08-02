@@ -7,15 +7,27 @@ import BombermanLogo from "@/assets/images/Projects/BombermanLogo.png";
 import DotfilesLogo from "@/assets/images/Projects/DotfilesLogoOutline.svg?url";
 import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
 import MedaliLogo from "@/assets/images/Projects/MedaliLogo.png";
+
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 </script>
 
 <template>
   <div class="flex h-full flex-col gap-2">
     <HomeVisual />
-    <div class="flex flex-col justify-center gap-4 px-[10vw] py-8 md:px-[15vw]">
-      <h1 class="family-momcake mb-8 text-xl font-semibold uppercase md:text-3xl">Explore my experiences</h1>
+    <div class="flex flex-col justify-center gap-16 px-[10vw] py-8 md:px-[15vw]">
+      <ScrollFloat
+        children="Explore my experiences"
+        :scrollStart="'center bottom+=30%'"
+        :scrollEnd="'bottom bottom-=60%'"
+        :textClassName="'family-momcake font-extrabold uppercase'"
+      />
       <ExperienceSection />
-      <h1 class="family-momcake mb-8 text-xl font-semibold uppercase md:text-3xl">Explore my projects</h1>
+      <ScrollFloat
+        children="Discover my projects"
+        :scrollStart="'center bottom+=30%'"
+        :scrollEnd="'bottom bottom-=60%'"
+        :textClassName="'family-momcake font-extrabold uppercase'"
+      />
       <div class="flex flex-col gap-20">
         <ProjectCard
           :logo="MedaliLogo"
@@ -60,3 +72,19 @@ import MedaliLogo from "@/assets/images/Projects/MedaliLogo.png";
     </div>
   </div>
 </template>
+
+<style scoped>
+.my-big-text {
+  font-size: 40px !important;
+}
+
+.scroll-float-text {
+  display: inline-block;
+  font-size: 40px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.text-override-size {
+  font-size: 3rem !important; /* or whatever size you want */
+}
+</style>

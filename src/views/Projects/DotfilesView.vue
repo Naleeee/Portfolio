@@ -8,6 +8,7 @@ import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import ArchLinuxLogo from "@/assets/images/Projects/TechIcons/Arch Linux.svg?url";
 import BashLogo from "@/assets/images/Projects/TechIcons/Bash.svg?url";
@@ -50,7 +51,12 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <ScrollFloat
+          children="Project Details"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           As a developer, I want to keep a maintainable development configuration. To do so, creating a personalized
           working environment feel important to me since I like to use NeoVim with a custom configuration as a text
@@ -59,7 +65,12 @@ function openProject() {
         <img :src="TmuxPreview" alt="Tmux preview" class="rounded-lg shadow-lg" />
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">What are dotfiles ?</h2>
+        <ScrollFloat
+          children="What are dotfiles ?"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-dotfiles-primary w-px self-stretch"></div>
@@ -76,7 +87,12 @@ function openProject() {
         </div>
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Neovim</h2>
+        <ScrollFloat
+          children="NeoVim"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <p>
             NeoVim is a Vim-based text editor engineered for extensibility and usability. It is not a rewrite but a

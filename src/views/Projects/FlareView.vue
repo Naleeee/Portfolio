@@ -9,6 +9,7 @@ import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.gif";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import CSharpLogo from "@/assets/images/Projects/TechIcons/CSharp.svg?url";
 import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";
@@ -46,7 +47,12 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <ScrollFloat
+          children="Project Details"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           The purpose of the project is to create a complete game, it includes the main concept, the graphics and
           everything linked to a videogame. As a group of 4, we created a complete game with its design, story and
@@ -64,7 +70,12 @@ function openProject() {
         />
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game story</h2>
+        <ScrollFloat
+          children="Game story"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-flare-primary w-px self-stretch"></div>
@@ -86,7 +97,12 @@ function openProject() {
         </div>
       </div>
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game flow</h2>
+        <ScrollFloat
+          children="Game flow"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           The player embarks on a quest for revenge against his four brothers, each tied to a specific element
           (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have

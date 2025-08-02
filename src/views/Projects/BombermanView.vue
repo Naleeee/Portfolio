@@ -8,6 +8,7 @@ import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BlenderLogo from "@/assets/images/Projects/TechIcons/Blender.svg?url";
 import CPlusPlusLogo from "@/assets/images/Projects/TechIcons/C++.svg?url";
@@ -50,7 +51,12 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <ScrollFloat
+          children="Project Details"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group of 6, we created a
           game engine based on an ECSE style. This game engine is built using the Raylib graphic library. With this game
@@ -67,7 +73,12 @@ function openProject() {
         />
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Game design</h2>
+        <ScrollFloat
+          children="Game design"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-medali-primary w-px self-stretch"></div>
