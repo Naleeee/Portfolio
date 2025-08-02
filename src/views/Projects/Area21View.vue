@@ -7,6 +7,7 @@ import WebPreview from "@/assets/images/Projects/Area21/WebPreview.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import AndroidLogo from "@/assets/images/Projects/TechIcons/Android.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
@@ -54,7 +55,12 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <ScrollFloat
+          children="Project Details"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
           application, a website and a backend solution The goal of the app is to manage an IFTTT like panel in order to
@@ -62,7 +68,12 @@ function openProject() {
         </p>
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">What is an area ?</h2>
+        <ScrollFloat
+          children="What is an AREA ?"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-area-primary w-px self-stretch"></div>

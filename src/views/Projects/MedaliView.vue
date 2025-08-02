@@ -8,6 +8,7 @@ import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
 import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg";
@@ -63,7 +64,12 @@ function openProject() {
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">Project Details</h2>
+        <ScrollFloat
+          children="Project Details"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <p>
           Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
           project students have to work on from 3rd year to 5th year.<br /><br />
@@ -84,7 +90,12 @@ function openProject() {
         />
       </div>
       <div class="flex flex-col gap-4">
-        <h2 class="text-2xl font-extrabold uppercase md:text-4xl">What is Medali ?</h2>
+        <ScrollFloat
+          children="What is Medali ?"
+          :scrollStart="'center bottom+=30%'"
+          :scrollEnd="'bottom bottom-=60%'"
+          :textClassName="'family-momcake font-extrabold uppercase'"
+        />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-medali-primary w-px self-stretch"></div>

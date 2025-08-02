@@ -14,6 +14,10 @@ import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
 import { IconUser } from "@tabler/icons-vue";
 
+import TextType from "@/TextAnimations/TextType/TextType.vue";
+import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
+import AnimatedContent from "@/Animations/AnimatedContent/AnimatedContent.vue";
+
 const router = useRouter();
 
 function navigateToAbout() {
@@ -24,18 +28,45 @@ function navigateToAbout() {
   <div
     class="bg-background-200 flex w-full flex-col items-center justify-start gap-6 px-[10vw] py-[10vw] lg:h-[100vh] lg:flex-row-reverse lg:justify-center lg:gap-20 lg:px-[15vw] lg:pt-0"
   >
-    <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Hero Image" />
+    <AnimatedContent
+      :distance="700"
+      direction="horizontal"
+      :reverse="false"
+      :duration="1.4"
+      ease="power3.out"
+      :initial-opacity="0"
+      :animate-opacity="true"
+      :scale="1"
+      :threshold="0.1"
+      :delay="0"
+    >
+      <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Hero Image" />
+    </AnimatedContent>
     <div class="flex w-full max-w-[600px] flex-col gap-4">
-      <h1 class="text-secondary-300 text-4xl font-extrabold uppercase">Hey there, I'm Nathan &#128075;</h1>
+      <TextType
+        :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
+        :typingSpeed="75"
+        :pauseDuration="1500"
+        :showCursor="true"
+        cursorCharacter="_"
+        :textColors="['var(--color-secondary-300)']"
+        class="text-xl font-extrabold uppercase md:text-4xl"
+      />
       <hr class="border-secondary-300 border-t-0.5" />
 
       <p>
-        I'm a passionate <span class="font-bold">fullstack developer</span>, always on the lookout for a
-        <span class="font-bold">new discovery</span> !
+        I'm a passionate
+        <DecryptedText text="fullstack developer" :speed="90" class="font-bold" sequential animate-on="view" />
+        always on the lookout for a
+        <DecryptedText text="new discovery" :speed="90" class="font-bold" sequential animate-on="view" />
+        !
       </p>
       <p>
-        Currently studying at <span class="font-bold">Epitech</span> for my 5th year and working at
-        <span class="font-bold">Treefrog Therapeutics</span>.
+        Currently studying at
+        <DecryptedText text="Epitech" :speed="90" class="font-bold" sequential animate-on="view" />
+        for my 5th year and working at
+        <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />
+        .
       </p>
       <p>Favorite technologies:</p>
       <AutoSlidingPictures
