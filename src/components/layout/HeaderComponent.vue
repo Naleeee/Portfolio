@@ -46,7 +46,7 @@ function switchPage(page: string) {
       >
         <a class="cursor-pointer" @click="switchPage('Home')">Home</a>
         <a class="cursor-pointer" @click="switchPage('About')">About</a>
-        <a href="/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE">Resume</a>
+        <a href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE">Resume</a>
         <a
           class="bg-primary-400 inline-block transform cursor-pointer rounded-3xl bg-gradient-to-r px-6 py-2 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl focus:outline-none active:scale-95 active:shadow-inner"
           href="#"

@@ -30,7 +30,7 @@ function OpenDefaultMailApp() {
     <div class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4">
       <router-link to="/">Home</router-link>
       <router-link to="/about">About</router-link>
-      <a href="/CV_Nathan_Lemale.pdf" download="CV Nathan LEMALE">Resume</a>
+      <a href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE">Resume</a>
       <a class="footer-link" href="#" @click="OpenDefaultMailApp">Contact me</a>
     </div>
     <p class="!text-text-secondary md:w-full">Nathan LEMALE - 2025</p>
