@@ -2,7 +2,7 @@
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import TagComponent from "@/components/TagComponent.vue";
 import ExperienceRow from "@/components/homepage/ExperienceRow.vue";
-import { ExperiencesList } from "@/staticData/Experiences";
+import { ExperiencesList, getExperienceLogo } from "@/staticData/Experiences";
 import { computed, ref } from "vue";
 
 const activeExperience = ref(0);
@@ -10,9 +10,7 @@ const activeExperience = ref(0);
 const currentExperience = computed(() => ExperiencesList[activeExperience.value]);
 
 const logoUrl = computed(() =>
-  currentExperience.value.logo
-    ? new URL(`/src/assets/images/Experiences/${currentExperience.value.logo}`, import.meta.url).href
-    : "",
+  currentExperience.value.logo ? getExperienceLogo(currentExperience.value.logo) : "",
 );
 
 function setActiveExperience(index: number) {
@@ -41,7 +39,7 @@ function setActiveExperience(index: number) {
 
       <div class="flex h-full w-full flex-col gap-5">
         <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
-        <p class="text-justify text-base leading-relaxed" v-html="currentExperience.description"></p>
+        <p class="text-base leading-relaxed">{{ currentExperience.description }}</p>
         <AutoSlidingPictures
           v-if="currentExperience.technos"
           :images="currentExperience.technos"
