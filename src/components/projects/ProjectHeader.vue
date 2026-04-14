@@ -4,30 +4,17 @@ import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import { IconClock, IconUser } from "@tabler/icons-vue";
 import AnimatedContent from "@/Animations/AnimatedContent/AnimatedContent.vue";
 
-const props = defineProps({
-  title: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  role: {
-    type: String,
-    required: true,
-  },
-  duration: {
-    type: String,
-    required: true,
-  },
-  illustration: {
-    type: String,
-  },
-  illustrationType: {
-    type: String as () => "image" | "video",
-    default: "image",
-  },
+interface ProjectHeaderProps {
+  title: string;
+  description: string;
+  role: string;
+  duration: string;
+  illustration?: string;
+  illustrationType?: "image" | "video";
+}
+
+const props = withDefaults(defineProps<ProjectHeaderProps>(), {
+  illustrationType: "image",
 });
 </script>
 

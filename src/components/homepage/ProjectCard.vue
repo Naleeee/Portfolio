@@ -1,28 +1,15 @@
 <script setup lang="ts">
 import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 
-const props = defineProps({
-  name: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  color: {
-    type: String,
-    required: true,
-  },
-  logo: {
-    type: String,
-    required: true,
-  },
-  route: {
-    type: String,
-    required: true,
-  },
-});
+interface ProjectCardProps {
+  name: string;
+  description: string;
+  color: string;
+  logo: string;
+  route: string;
+}
+
+const props = defineProps<ProjectCardProps>();
 </script>
 
 <template>

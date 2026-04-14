@@ -1,12 +1,11 @@
 <script setup lang="ts">
-import { nextTick, onBeforeUnmount, onMounted, ref, watch, type PropType } from "vue";
+import { nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 
-const props = defineProps({
-  images: {
-    type: Array as PropType<Array<{ url: string; name: string }>>,
-    required: true,
-  },
-});
+interface AutoSlidingPicturesProps {
+  images: { url: string; name: string }[];
+}
+
+const props = defineProps<AutoSlidingPicturesProps>();
 
 const container = ref<HTMLDivElement | null>(null);
 const innerContainer = ref<HTMLDivElement | null>(null);

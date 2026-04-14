@@ -1,13 +1,17 @@
 <script setup lang="ts">
 import { IconChevronRight } from "@tabler/icons-vue";
 
-defineEmits(["click"]);
+defineEmits<{ click: [] }>();
 
-const props = defineProps({
-  isActive: Boolean,
-  companyName: String,
-  startDate: String,
-  endDate: String,
+interface ExperienceRowProps {
+  isActive: boolean;
+  companyName: string;
+  startDate: string;
+  endDate: string;
+}
+
+const props = withDefaults(defineProps<ExperienceRowProps>(), {
+  isActive: false,
 });
 </script>
 
