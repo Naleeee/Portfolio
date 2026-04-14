@@ -1,35 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nathanlemale.com/</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/home</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/projects</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/about</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/about</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/projects/medali</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/projects/medali</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/projects/flare</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/projects/flare</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/projects/area-21</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/projects/area21</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/projects/dotfiles</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://nathanlemale.com/projects/dotfiles</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
-  </url>
-  <url>
-    <loc>https://nathanlemale.com/projects/bomberman</loc>
-    <lastmod>2025-07-24T02:40:05+00:00</lastmod>
+    <loc>https://www.nathanlemale.com/projects/bomberman</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
   </url>
 </urlset>
