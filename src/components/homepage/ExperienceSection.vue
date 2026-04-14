@@ -18,21 +18,26 @@ const logoUrl = computed(() =>
 function setActiveExperience(index: number) {
   activeExperience.value = index;
 }
-function OpenLink(link: string) {
-  window.open(link, "_blank");
-}
+
 </script>
 
 <template>
   <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:gap-7 xl:gap-12">
     <div class="flex flex-col items-center justify-between gap-7  md:w-[300px]">
-      <img
+      <a
         v-if="logoUrl"
-        class="max-h-[200px] max-w-full cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105"
-        :src="logoUrl"
-        :alt="currentExperience.title + ' logo'"
-        @click="OpenLink(currentExperience.link)"
-      />
+        :href="currentExperience.link"
+        target="_blank"
+        rel="noopener noreferrer"
+        :aria-label="`Visit ${currentExperience.company} website`"
+        class="transition-transform duration-300 ease-in-out hover:scale-105"
+      >
+        <img
+          class="max-h-[200px] max-w-full"
+          :src="logoUrl"
+          :alt="currentExperience.company + ' logo'"
+        />
+      </a>
 
       <div class="flex h-full w-full flex-col gap-5">
         <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
