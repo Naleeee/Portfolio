@@ -84,7 +84,9 @@ const executeTypingAnimation = () => {
 
       currentTextIndex.value = (currentTextIndex.value + 1) % textArray.value.length;
       currentCharIndex.value = 0;
-      timeout = setTimeout(() => {}, props.pauseDuration);
+      timeout = setTimeout(() => {
+        executeTypingAnimation();
+      }, props.pauseDuration);
     } else {
       timeout = setTimeout(() => {
         displayedText.value = displayedText.value.slice(0, -1);
@@ -154,6 +156,9 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   clearTimeoutIfNeeded();
+  if (cursorRef.value) {
+    gsap.killTweensOf(cursorRef.value);
+  }
 });
 </script>
 

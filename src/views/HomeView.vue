@@ -19,14 +19,14 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
         children="Explore my experiences"
         :scrollStart="'center bottom+=30%'"
         :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        :textClassName="'family-momcake font-bold uppercase'"
       />
       <ExperienceSection />
       <ScrollFloat
         children="Discover my projects"
         :scrollStart="'center bottom+=30%'"
         :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        :textClassName="'family-momcake font-bold uppercase'"
       />
       <div class="flex flex-col gap-20">
         <ProjectCard
@@ -72,19 +72,3 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
     </div>
   </div>
 </template>
-
-<style scoped>
-.my-big-text {
-  font-size: 40px !important;
-}
-
-.scroll-float-text {
-  display: inline-block;
-  font-size: 40px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.text-override-size {
-  font-size: 3rem !important; /* or whatever size you want */
-}
-</style>

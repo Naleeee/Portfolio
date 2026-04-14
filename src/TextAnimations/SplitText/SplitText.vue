@@ -3,7 +3,8 @@
 -->
 
 <template>
-  <p
+  <component
+    :is="tag"
     ref="textRef"
     :class="`split-parent inline-block overflow-hidden whitespace-normal ${className}`"
     :style="{
@@ -12,7 +13,7 @@
     }"
   >
     {{ text }}
-  </p>
+  </component>
 </template>
 
 <script setup lang="ts">
@@ -25,6 +26,7 @@ gsap.registerPlugin(ScrollTrigger, GSAPSplitText);
 
 export interface SplitTextProps {
   text: string;
+  tag?: string;
   className?: string;
   delay?: number;
   duration?: number;
@@ -39,6 +41,7 @@ export interface SplitTextProps {
 }
 
 const props = withDefaults(defineProps<SplitTextProps>(), {
+  tag: "p",
   className: "",
   delay: 100,
   duration: 0.6,

@@ -103,7 +103,7 @@ export const ExperiencesList = [
     logo: "MedaliLogo.png",
     title: "Frontend app and web developer",
     description:
-      "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare profesionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
+      "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare professionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -150,7 +150,7 @@ export const ExperiencesList = [
     logo: "EpitechLogo.png",
     title: "Informatic developer student",
     description:
-      "5 years diplome including multiple IT sectors like low-level programming, object oriented, web, devops,  cybersecurity...",
+      "5 years diploma including multiple IT sectors like low-level programming, object oriented, web, devops,  cybersecurity...",
     technos: [
       { url: CLogo, name: "C" },
       { url: CppLogo, name: "C++" },

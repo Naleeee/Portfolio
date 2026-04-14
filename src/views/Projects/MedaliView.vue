@@ -11,7 +11,7 @@ import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
-import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg";
+import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg?url";
 import CypressLogo from "@/assets/images/Projects/TechIcons/Cypress.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
 import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
@@ -33,7 +33,7 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       title="Medali"
-      description="Hostpital bed management tool optimizer"
+      description="Hospital bed management tool optimizer"
       role="Front-end developer, UX/UI Designer"
       duration="Started September 2022"
       :illustration="MedaliIllustration"
@@ -68,7 +68,7 @@ function openProject() {
           children="Project Details"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
@@ -94,7 +94,7 @@ function openProject() {
           children="What is Medali ?"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

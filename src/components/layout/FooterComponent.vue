@@ -1,11 +1,10 @@
 <script setup lang="ts">
 import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
+
+const currentYear = new Date().getFullYear();
+
 function OpenUrl(url: string) {
   window.open(url, "_blank");
-}
-
-function OpenDefaultMailApp() {
-  window.location.href = "mailto:nthn.lemale@gmail.com?subject=Test%20subject&body=Test%message";
 }
 </script>
 
@@ -28,11 +27,11 @@ function OpenDefaultMailApp() {
       />
     </div>
     <div class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4">
-      <router-link to="/">Home</router-link>
-      <router-link to="/about">About</router-link>
-      <a href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE">Resume</a>
-      <a class="footer-link" href="#" @click="OpenDefaultMailApp">Contact me</a>
+      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors" to="/">Home</router-link>
+      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors" to="/about">About</router-link>
+      <a class="!text-text-secondary hover:text-primary-400 transition-colors" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
+      <a class="!text-text-secondary hover:text-primary-400 transition-colors" href="mailto:nthn.lemale@gmail.com">Contact me</a>
     </div>
-    <p class="!text-text-secondary md:w-full">Nathan LEMALE - 2025</p>
+    <p class="!text-text-secondary md:w-full">Nathan LEMALE - {{ currentYear }}</p>
   </div>
 </template>

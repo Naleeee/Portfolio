@@ -26,10 +26,10 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
           <SplitText
+            tag="h1"
             class="!text-start !text-4xl font-bold"
             :text="'About me'"
-            :split="true"
-            :animation-duration="0.5"
+            :duration="0.5"
           />
           <p>
             My name is Nathan. I'm a French
@@ -41,7 +41,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             and
             <DecryptedText text="computing" :speed="90" sequential animate-on="view" class="font-bold" />
             started at a very young age and intensified during my high school years. I was able to discover fascinating
-            tools such as programming, voice recognition and 3D modelling, by creating a voice-activated piece l of
+            tools such as programming, voice recognition and 3D modelling, by creating a voice-activated piece of
             furniture. <br /><br />
             I then developed a
             <DecryptedText text="passion" :speed="90" sequential animate-on="view" class="font-bold" />
@@ -56,7 +56,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
         to discover new and exciting horizons.
       </p>
     </div>
-    <h1 class="text-2xl font-bold underline">Outside work, I'm a ...</h1>
+    <h2 class="text-2xl font-bold">Outside work, I'm a ...</h2>
     <div class="flex flex-col gap-6">
       <div class="flex w-full flex-col items-start gap-6 md:flex-row">
         <PassionSection title="Music fan" :imagePath="MusicCd">
@@ -68,9 +68,9 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             of styles that make up this great art. I'm always keen to
             <DecryptedText text="discover" :speed="90" sequential animate-on="view" class="font-bold" />
             new artists and their worlds. My favorite music band are the
-            <DecryptedText text="Twenty One Piots" :speed="90" sequential animate-on="view" class="font-bold" />
+            <DecryptedText text="Twenty One Pilots" :speed="90" sequential animate-on="view" class="font-bold" />
             , I find their universe so complete. The themes they tackle are really powerful and the emotions they convey
-            very touching. I can't wait classfor their next album!
+            very touching. I can't wait for their next album!
           </p>
         </PassionSection>
         <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />
