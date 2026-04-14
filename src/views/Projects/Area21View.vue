@@ -52,7 +52,7 @@ function openProject() {
       <ButtonComponent
         :icon="IconExternalLink"
         title="Discover the project"
-        colorClass="bg-area-primary text-text-secondary"
+        color-class="bg-area-primary text-text-secondary"
         @click="openProject"
       />
     </ProjectHeader>
@@ -60,9 +60,9 @@ function openProject() {
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
@@ -73,9 +73,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="What is an AREA ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

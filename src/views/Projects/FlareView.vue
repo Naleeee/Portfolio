@@ -44,7 +44,7 @@ function openProject() {
       <ButtonComponent
         :icon="IconDeviceGamepad2"
         title="Try the game"
-        colorClass="bg-flare-primary text-text-secondary"
+        color-class="bg-flare-primary text-text-secondary"
         @click="openProject"
       />
     </ProjectHeader>
@@ -52,9 +52,9 @@ function openProject() {
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           The purpose of the project is to create a complete game, it includes the main concept, the graphics and
@@ -76,9 +76,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="Game story"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
@@ -103,9 +103,9 @@ function openProject() {
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Game flow"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           The player embarks on a quest for revenge against his four brothers, each tied to a specific element

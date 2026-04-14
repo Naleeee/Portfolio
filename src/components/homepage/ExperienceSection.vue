@@ -45,10 +45,10 @@ function setActiveExperience(index: number) {
         v-for="(experience, idx) in ExperiencesList"
         :key="experience.company + '-' + idx"
         class="cursor-pointer"
-        :companyName="experience.company"
-        :startDate="experience.startDate"
-        :endDate="experience.endDate"
-        :isActive="activeExperience === idx"
+        :company-name="experience.company"
+        :start-date="experience.startDate"
+        :end-date="experience.endDate"
+        :is-active="activeExperience === idx"
         @click="setActiveExperience(idx)"
       />
     </div>

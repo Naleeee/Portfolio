@@ -14,6 +14,7 @@ interface ProjectHeaderProps {
 }
 
 const props = withDefaults(defineProps<ProjectHeaderProps>(), {
+  illustration: "",
   illustrationType: "image",
 });
 </script>
@@ -36,11 +37,11 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-2">
             <IconUser class="h-auto min-w-[40px]" stroke-width="1" />
-            <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
+            <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" use-original-chars-only />
           </div>
           <div class="flex items-center gap-2">
             <IconClock class="h-auto min-w-[40px]" stroke-width="1" />
-            <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
+            <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" use-original-chars-only />
           </div>
         </div>
       </div>
@@ -66,8 +67,8 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
       />
     </AnimatedContent>
     <video
-      class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
       v-else
+      class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
       autoplay
       loop
       muted

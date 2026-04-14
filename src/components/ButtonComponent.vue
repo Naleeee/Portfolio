@@ -22,7 +22,7 @@ const emit = defineEmits<{
     type="button"
     @click="emit('click')"
   >
-    <component :is="icon" class="text-text-secondary h-7 w-7" v-if="icon" />
+    <component :is="icon" v-if="icon" class="text-text-secondary h-7 w-7" />
     <span class="!text-text-secondary">{{ title }}</span>
     <span
       class="text-text-secondary absolute top-1/2 right-5 flex -translate-y-1/2 items-center overflow-visible"

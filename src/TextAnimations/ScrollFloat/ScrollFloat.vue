@@ -32,6 +32,7 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
+  scrollContainerRef: undefined,
   containerClassName: "",
   textClassName: "",
   animationDuration: 1,

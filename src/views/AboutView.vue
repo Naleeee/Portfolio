@@ -57,7 +57,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
     <h2 class="text-2xl font-bold">Outside work, I'm a ...</h2>
     <div class="flex flex-col gap-6">
       <div class="flex w-full flex-col items-start gap-6 md:flex-row">
-        <PassionSection title="Music fan" :imagePath="MusicCd">
+        <PassionSection title="Music fan" :image-path="MusicCd">
           <p>
             I find the
             <DecryptedText text="emotions" :speed="90" sequential animate-on="view" class="font-bold" />
@@ -74,7 +74,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
         <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />
       </div>
       <div class="flex w-full flex-col gap-6 md:flex-row">
-        <PassionSection title="Traveler" :imagePath="EarthGlobe">
+        <PassionSection title="Traveler" :image-path="EarthGlobe">
           <p>
             I've been lucky enough to
             <DecryptedText text="travel" :speed="90" sequential animate-on="view" class="font-bold" />
@@ -87,7 +87,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             about the unknown.
           </p>
         </PassionSection>
-        <PassionSection title="Gamer" :imagePath="ModernJoystick">
+        <PassionSection title="Gamer" :image-path="ModernJoystick">
           <p>
             Passionate about video games since a very young age, I love spending time with friends
             <DecryptedText text="exploring" :speed="90" sequential animate-on="view" class="font-bold" />

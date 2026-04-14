@@ -4,7 +4,7 @@ import { IconChevronRight } from "@tabler/icons-vue";
 defineEmits<{ click: [] }>();
 
 interface ExperienceRowProps {
-  isActive: boolean;
+  isActive?: boolean;
   companyName: string;
   startDate: string;
   endDate: string;

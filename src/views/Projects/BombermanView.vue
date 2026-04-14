@@ -33,7 +33,7 @@ function openProject() {
       role="Game engine developer, game developer"
       duration="4 weeks"
       :illustration="Preview"
-      illustrationType="video"
+      illustration-type="video"
     >
       <AutoSlidingPictures
         :images="[
@@ -48,7 +48,7 @@ function openProject() {
       <ButtonComponent
         :icon="IconExternalLink"
         title="Discover the project"
-        colorClass="bg-bomberman-primary text-text-secondary"
+        color-class="bg-bomberman-primary text-text-secondary"
         @click="openProject"
       />
     </ProjectHeader>
@@ -56,9 +56,9 @@ function openProject() {
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group of 6, we created a
@@ -79,9 +79,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="Game design"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

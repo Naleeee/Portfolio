@@ -33,7 +33,7 @@ function openProject() {
       role="Developer"
       duration="Started October 2022"
       :illustration="DotfilesPreview"
-      :illustrationType="'video'"
+      :illustration-type="'video'"
     >
       <AutoSlidingPictures
         :images="[
@@ -48,7 +48,7 @@ function openProject() {
       <ButtonComponent
         :icon="IconExternalLink"
         title="Browse configuration"
-        colorClass="bg-dotfiles-primary text-text-secondary"
+        color-class="bg-dotfiles-primary text-text-secondary"
         @click="openProject"
       />
     </ProjectHeader>
@@ -56,9 +56,9 @@ function openProject() {
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           As a developer, I want to keep a maintainable development configuration. To do so, creating a personalized
@@ -70,9 +70,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="What are dotfiles ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
@@ -92,9 +92,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="NeoVim"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <p>

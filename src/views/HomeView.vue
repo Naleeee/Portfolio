@@ -20,16 +20,16 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
     <div class="flex flex-col justify-center gap-16 px-[10vw] py-8 md:px-[15vw]">
       <ScrollFloat
         children="Explore my experiences"
-        :scrollStart="'center bottom+=30%'"
-        :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-bold uppercase'"
+        :scroll-start="'center bottom+=30%'"
+        :scroll-end="'bottom bottom-=60%'"
+        :text-class-name="'family-momcake font-bold uppercase'"
       />
       <ExperienceSection />
       <ScrollFloat
         children="Discover my projects"
-        :scrollStart="'center bottom+=30%'"
-        :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-bold uppercase'"
+        :scroll-start="'center bottom+=30%'"
+        :scroll-end="'bottom bottom-=60%'"
+        :text-class-name="'family-momcake font-bold uppercase'"
       />
       <div class="flex flex-col gap-20">
         <ProjectCard
