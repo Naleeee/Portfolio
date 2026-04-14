@@ -7,9 +7,12 @@ import { SplitText } from "gsap/SplitText";
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 import { createApp } from "vue";
+import { createHead } from "@unhead/vue/client";
 
 import App from "./App.vue";
 import router from "./router";
+
+createHead();
 
 const app = createApp(App);
 app.use(router);

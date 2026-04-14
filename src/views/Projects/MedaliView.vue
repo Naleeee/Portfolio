@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconExternalLink } from "@tabler/icons-vue";
+
+useHead({ title: "Medali — Nathan LEMALE" });
 
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
 import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";

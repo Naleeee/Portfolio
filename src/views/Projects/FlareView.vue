@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconDeviceGamepad2 } from "@tabler/icons-vue";
+
+useHead({ title: "Flare — Nathan LEMALE" });
 
 import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
 import MapPreview from "@/assets/images/Projects/Flare/MapPreview.png";

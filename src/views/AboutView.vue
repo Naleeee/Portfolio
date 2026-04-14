@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import BlossomLeft from "@/assets/images/BlossomLeft.jpg";
+
+useHead({ title: "About — Nathan LEMALE" });
 import PassionSection from "@/components/about/PassionSection.vue";
 
 import MusicCd from "@/assets/icons/MusicCd.svg?url";
