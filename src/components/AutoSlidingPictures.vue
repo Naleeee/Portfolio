@@ -9,16 +9,18 @@ const props = defineProps({
 });
 
 const container = ref<HTMLDivElement | null>(null);
+const innerContainer = ref<HTMLDivElement | null>(null);
 const visibleImages = ref<Array<{ url: string; name: string }>>([]);
-const translateX = ref(0);
 
 const ITEM_WIDTH = 90;
 const SPEED = 0.6;
 
-let animationFrame: number;
+let animationFrame = 0;
 let imagesNeeded = 0;
-
 let currentIndex = 0;
+let translateX = 0;
+let isVisible = false;
+let observer: IntersectionObserver | null = null;
 
 function fillImages() {
   if (!container.value) return;
@@ -34,13 +36,23 @@ function fillImages() {
 }
 
 function animate() {
-  translateX.value -= SPEED;
-  if (Math.abs(translateX.value) >= ITEM_WIDTH) {
-    translateX.value += ITEM_WIDTH;
+  if (!isVisible) {
+    animationFrame = requestAnimationFrame(animate);
+    return;
+  }
+
+  translateX -= SPEED;
+  if (Math.abs(translateX) >= ITEM_WIDTH) {
+    translateX += ITEM_WIDTH;
     visibleImages.value.shift();
     visibleImages.value.push(props.images[currentIndex % props.images.length]);
     currentIndex++;
   }
+
+  if (innerContainer.value) {
+    innerContainer.value.style.transform = `translateX(${translateX}px)`;
+  }
+
   animationFrame = requestAnimationFrame(animate);
 }
 
@@ -48,22 +60,41 @@ onMounted(async () => {
   await nextTick();
   fillImages();
   animationFrame = requestAnimationFrame(animate);
+
+  if (container.value) {
+    observer = new IntersectionObserver(
+      ([entry]) => {
+        isVisible = entry.isIntersecting;
+      },
+      { threshold: 0 },
+    );
+    observer.observe(container.value);
+  }
 });
+
 onBeforeUnmount(() => {
   cancelAnimationFrame(animationFrame);
+  observer?.disconnect();
+  observer = null;
 });
+
 watch(
   () => props.images,
   () => {
+    cancelAnimationFrame(animationFrame);
     fillImages();
-    translateX.value = 0;
+    translateX = 0;
+    if (innerContainer.value) {
+      innerContainer.value.style.transform = `translateX(0px)`;
+    }
+    animationFrame = requestAnimationFrame(animate);
   },
 );
 </script>
 
 <template>
   <div ref="container" class="overflow-x-hidden">
-    <div class="flex transition-none will-change-transform" :style="{ transform: `translateX(${translateX}px)` }">
+    <div ref="innerContainer" class="flex transition-none will-change-transform">
       <div
         v-for="(imgObj, idx) in visibleImages"
         :key="idx + '-' + imgObj.url"
