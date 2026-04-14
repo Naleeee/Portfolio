@@ -9,19 +9,16 @@ const activeExperience = ref(0);
 
 const currentExperience = computed(() => ExperiencesList[activeExperience.value]);
 
-const logoUrl = computed(() =>
-  currentExperience.value.logo ? getExperienceLogo(currentExperience.value.logo) : "",
-);
+const logoUrl = computed(() => (currentExperience.value.logo ? getExperienceLogo(currentExperience.value.logo) : ""));
 
 function setActiveExperience(index: number) {
   activeExperience.value = index;
 }
-
 </script>
 
 <template>
   <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:gap-7 xl:gap-12">
-    <div class="flex flex-col items-center justify-between gap-7  md:w-[300px]">
+    <div class="flex flex-col items-center justify-between gap-7 md:w-[300px]">
       <a
         v-if="logoUrl"
         :href="currentExperience.link"
@@ -30,21 +27,14 @@ function setActiveExperience(index: number) {
         :aria-label="`Visit ${currentExperience.company} website`"
         class="transition-transform duration-300 ease-in-out hover:scale-105"
       >
-        <img
-          class="max-h-[200px] max-w-full"
-          :src="logoUrl"
-          :alt="currentExperience.company + ' logo'"
-        />
+        <img class="max-h-[200px] max-w-full" :src="logoUrl" :alt="currentExperience.company + ' logo'" />
       </a>
 
       <div class="flex h-full w-full flex-col gap-5">
         <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
         <p class="text-base leading-relaxed">{{ currentExperience.description }}</p>
-        <AutoSlidingPictures
-          v-if="currentExperience.technos"
-          :images="currentExperience.technos"
-        />
-        <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5 ">
+        <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
+        <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5">
           <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
         </div>
       </div>

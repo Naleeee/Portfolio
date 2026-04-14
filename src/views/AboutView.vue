@@ -28,12 +28,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
         </FadeContent>
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
-          <SplitText
-            tag="h1"
-            class="!text-start !text-4xl font-bold"
-            :text="'About me'"
-            :duration="0.5"
-          />
+          <SplitText tag="h1" class="!text-start !text-4xl font-bold" :text="'About me'" :duration="0.5" />
           <p>
             My name is Nathan. I'm a French
             <DecryptedText text="developer" :speed="90" sequential animate-on="view" class="font-bold" />

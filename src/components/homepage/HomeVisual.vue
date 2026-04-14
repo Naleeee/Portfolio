@@ -40,7 +40,11 @@ function navigateToAbout() {
       :threshold="0.1"
       :delay="0"
     >
-      <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Nathan Lemale portrait with cherry blossoms" />
+      <img
+        class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]"
+        :src="BlossomFace"
+        alt="Nathan Lemale portrait with cherry blossoms"
+      />
     </AnimatedContent>
     <div class="flex w-full max-w-[600px] flex-col gap-4">
       <TextType
