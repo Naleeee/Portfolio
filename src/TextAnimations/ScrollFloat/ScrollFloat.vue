@@ -18,9 +18,6 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface Props {
   children: string;
@@ -45,7 +42,8 @@ const props = withDefaults(defineProps<Props>(), {
 });
 
 const containerRef = useTemplateRef<HTMLElement>("containerRef");
-let scrollTriggerInstance: ScrollTrigger | null = null;
+let scrollTriggerInstance: globalThis.ScrollTrigger | null = null;
+let currentTween: gsap.core.Tween | null = null;
 
 const splitText = computed(() => {
   const text = typeof props.children === "string" ? props.children : "";
@@ -59,11 +57,19 @@ const initializeAnimation = () => {
   const scroller =
     props.scrollContainerRef && props.scrollContainerRef.current ? props.scrollContainerRef.current : window;
 
-  const charElements = el.querySelectorAll(".char");
-
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
+
+  const charElements = el.querySelectorAll(".char");
+  charElements.forEach((c) => {
+    (c as HTMLElement).style.willChange = "";
+  });
 
   const tl = gsap.fromTo(
     charElements,
@@ -93,6 +99,7 @@ const initializeAnimation = () => {
     },
   );
 
+  currentTween = tl;
   scrollTriggerInstance = tl.scrollTrigger || null;
 };
 
@@ -101,8 +108,13 @@ onMounted(() => {
 });
 
 onUnmounted(() => {
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
 });
 
