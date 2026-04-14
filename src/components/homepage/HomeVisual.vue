@@ -44,6 +44,7 @@ function navigateToAbout() {
     </AnimatedContent>
     <div class="flex w-full max-w-[600px] flex-col gap-4">
       <TextType
+        as="h1"
         :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
         :typingSpeed="75"
         :pauseDuration="1500"

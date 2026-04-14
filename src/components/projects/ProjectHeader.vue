@@ -39,12 +39,12 @@ const props = defineProps({
       <div class="flex w-full flex-col gap-4">
         <div class="flex flex-col gap-2">
           <SplitText
+            tag="h1"
             class="!text-start !text-[3rem] font-bold md:!text-[4rem]"
             :text="props.title"
-            :split="true"
-            :animation-duration="0.5"
+            :duration="0.5"
           />
-          <SplitText class="!text-start" :text="props.description" :split="true" :delay="30" />
+          <SplitText class="!text-start" :text="props.description" :delay="30" />
         </div>
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-2">
@@ -75,7 +75,7 @@ const props = defineProps({
       <img
         class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
         :src="props.illustration"
-        alt="Medali illustration"
+        :alt="`${props.title} illustration`"
       />
     </AnimatedContent>
     <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted>

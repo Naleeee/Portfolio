@@ -26,10 +26,10 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
           <SplitText
+            tag="h1"
             class="!text-start !text-4xl font-bold"
             :text="'About me'"
-            :split="true"
-            :animation-duration="0.5"
+            :duration="0.5"
           />
           <p>
             My name is Nathan. I'm a French
@@ -56,7 +56,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
         to discover new and exciting horizons.
       </p>
     </div>
-    <h1 class="text-2xl font-bold underline">Outside work, I'm a ...</h1>
+    <h2 class="text-2xl font-bold">Outside work, I'm a ...</h2>
     <div class="flex flex-col gap-6">
       <div class="flex w-full flex-col items-start gap-6 md:flex-row">
         <PassionSection title="Music fan" :imagePath="MusicCd">

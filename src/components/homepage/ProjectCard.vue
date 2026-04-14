@@ -38,8 +38,8 @@ const props = defineProps({
       <img class="h-full w-full rounded-md object-contain" :src="props.logo" alt="Project Logo" />
     </div>
     <div class="family-momcake flex flex-col uppercase">
-      <h2 class="text-sm md:text-lg">{{ props.description }}</h2>
-      <p class="!text-3xl font-bold">{{ props.name }}</p>
+      <h3 class="!text-3xl font-bold">{{ props.name }}</h3>
+      <p class="text-sm md:text-lg">{{ props.description }}</p>
     </div>
   </FadeContent>
 </template>
