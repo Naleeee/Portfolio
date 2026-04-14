@@ -40,10 +40,16 @@ const emit = defineEmits<{
 
 const containerRef = useTemplateRef<HTMLDivElement>("containerRef");
 let currentTween: gsap.core.Tween | null = null;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const createAnimation = () => {
   const el = containerRef.value;
   if (!el) return;
+
+  if (prefersReducedMotion) {
+    gsap.set(el, { opacity: 1 });
+    return;
+  }
 
   // Kill only this instance's tween and trigger
   if (currentTween) {

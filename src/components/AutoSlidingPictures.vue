@@ -15,6 +15,8 @@ const visibleImages = ref<Array<{ url: string; name: string }>>([]);
 const ITEM_WIDTH = 90;
 const SPEED = 0.6;
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 let animationFrame = 0;
 let imagesNeeded = 0;
 let currentIndex = 0;
@@ -59,6 +61,7 @@ function animate() {
 onMounted(async () => {
   await nextTick();
   fillImages();
+  if (prefersReducedMotion) return;
   animationFrame = requestAnimationFrame(animate);
 
   if (container.value) {
