@@ -104,7 +104,7 @@ const initializeAnimation = () => {
         scroller,
         start: props.scrollStart,
         end: props.scrollEnd,
-        scrub: true,
+        scrub: 0.5,
       },
     },
   );
