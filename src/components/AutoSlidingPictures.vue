@@ -103,7 +103,7 @@ watch(
         <img
           class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
           :src="imgObj.url"
-          alt="Sliding Image"
+          :alt="imgObj.name"
           width="70"
           height="70"
         />

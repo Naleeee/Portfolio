@@ -20,7 +20,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
           <img
             class="h-48 w-48 rounded-full object-cover md:h-[300px] md:w-[300px]"
             :src="BlossomLeft"
-            alt="About View Image"
+            alt="Nathan Lemale portrait"
           />
         </FadeContent>
 
