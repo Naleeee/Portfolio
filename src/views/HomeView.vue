@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import ExperienceSection from "@/components/homepage/ExperienceSection.vue";
+
+useHead({ title: "Nathan LEMALE — Fullstack Developer Portfolio" });
 import HomeVisual from "@/components/homepage/HomeVisual.vue";
 import ProjectCard from "@/components/homepage/ProjectCard.vue";
 import AreaLogo from "@/assets/images/Projects/Area21Logo.png";

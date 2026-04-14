@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconExternalLink } from "@tabler/icons-vue";
+
+useHead({ title: "Dotfiles — Nathan LEMALE" });
 
 import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
 import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.png";

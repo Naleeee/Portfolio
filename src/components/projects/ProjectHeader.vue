@@ -78,7 +78,7 @@ const props = defineProps({
         :alt="`${props.title} illustration`"
       />
     </AnimatedContent>
-    <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted>
+    <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted playsinline preload="metadata">
       <source :src="illustration" type="video/mp4" />
     </video>
   </div>

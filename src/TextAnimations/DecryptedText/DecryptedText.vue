@@ -37,6 +37,8 @@ const emit = defineEmits<{
   animationComplete: [];
 }>();
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 const containerRef = useTemplateRef<HTMLSpanElement>("containerRef");
 const displayText = ref(props.text);
 const isHovering = ref(false);
@@ -129,6 +131,13 @@ watch(
     if (interval) {
       clearInterval(interval);
       interval = null;
+    }
+
+    if (prefersReducedMotion) {
+      displayText.value = props.text;
+      revealedIndices.value = new Set(props.text.split("").map((_, i) => i));
+      isScrambling.value = false;
+      return;
     }
 
     if (isHovering.value) {

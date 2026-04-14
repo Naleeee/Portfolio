@@ -44,6 +44,7 @@ const props = withDefaults(defineProps<Props>(), {
 const containerRef = useTemplateRef<HTMLElement>("containerRef");
 let scrollTriggerInstance: globalThis.ScrollTrigger | null = null;
 let currentTween: gsap.core.Tween | null = null;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const splitText = computed(() => {
   const text = typeof props.children === "string" ? props.children : "";
@@ -53,6 +54,15 @@ const splitText = computed(() => {
 const initializeAnimation = () => {
   const el = containerRef.value;
   if (!el) return;
+
+  if (prefersReducedMotion) {
+    const chars = el.querySelectorAll(".char");
+    chars.forEach((c) => {
+      (c as HTMLElement).style.opacity = "1";
+      (c as HTMLElement).style.transform = "none";
+    });
+    return;
+  }
 
   const scroller =
     props.scrollContainerRef && props.scrollContainerRef.current ? props.scrollContainerRef.current : window;

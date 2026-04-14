@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconExternalLink } from "@tabler/icons-vue";
+
+useHead({ title: "Area 21 — Nathan LEMALE" });
 
 import WhatIsAnArea from "@/assets/images/Projects/Area21/WhatIsAnArea.png";
 import WebPreview from "@/assets/images/Projects/Area21/WebPreview.png";

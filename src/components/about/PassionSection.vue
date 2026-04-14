@@ -14,7 +14,7 @@ const props = defineProps({
 <template>
   <div class="flex w-full flex-col gap-4">
     <div class="flex flex-row items-center gap-4">
-      <img :src="props.imagePath" class="w-15" alt="Project Image" />
+      <img :src="props.imagePath" class="w-15" :alt="`${props.title} icon`" />
       <h2 class="text-xl font-bold">{{ props.title }}</h2>
     </div>
     <div>
