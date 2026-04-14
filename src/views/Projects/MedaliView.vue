@@ -81,11 +81,12 @@ function openProject() {
 
         <iframe
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
-          title="YouTube video player"
+          title="Medali product demo video"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
+          loading="lazy"
           class="aspect-video w-full rounded-lg"
         />
       </div>

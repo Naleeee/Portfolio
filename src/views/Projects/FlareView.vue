@@ -61,11 +61,12 @@ function openProject() {
         </p>
         <iframe
           src="https://www.youtube.com/embed/qgHc6x0Rla4?si=NofD1YfFMaWvS7OV"
-          title="YouTube video player"
+          title="Flare gameplay demo video"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
+          loading="lazy"
           class="aspect-video w-full rounded-lg"
         />
       </div>
