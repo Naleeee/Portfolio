@@ -28,7 +28,7 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       title="Area 21"
-      description="Mobile app and web oage recreating self IFTTT management"
+      description="Mobile app and web page recreating self IFTTT management"
       role="Desktop/mobile front-end developer, UX/UI Designer"
       duration="8 weeks"
       :illustration="WhatIsAnArea"

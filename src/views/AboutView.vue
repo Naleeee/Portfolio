@@ -41,7 +41,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             and
             <DecryptedText text="computing" :speed="90" sequential animate-on="view" class="font-bold" />
             started at a very young age and intensified during my high school years. I was able to discover fascinating
-            tools such as programming, voice recognition and 3D modelling, by creating a voice-activated piece l of
+            tools such as programming, voice recognition and 3D modelling, by creating a voice-activated piece of
             furniture. <br /><br />
             I then developed a
             <DecryptedText text="passion" :speed="90" sequential animate-on="view" class="font-bold" />
@@ -68,9 +68,9 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             of styles that make up this great art. I'm always keen to
             <DecryptedText text="discover" :speed="90" sequential animate-on="view" class="font-bold" />
             new artists and their worlds. My favorite music band are the
-            <DecryptedText text="Twenty One Piots" :speed="90" sequential animate-on="view" class="font-bold" />
+            <DecryptedText text="Twenty One Pilots" :speed="90" sequential animate-on="view" class="font-bold" />
             , I find their universe so complete. The themes they tackle are really powerful and the emotions they convey
-            very touching. I can't wait classfor their next album!
+            very touching. I can't wait for their next album!
           </p>
         </PassionSection>
         <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />

@@ -33,7 +33,7 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       title="Medali"
-      description="Hostpital bed management tool optimizer"
+      description="Hospital bed management tool optimizer"
       role="Front-end developer, UX/UI Designer"
       duration="Started September 2022"
       :illustration="MedaliIllustration"

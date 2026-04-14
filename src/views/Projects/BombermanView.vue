@@ -83,12 +83,12 @@ function openProject() {
           <div class="flex flex-row items-stretch gap-4">
             <div class="bg-medali-primary w-px self-stretch"></div>
             <p>
-              The game takes place in a child’s room where everything is modelized in 3D. The camera only move between
+              The game takes place in a child’s room where everything is modelized in 3D. The camera only moves between
               different elements to display the different menus and the game scene.
             </p>
           </div>
           <p>
-            Either in solo or multiplayer game, the goal is to drop bombs on the playground to kill every enemies and be
+            Either in solo or multiplayer game, the goal is to drop bombs on the playground to kill every enemy and be
             the last player alive. By breaking walls, players can obtain power-ups such as increased speed, more range
             or more bombs.
           </p>
