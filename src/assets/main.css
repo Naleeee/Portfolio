@@ -12,7 +12,7 @@
   /* Text */
   --color-text-primary: #141515;
   --color-text-secondary: #f5f5f5;
-  --color-subtitle: #bcbcbc;
+  --color-subtitle: #737373;
   --color-placeholder: #faf1e6;
   --color-danger: #f14668;
 
@@ -93,6 +93,7 @@ router-link {
   font-display: swap;
   src:
     local("Montserrat"),
+    url("./fonts/Montserrat-VariableFont_wght.woff2") format("woff2"),
     url("./fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
 }
 
@@ -102,7 +103,13 @@ router-link {
   font-weight: 700;
   src:
     local("Momcake"),
+    url("./fonts/Momcake-Bold.woff2") format("woff2"),
     url("./fonts/Momcake-Bold.otf") format("opentype");
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
 }
 
 body {

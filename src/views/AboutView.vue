@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import BlossomLeft from "@/assets/images/BlossomLeft.jpg";
+
+useHead({ title: "About — Nathan LEMALE" });
 import PassionSection from "@/components/about/PassionSection.vue";
 
 import MusicCd from "@/assets/icons/MusicCd.svg?url";
@@ -20,7 +23,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
           <img
             class="h-48 w-48 rounded-full object-cover md:h-[300px] md:w-[300px]"
             :src="BlossomLeft"
-            alt="About View Image"
+            alt="Nathan Lemale portrait"
           />
         </FadeContent>
 

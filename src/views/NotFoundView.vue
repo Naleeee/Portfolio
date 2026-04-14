@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+
+useHead({ title: "Page Not Found — Nathan LEMALE" });
 import { IconHome } from "@tabler/icons-vue";
 import { useRouter } from "vue-router";
 

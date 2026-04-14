@@ -2,36 +2,38 @@
 import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
 
 const currentYear = new Date().getFullYear();
-
-function OpenUrl(url: string) {
-  window.open(url, "_blank");
-}
 </script>
 
 <template>
-  <div
+  <footer
     class="bg-secondary-300 text-text-secondary flex h-[60vh] flex-col items-center justify-center gap-8 px-[13vw] md:h-[20vh] md:flex-row-reverse md:max-lg:p-[6vw]"
   >
     <div class="flex justify-center gap-6 md:max-lg:gap-4">
-      <IconBrandGithub
-        class="cursor-pointer"
-        :size="40"
-        stroke-width="1"
-        @click="OpenUrl('https://github.com/Naleeee')"
-      />
-      <IconBrandLinkedin
-        :size="40"
-        stroke-width="1"
-        style="cursor: pointer"
-        @click="OpenUrl('https://www.linkedin.com/in/nathan-lemale/')"
-      />
+      <a
+        href="https://github.com/Naleeee"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub profile"
+        class="p-1"
+      >
+        <IconBrandGithub :size="40" stroke-width="1" />
+      </a>
+      <a
+        href="https://www.linkedin.com/in/nathan-lemale/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn profile"
+        class="p-1"
+      >
+        <IconBrandLinkedin :size="40" stroke-width="1" />
+      </a>
     </div>
-    <div class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4">
-      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors" to="/">Home</router-link>
-      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors" to="/about">About</router-link>
-      <a class="!text-text-secondary hover:text-primary-400 transition-colors" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
-      <a class="!text-text-secondary hover:text-primary-400 transition-colors" href="mailto:nthn.lemale@gmail.com">Contact me</a>
-    </div>
+    <nav class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4" aria-label="Footer navigation">
+      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors py-2" to="/">Home</router-link>
+      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors py-2" to="/about">About</router-link>
+      <a class="!text-text-secondary hover:text-primary-400 transition-colors py-2" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
+      <a class="!text-text-secondary hover:text-primary-400 transition-colors py-2" href="mailto:nthn.lemale@gmail.com">Contact me</a>
+    </nav>
     <p class="!text-text-secondary md:w-full">Nathan LEMALE - {{ currentYear }}</p>
-  </div>
+  </footer>
 </template>

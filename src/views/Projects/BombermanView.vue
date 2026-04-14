@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconExternalLink } from "@tabler/icons-vue";
+
+useHead({ title: "Bomberman — Nathan LEMALE" });
 
 import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
 import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";
@@ -64,11 +67,12 @@ function openProject() {
         </p>
         <iframe
           src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
-          title="YouTube video player"
+          title="Bomberman gameplay demo video"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
+          loading="lazy"
           class="aspect-video w-full rounded-lg"
         />
       </div>
@@ -95,7 +99,7 @@ function openProject() {
         </div>
       </div>
       <img :src="GameIntro" alt="Bomberman game intro" class="rounded-lg shadow-2xl" />
-      <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted>
+      <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted playsinline preload="metadata">
         <source :src="Gameplay" type="video/mp4" />
       </video>
     </div>

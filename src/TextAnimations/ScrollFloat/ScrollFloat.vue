@@ -18,9 +18,6 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface Props {
   children: string;
@@ -45,7 +42,9 @@ const props = withDefaults(defineProps<Props>(), {
 });
 
 const containerRef = useTemplateRef<HTMLElement>("containerRef");
-let scrollTriggerInstance: ScrollTrigger | null = null;
+let scrollTriggerInstance: globalThis.ScrollTrigger | null = null;
+let currentTween: gsap.core.Tween | null = null;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const splitText = computed(() => {
   const text = typeof props.children === "string" ? props.children : "";
@@ -56,14 +55,31 @@ const initializeAnimation = () => {
   const el = containerRef.value;
   if (!el) return;
 
+  if (prefersReducedMotion) {
+    const chars = el.querySelectorAll(".char");
+    chars.forEach((c) => {
+      (c as HTMLElement).style.opacity = "1";
+      (c as HTMLElement).style.transform = "none";
+    });
+    return;
+  }
+
   const scroller =
     props.scrollContainerRef && props.scrollContainerRef.current ? props.scrollContainerRef.current : window;
 
-  const charElements = el.querySelectorAll(".char");
-
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
+
+  const charElements = el.querySelectorAll(".char");
+  charElements.forEach((c) => {
+    (c as HTMLElement).style.willChange = "";
+  });
 
   const tl = gsap.fromTo(
     charElements,
@@ -88,11 +104,12 @@ const initializeAnimation = () => {
         scroller,
         start: props.scrollStart,
         end: props.scrollEnd,
-        scrub: true,
+        scrub: 0.5,
       },
     },
   );
 
+  currentTween = tl;
   scrollTriggerInstance = tl.scrollTrigger || null;
 };
 
@@ -101,8 +118,13 @@ onMounted(() => {
 });
 
 onUnmounted(() => {
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
 });
 

@@ -39,11 +39,14 @@ const props = withDefaults(defineProps<Props>(), {
   className: "",
 });
 
-const inView = ref(false);
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const inView = ref(prefersReducedMotion);
 const elementRef = useTemplateRef<HTMLDivElement>("elementRef");
 let observer: IntersectionObserver | null = null;
 
 onMounted(() => {
+  if (prefersReducedMotion) return;
+
   const element = elementRef.value;
   if (!element) return;
 

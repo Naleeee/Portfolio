@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconExternalLink } from "@tabler/icons-vue";
+
+useHead({ title: "Medali — Nathan LEMALE" });
 
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
 import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";
@@ -81,11 +84,12 @@ function openProject() {
 
         <iframe
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
-          title="YouTube video player"
+          title="Medali product demo video"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
+          loading="lazy"
           class="aspect-video w-full rounded-lg"
         />
       </div>

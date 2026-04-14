@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
 import { IconDeviceGamepad2 } from "@tabler/icons-vue";
+
+useHead({ title: "Flare — Nathan LEMALE" });
 
 import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
 import MapPreview from "@/assets/images/Projects/Flare/MapPreview.png";
@@ -61,11 +64,12 @@ function openProject() {
         </p>
         <iframe
           src="https://www.youtube.com/embed/qgHc6x0Rla4?si=NofD1YfFMaWvS7OV"
-          title="YouTube video player"
+          title="Flare gameplay demo video"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
+          loading="lazy"
           class="aspect-video w-full rounded-lg"
         />
       </div>
