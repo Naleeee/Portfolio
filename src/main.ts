@@ -15,5 +15,10 @@ import router from "./router";
 createHead();
 
 const app = createApp(App);
+
+app.config.errorHandler = (err, _instance, info) => {
+  console.error(`[Vue Error] ${info}:`, err);
+};
+
 app.use(router);
 app.mount("#app");
