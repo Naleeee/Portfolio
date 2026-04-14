@@ -20,7 +20,7 @@ const props = defineProps({
 
 <template>
   <button
-    class="whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 font-semibold transition duration-300 outline-none md:w-[300px]"
+    class="group whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 font-semibold transition duration-300 outline-none md:w-[300px]"
     :class="colorClass"
     type="button"
     @click="props.link && props.link()"
@@ -37,10 +37,3 @@ const props = defineProps({
     </span>
   </button>
 </template>
-
-<style scoped>
-button:hover .group-hover\:translate-x-0 {
-  transform: translateX(0) !important;
-  opacity: 1 !important;
-}
-</style>

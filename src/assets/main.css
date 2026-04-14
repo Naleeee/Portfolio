@@ -78,8 +78,8 @@ h6 {
 }
 
 p {
-  font-size: 0.875rem; /* 18px */
-  text-align: justify;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 a,
@@ -88,30 +88,26 @@ router-link {
   white-space: nowrap;
 }
 
-@media (min-width: 1401px) {
-  p {
-    font-size: 1rem; /* 20px */
-  }
-}
-
 @font-face {
   font-family: Montserrat;
+  font-display: swap;
   src:
     local("Montserrat"),
-    url("../assets/fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+    url("./fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
 }
 
 @font-face {
   font-family: Momcake;
+  font-display: swap;
   src:
     local("Momcake"),
-    url("../assets/fonts/Momcake-Thin.otf") format("opentype");
+    url("./fonts/Momcake-Bold.otf") format("opentype");
 }
 
 body {
   min-height: 100vh;
-  color: var(--color-text);
-  background: var(--color-layout-100);
+  color: var(--color-text-primary);
+  background: var(--color-background-100);
   font-family:
     Roboto,
     Inter,
