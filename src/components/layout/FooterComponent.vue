@@ -28,11 +28,23 @@ const currentYear = new Date().getFullYear();
         <IconBrandLinkedin :size="40" stroke-width="1" />
       </a>
     </div>
-    <nav class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4" aria-label="Footer navigation">
-      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors py-2" to="/">Home</router-link>
-      <router-link class="!text-text-secondary hover:text-primary-400 transition-colors py-2" to="/about">About</router-link>
-      <a class="!text-text-secondary hover:text-primary-400 transition-colors py-2" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
-      <a class="!text-text-secondary hover:text-primary-400 transition-colors py-2" href="mailto:nthn.lemale@gmail.com">Contact me</a>
+    <nav
+      class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4"
+      aria-label="Footer navigation"
+    >
+      <router-link class="!text-text-secondary hover:text-primary-400 py-2 transition-colors" to="/">Home</router-link>
+      <router-link class="!text-text-secondary hover:text-primary-400 py-2 transition-colors" to="/about"
+        >About</router-link
+      >
+      <a
+        class="!text-text-secondary hover:text-primary-400 py-2 transition-colors"
+        href="/CV_EN_Nathan_LEMALE.pdf"
+        download="CV Nathan LEMALE.pdf"
+        >Resume</a
+      >
+      <a class="!text-text-secondary hover:text-primary-400 py-2 transition-colors" href="mailto:nthn.lemale@gmail.com"
+        >Contact me</a
+      >
     </nav>
     <p class="!text-text-secondary md:w-full">Nathan LEMALE - {{ currentYear }}</p>
   </footer>

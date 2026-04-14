@@ -28,6 +28,9 @@ interface TextTypeProps {
 }
 
 const props = withDefaults(defineProps<TextTypeProps>(), {
+  cursorClassName: "",
+  variableSpeed: undefined,
+  onSentenceComplete: undefined,
   as: "div",
   typingSpeed: 50,
   initialDelay: 0,

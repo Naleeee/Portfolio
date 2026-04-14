@@ -38,6 +38,7 @@ export interface SplitTextProps {
 }
 
 const props = withDefaults(defineProps<SplitTextProps>(), {
+  onLetterAnimationComplete: undefined,
   tag: "p",
   className: "",
   delay: 100,

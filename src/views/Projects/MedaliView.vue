@@ -61,17 +61,17 @@ function openProject() {
       <ButtonComponent
         :icon="IconExternalLink"
         title="Discover the project"
-        colorClass="bg-medali-primary text-text-secondary"
-        :link="openProject"
+        color-class="bg-medali-primary text-text-secondary"
+        @click="openProject"
       />
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
           Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
@@ -96,9 +96,9 @@ function openProject() {
       <div class="flex flex-col gap-4">
         <ScrollFloat
           children="What is Medali ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-bold uppercase'"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

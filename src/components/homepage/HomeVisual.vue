@@ -40,17 +40,21 @@ function navigateToAbout() {
       :threshold="0.1"
       :delay="0"
     >
-      <img class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]" :src="BlossomFace" alt="Nathan Lemale portrait with cherry blossoms" />
+      <img
+        class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]"
+        :src="BlossomFace"
+        alt="Nathan Lemale portrait with cherry blossoms"
+      />
     </AnimatedContent>
     <div class="flex w-full max-w-[600px] flex-col gap-4">
       <TextType
         as="h1"
         :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
-        :typingSpeed="75"
-        :pauseDuration="1500"
-        :showCursor="true"
-        cursorCharacter="_"
-        :textColors="['var(--color-secondary-300)']"
+        :typing-speed="75"
+        :pause-duration="1500"
+        :show-cursor="true"
+        cursor-character="_"
+        :text-colors="['var(--color-secondary-300)']"
         class="text-xl font-extrabold uppercase md:text-4xl"
       />
       <hr class="border-secondary-300 border-t-0.5" />
@@ -82,7 +86,7 @@ function navigateToAbout() {
           { url: FigmaLogo, name: 'Figma' },
         ]"
       />
-      <ButtonComponent title="About me" :icon="IconUser" colorClass="bg-secondary-300" :link="navigateToAbout" />
+      <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
     </div>
   </div>
 </template>

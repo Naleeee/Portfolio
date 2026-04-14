@@ -36,7 +36,7 @@ const router = createRouter({
     },
     {
       path: "/projects/area-21",
-      name: "Area 21",
+      name: "Area-21",
       component: () => import("@/views/Projects/Area21View.vue"),
     },
     {
@@ -47,7 +47,7 @@ const router = createRouter({
 
     {
       path: "/:pathMatch(.*)*",
-      name: "notFound",
+      name: "NotFound",
       component: () => import("@/views/NotFoundView.vue"),
     },
   ],

@@ -24,7 +24,29 @@ import UnityLogo from "@/assets/images/Projects/TechIcons/Unity.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
 
-export const ExperiencesList = [
+export interface Experience {
+  company: string;
+  link: string;
+  startDate: string;
+  endDate: string;
+  logo?: string;
+  title: string;
+  description: string;
+  technos?: { url: string; name: string }[];
+  tags?: string[];
+}
+
+const experienceLogos = import.meta.glob<string>("/src/assets/images/Experiences/*", {
+  eager: true,
+  import: "default",
+  query: "?url",
+});
+
+export function getExperienceLogo(filename: string): string {
+  return experienceLogos[`/src/assets/images/Experiences/${filename}`] ?? "";
+}
+
+export const ExperiencesList: Experience[] = [
   {
     company: "Treefrog Therapeutics",
     link: "https://treefrog.fr/",

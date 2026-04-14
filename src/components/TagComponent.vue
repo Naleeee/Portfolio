@@ -1,7 +1,9 @@
 <script setup lang="ts">
-const props = defineProps({
-  title: String,
-});
+interface TagProps {
+  title: string;
+}
+
+const props = defineProps<TagProps>();
 </script>
 
 <template>

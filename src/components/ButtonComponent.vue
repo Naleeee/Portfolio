@@ -1,21 +1,18 @@
 <script setup lang="ts">
-import { IconUser, IconArrowRight } from "@tabler/icons-vue";
+import { IconArrowRight } from "@tabler/icons-vue";
+import type { Component } from "vue";
 
-const props = defineProps({
-  title: {
-    type: String,
-  },
-  icon: {
-    type: Object,
-    default: IconUser,
-  },
-  link: {
-    type: Function,
-  },
-  colorClass: {
-    type: String,
-  },
-});
+interface ButtonProps {
+  title?: string;
+  icon?: Component;
+  colorClass?: string;
+}
+
+defineProps<ButtonProps>();
+
+const emit = defineEmits<{
+  click: [];
+}>();
 </script>
 
 <template>
@@ -23,10 +20,10 @@ const props = defineProps({
     class="group whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 font-semibold transition duration-300 outline-none md:w-[300px]"
     :class="colorClass"
     type="button"
-    @click="props.link && props.link()"
+    @click="emit('click')"
   >
-    <component :is="icon" class="text-text-secondary h-7 w-7" v-if="icon" />
-    <span class="!text-text-secondary">{{ props.title }}</span>
+    <component :is="icon" v-if="icon" class="text-text-secondary h-7 w-7" />
+    <span class="!text-text-secondary">{{ title }}</span>
     <span
       class="text-text-secondary absolute top-1/2 right-5 flex -translate-y-1/2 items-center overflow-visible"
       aria-hidden="true"

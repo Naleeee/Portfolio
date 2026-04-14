@@ -4,30 +4,18 @@ import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import { IconClock, IconUser } from "@tabler/icons-vue";
 import AnimatedContent from "@/Animations/AnimatedContent/AnimatedContent.vue";
 
-const props = defineProps({
-  title: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  role: {
-    type: String,
-    required: true,
-  },
-  duration: {
-    type: String,
-    required: true,
-  },
-  illustration: {
-    type: String,
-  },
-  illustrationType: {
-    type: String as () => "image" | "video",
-    default: "image",
-  },
+interface ProjectHeaderProps {
+  title: string;
+  description: string;
+  role: string;
+  duration: string;
+  illustration?: string;
+  illustrationType?: "image" | "video";
+}
+
+const props = withDefaults(defineProps<ProjectHeaderProps>(), {
+  illustration: "",
+  illustrationType: "image",
 });
 </script>
 
@@ -49,11 +37,11 @@ const props = defineProps({
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-2">
             <IconUser class="h-auto min-w-[40px]" stroke-width="1" />
-            <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
+            <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" use-original-chars-only />
           </div>
           <div class="flex items-center gap-2">
             <IconClock class="h-auto min-w-[40px]" stroke-width="1" />
-            <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" useOriginalCharsOnly />
+            <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" use-original-chars-only />
           </div>
         </div>
       </div>
@@ -78,7 +66,15 @@ const props = defineProps({
         :alt="`${props.title} illustration`"
       />
     </AnimatedContent>
-    <video class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]" v-else autoplay loop muted playsinline preload="metadata">
+    <video
+      v-else
+      class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="metadata"
+    >
       <source :src="illustration" type="video/mp4" />
     </video>
   </div>

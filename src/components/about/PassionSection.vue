@@ -1,14 +1,10 @@
 <script setup lang="ts">
-const props = defineProps({
-  title: {
-    type: String,
-    required: true,
-  },
-  imagePath: {
-    type: String,
-    required: true,
-  },
-});
+interface PassionSectionProps {
+  title: string;
+  imagePath: string;
+}
+
+const props = defineProps<PassionSectionProps>();
 </script>
 
 <template>

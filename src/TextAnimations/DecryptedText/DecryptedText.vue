@@ -7,7 +7,7 @@ import { ref, onMounted, onUnmounted, watch, nextTick, useTemplateRef } from "vu
 import { observe, unobserve } from "@/composables/useSharedObserver";
 
 interface DecryptedTextProps {
-  text: string;
+  text?: string;
   speed?: number;
   maxIterations?: number;
   sequential?: boolean;

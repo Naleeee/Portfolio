@@ -1,13 +1,17 @@
 <script setup lang="ts">
 import { IconChevronRight } from "@tabler/icons-vue";
 
-defineEmits(["click"]);
+defineEmits<{ click: [] }>();
 
-const props = defineProps({
-  isActive: Boolean,
-  companyName: String,
-  startDate: String,
-  endDate: String,
+interface ExperienceRowProps {
+  isActive?: boolean;
+  companyName: string;
+  startDate: string;
+  endDate: string;
+}
+
+const props = withDefaults(defineProps<ExperienceRowProps>(), {
+  isActive: false,
 });
 </script>
 
@@ -17,7 +21,9 @@ const props = defineProps({
     :class="[
       'group flex min-h-[48px] w-full cursor-pointer items-center justify-center transition-colors duration-300 hover:bg-gray-50',
       'flex-row',
-      props.isActive ? 'bg-primary-400/10 border-l-2 border-primary-500' : 'bg-transparent border-l-2 border-transparent',
+      props.isActive
+        ? 'bg-primary-400/10 border-primary-500 border-l-2'
+        : 'border-l-2 border-transparent bg-transparent',
     ]"
     @click="$emit('click')"
   >
