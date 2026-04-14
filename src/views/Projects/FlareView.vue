@@ -45,7 +45,7 @@ function openProject() {
         :icon="IconDeviceGamepad2"
         title="Try the game"
         colorClass="bg-flare-primary text-text-secondary"
-        :link="openProject"
+        @click="openProject"
       />
     </ProjectHeader>
     <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">

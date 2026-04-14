@@ -82,7 +82,7 @@ function navigateToAbout() {
           { url: FigmaLogo, name: 'Figma' },
         ]"
       />
-      <ButtonComponent title="About me" :icon="IconUser" colorClass="bg-secondary-300" :link="navigateToAbout" />
+      <ButtonComponent title="About me" :icon="IconUser" colorClass="bg-secondary-300" @click="navigateToAbout" />
     </div>
   </div>
 </template>
