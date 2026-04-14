@@ -58,16 +58,8 @@ const router = createRouter({
     },
   ],
 
-  scrollBehavior(to) {
-    if (to.path === "/projects" || to.path === "/projects/") {
-      return new Promise(() => {
-        setTimeout(() => {
-          router.push("/");
-        }, 500);
-      });
-    } else {
-      return { top: 0, left: 0 };
-    }
+  scrollBehavior() {
+    return { top: 0, left: 0 };
   },
 });
 
