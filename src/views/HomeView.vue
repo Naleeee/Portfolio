@@ -72,19 +72,3 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
     </div>
   </div>
 </template>
-
-<style scoped>
-.my-big-text {
-  font-size: 40px !important;
-}
-
-.scroll-float-text {
-  display: inline-block;
-  font-size: 40px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.text-override-size {
-  font-size: 3rem !important; /* or whatever size you want */
-}
-</style>

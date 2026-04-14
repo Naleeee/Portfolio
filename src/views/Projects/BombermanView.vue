@@ -81,7 +81,7 @@ function openProject() {
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-medali-primary w-px self-stretch"></div>
+            <div class="bg-bomberman-primary w-px self-stretch"></div>
             <p>
               The game takes place in a child’s room where everything is modelized in 3D. The camera only moves between
               different elements to display the different menus and the game scene.
@@ -94,7 +94,7 @@ function openProject() {
           </p>
         </div>
       </div>
-      <img :src="GameIntro" alt="Medali admin page" class="rounded-lg shadow-2xl" />
+      <img :src="GameIntro" alt="Bomberman game intro" class="rounded-lg shadow-2xl" />
       <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted>
         <source :src="Gameplay" type="video/mp4" />
       </video>

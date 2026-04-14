@@ -11,7 +11,7 @@ import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
-import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg";
+import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg?url";
 import CypressLogo from "@/assets/images/Projects/TechIcons/Cypress.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
 import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
