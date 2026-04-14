@@ -93,6 +93,7 @@ router-link {
   font-display: swap;
   src:
     local("Montserrat"),
+    url("./fonts/Montserrat-VariableFont_wght.woff2") format("woff2"),
     url("./fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
 }
 
@@ -102,6 +103,7 @@ router-link {
   font-weight: 700;
   src:
     local("Momcake"),
+    url("./fonts/Momcake-Bold.woff2") format("woff2"),
     url("./fonts/Momcake-Bold.otf") format("opentype");
 }
 
