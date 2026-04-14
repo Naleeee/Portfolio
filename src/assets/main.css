@@ -99,6 +99,7 @@ router-link {
 @font-face {
   font-family: Momcake;
   font-display: swap;
+  font-weight: 700;
   src:
     local("Momcake"),
     url("./fonts/Momcake-Bold.otf") format("opentype");

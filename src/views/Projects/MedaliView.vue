@@ -68,7 +68,7 @@ function openProject() {
           children="Project Details"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
@@ -94,7 +94,7 @@ function openProject() {
           children="What is Medali ?"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

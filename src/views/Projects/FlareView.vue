@@ -51,7 +51,7 @@ function openProject() {
           children="Project Details"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           The purpose of the project is to create a complete game, it includes the main concept, the graphics and
@@ -74,7 +74,7 @@ function openProject() {
           children="Game story"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
@@ -101,7 +101,7 @@ function openProject() {
           children="Game flow"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           The player embarks on a quest for revenge against his four brothers, each tied to a specific element

@@ -55,7 +55,7 @@ function openProject() {
           children="Project Details"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           As a developer, I want to keep a maintainable development configuration. To do so, creating a personalized
@@ -69,7 +69,7 @@ function openProject() {
           children="What are dotfiles ?"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">
@@ -91,7 +91,7 @@ function openProject() {
           children="NeoVim"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <p>

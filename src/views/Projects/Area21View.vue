@@ -59,7 +59,7 @@ function openProject() {
           children="Project Details"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <p>
           Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
@@ -72,7 +72,7 @@ function openProject() {
           children="What is an AREA ?"
           :scrollStart="'center bottom+=30%'"
           :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :textClassName="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
           <div class="flex flex-row items-stretch gap-4">

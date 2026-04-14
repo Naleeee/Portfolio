@@ -19,14 +19,14 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
         children="Explore my experiences"
         :scrollStart="'center bottom+=30%'"
         :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        :textClassName="'family-momcake font-bold uppercase'"
       />
       <ExperienceSection />
       <ScrollFloat
         children="Discover my projects"
         :scrollStart="'center bottom+=30%'"
         :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        :textClassName="'family-momcake font-bold uppercase'"
       />
       <div class="flex flex-col gap-20">
         <ProjectCard
