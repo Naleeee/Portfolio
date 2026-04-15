@@ -17,8 +17,8 @@ function setActiveExperience(index: number) {
 </script>
 
 <template>
-  <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:gap-7 xl:gap-12">
-    <div class="flex flex-col items-center justify-between gap-7 md:w-[300px]">
+  <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:items-start md:gap-7 xl:gap-12">
+    <div class="flex w-full flex-col items-center justify-between gap-7 md:min-w-0 md:basis-1/3">
       <a
         v-if="logoUrl"
         :href="currentExperience.link"
@@ -40,7 +40,7 @@ function setActiveExperience(index: number) {
       </div>
     </div>
 
-    <div class="flex max-h-[350px] w-full flex-col overflow-y-auto md:max-h-[520px] md:w-[70%]">
+    <div class="flex w-full flex-col md:max-h-[520px] md:min-w-0 md:basis-2/3 md:overflow-y-auto">
       <ExperienceRow
         v-for="(experience, idx) in ExperiencesList"
         :key="experience.company + '-' + idx"

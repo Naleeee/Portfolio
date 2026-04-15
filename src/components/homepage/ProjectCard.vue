@@ -15,11 +15,18 @@ const props = defineProps<ProjectCardProps>();
 <template>
   <FadeContent
     :blur="true"
-    class="flex w-full flex-col gap-6 transition-transform duration-300 ease-in-out hover:scale-105"
+    class="flex w-full flex-col gap-6 transition-transform duration-300 ease-in-out hover:scale-[1.02]"
   >
     <router-link :to="`/projects/${props.route}`" class="flex flex-col gap-6">
-      <div class="flex h-[400px] w-full flex-col justify-center rounded-3xl p-[8%] shadow-xl" :class="`${props.color}`">
-        <img class="h-full w-full rounded-md object-contain" :src="props.logo" :alt="`${props.name} project logo`" />
+      <div
+        class="flex aspect-[4/3] w-full flex-col justify-center rounded-3xl p-[8%] shadow-xl md:min-h-[280px]"
+        :class="`${props.color}`"
+      >
+        <img
+          class="mx-auto max-h-[60%] w-auto max-w-full rounded-md object-contain"
+          :src="props.logo"
+          :alt="`${props.name} project logo`"
+        />
       </div>
       <div class="family-momcake flex flex-col uppercase">
         <h3 class="!text-3xl font-bold">{{ props.name }}</h3>

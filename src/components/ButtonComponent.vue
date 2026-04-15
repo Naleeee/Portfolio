@@ -17,7 +17,7 @@ const emit = defineEmits<{
 
 <template>
   <button
-    class="group whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 font-semibold transition duration-300 outline-none md:w-[300px]"
+    class="group whitespace-no-wrap relative flex w-full cursor-pointer items-center gap-2 overflow-hidden rounded-4xl px-5 py-3 pr-12 font-semibold transition duration-300 outline-none md:w-auto md:min-w-[240px]"
     :class="colorClass"
     type="button"
     @click="emit('click')"
