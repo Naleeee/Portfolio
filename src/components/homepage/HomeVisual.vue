@@ -96,7 +96,7 @@ function scrollToProjects() {
           <ButtonComponent
             title="See my projects"
             :icon="IconCode"
-            color-class="bg-primary-500"
+            color-class="bg-primary-400"
             @click="scrollToProjects"
           />
           <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
