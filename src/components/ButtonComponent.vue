@@ -22,14 +22,14 @@ const emit = defineEmits<{
     type="button"
     @click="emit('click')"
   >
-    <component :is="icon" v-if="icon" class="text-text-secondary h-7 w-7" />
-    <span class="!text-text-secondary">{{ title }}</span>
+    <component :is="icon" v-if="icon" class="h-7 w-7 text-white" />
+    <span class="!text-white">{{ title }}</span>
     <span
-      class="text-text-secondary absolute top-1/2 right-5 flex -translate-y-1/2 items-center overflow-visible"
+      class="absolute top-1/2 right-5 flex -translate-y-1/2 items-center overflow-visible text-white"
       aria-hidden="true"
     >
       <IconArrowRight
-        class="text-text-secondary relative h-5 w-5 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 md:opacity-0"
+        class="relative h-5 w-5 text-white transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 md:opacity-0"
       />
     </span>
   </button>
