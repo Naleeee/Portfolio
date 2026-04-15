@@ -12,7 +12,7 @@ import VimLogo from "@/assets/images/Projects/TechIcons/Vim.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
-import { IconUser } from "@tabler/icons-vue";
+import { IconUser, IconCode } from "@tabler/icons-vue";
 
 import TextType from "@/TextAnimations/TextType/TextType.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
@@ -23,70 +23,85 @@ const router = useRouter();
 function navigateToAbout() {
   router.push({ name: "About" });
 }
+
+function scrollToProjects() {
+  const el = document.getElementById("projects");
+  if (el) el.scrollIntoView({ behavior: "smooth" });
+}
 </script>
 <template>
-  <div
-    class="bg-background-200 flex w-full flex-col items-center justify-start gap-6 px-[10vw] py-[10vw] lg:h-[100vh] lg:flex-row-reverse lg:justify-center lg:gap-20 lg:px-[15vw] lg:pt-0"
-  >
-    <AnimatedContent
-      :distance="700"
-      direction="horizontal"
-      :reverse="false"
-      :duration="1.4"
-      ease="power3.out"
-      :initial-opacity="0"
-      :animate-opacity="true"
-      :scale="1"
-      :threshold="0.1"
-      :delay="0"
+  <section class="bg-background-200 lg:flex lg:min-h-[calc(100dvh-70px)] lg:items-center">
+    <div
+      class="page-container flex w-full flex-col-reverse items-center justify-start gap-6 py-16 md:py-20 lg:flex-row-reverse lg:justify-center lg:gap-20 lg:py-0"
     >
-      <img
-        class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]"
-        :src="BlossomFace"
-        alt="Nathan Lemale portrait with cherry blossoms"
-      />
-    </AnimatedContent>
-    <div class="flex w-full max-w-[600px] flex-col gap-4">
-      <TextType
-        as="h1"
-        :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
-        :typing-speed="75"
-        :pause-duration="1500"
-        :show-cursor="true"
-        cursor-character="_"
-        :text-colors="['var(--color-secondary-300)']"
-        class="text-xl font-extrabold uppercase md:text-4xl"
-      />
-      <hr class="border-secondary-300 border-t-0.5" />
+      <AnimatedContent
+        :distance="700"
+        direction="horizontal"
+        :reverse="false"
+        :duration="1.4"
+        ease="power3.out"
+        :initial-opacity="0"
+        :animate-opacity="true"
+        :scale="1"
+        :threshold="0.1"
+        :delay="0"
+      >
+        <img
+          class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]"
+          :src="BlossomFace"
+          alt="Nathan Lemale portrait with cherry blossoms"
+        />
+      </AnimatedContent>
+      <div class="flex w-full max-w-[600px] flex-col gap-4">
+        <TextType
+          as="h1"
+          :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
+          :typing-speed="75"
+          :pause-duration="1500"
+          :show-cursor="true"
+          cursor-character="_"
+          :text-colors="['var(--color-secondary-300)']"
+          class="text-xl font-extrabold uppercase md:text-4xl"
+        />
+        <hr class="border-secondary-300 border-t-0.5" />
 
-      <p>
-        I'm a passionate
-        <DecryptedText text="fullstack developer" :speed="90" class="font-bold" sequential animate-on="view" />
-        always on the lookout for a
-        <DecryptedText text="new discovery" :speed="90" class="font-bold" sequential animate-on="view" />
-        !
-      </p>
-      <p>
-        Currently studying at
-        <DecryptedText text="Epitech" :speed="90" class="font-bold" sequential animate-on="view" />
-        for my 5th year and working at
-        <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />
-        .
-      </p>
-      <p>Favorite technologies:</p>
-      <AutoSlidingPictures
-        :images="[
-          { url: VueLogo, name: 'Vue.js' },
-          { url: TypeScriptLogo, name: 'TypeScript' },
-          { url: ExpressLogo, name: 'Express' },
-          { url: LuaLogo, name: 'Lua' },
-          { url: VimLogo, name: 'Vim' },
-          { url: JiraLogo, name: 'Jira' },
-          { url: GitHubLogo, name: 'GitHub' },
-          { url: FigmaLogo, name: 'Figma' },
-        ]"
-      />
-      <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
+        <p>
+          I'm a passionate
+          <DecryptedText text="fullstack developer" :speed="90" class="font-bold" sequential animate-on="view" />
+          always on the lookout for a
+          <DecryptedText text="new discovery" :speed="90" class="font-bold" sequential animate-on="view" />
+          !
+        </p>
+        <p>
+          Currently studying at
+          <DecryptedText text="Epitech" :speed="90" class="font-bold" sequential animate-on="view" />
+          for my 5th year and working at
+          <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />
+          .
+        </p>
+        <p>Favorite technologies:</p>
+        <AutoSlidingPictures
+          :images="[
+            { url: VueLogo, name: 'Vue.js' },
+            { url: TypeScriptLogo, name: 'TypeScript' },
+            { url: ExpressLogo, name: 'Express' },
+            { url: LuaLogo, name: 'Lua' },
+            { url: VimLogo, name: 'Vim' },
+            { url: JiraLogo, name: 'Jira' },
+            { url: GitHubLogo, name: 'GitHub' },
+            { url: FigmaLogo, name: 'Figma' },
+          ]"
+        />
+        <div class="flex flex-col gap-3 md:flex-row">
+          <ButtonComponent
+            title="See my projects"
+            :icon="IconCode"
+            color-class="bg-primary-500"
+            @click="scrollToProjects"
+          />
+          <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 </template>
