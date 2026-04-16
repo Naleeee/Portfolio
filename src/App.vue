@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { RouterView, useRoute } from "vue-router";
+import { gsap } from "gsap";
 import FooterComponent from "@/components/layout/FooterComponent.vue";
 import HeaderComponent from "@/components/layout/HeaderComponent.vue";
 import PreFooterCTA from "@/components/layout/PreFooterCTA.vue";
@@ -8,6 +9,37 @@ import ScrollToTop from "@/components/layout/ScrollToTop.vue";
 
 const route = useRoute();
 const showPreFooter = computed(() => route.name !== "NotFound");
+
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function onEnter(el: Element, done: () => void) {
+  window.scrollTo({ top: 0 });
+  if (prefersReducedMotion) {
+    done();
+    return;
+  }
+  gsap.from(el, {
+    opacity: 0,
+    y: 20,
+    duration: 0.4,
+    ease: "power2.out",
+    onComplete: done,
+  });
+}
+
+function onLeave(el: Element, done: () => void) {
+  if (prefersReducedMotion) {
+    done();
+    return;
+  }
+  gsap.to(el, {
+    opacity: 0,
+    y: -20,
+    duration: 0.25,
+    ease: "power2.in",
+    onComplete: done,
+  });
+}
 </script>
 
 <template>
@@ -28,7 +60,11 @@ const showPreFooter = computed(() => route.name !== "NotFound");
   </a>
   <HeaderComponent />
   <main id="main-content" class="no-scrollbar h-full pt-[70px]">
-    <RouterView />
+    <RouterView v-slot="{ Component, route: viewRoute }">
+      <Transition :css="false" mode="out-in" @enter="onEnter" @leave="onLeave">
+        <component :is="Component" :key="viewRoute.fullPath" />
+      </Transition>
+    </RouterView>
     <PreFooterCTA v-if="showPreFooter" />
   </main>
   <FooterComponent />
