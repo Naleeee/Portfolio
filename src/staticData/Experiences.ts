@@ -52,7 +52,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://treefrog.fr/",
     startDate: "Apr 2025",
     endDate: "Present",
-    logo: "TreefrogLogo.png",
+    logo: "TreefrogLogo.webp",
     title: "Fullstack Developer",
     description:
       "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization.",
@@ -86,7 +86,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://www.kmu.ac.kr/uni/eng/main.jsp",
     startDate: "Aug 2023",
     endDate: "Jun 2024",
-    logo: "KeimyungLogo.png",
+    logo: "KeimyungLogo.webp",
     title: "Game Designer & Developer",
     description:
       "Exchange year in South Korea. Developed multiple 2D and 3D games using Unity and C#, including AI boss behaviors, multiplayer level design and core game mechanics.",
@@ -119,7 +119,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://medali.fr/",
     startDate: "Sep 2023",
     endDate: "Present",
-    logo: "MedaliLogo.png",
+    logo: "MedaliLogo.webp",
     title: "Frontend Developer",
     description:
       "Built a hospital bed management platform to streamline patient flow and support healthcare professionals. Collaborated with a distributed team of 8 across multiple time zones.",
@@ -144,7 +144,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://www.epitech.eu/",
     startDate: "Jan 2022",
     endDate: "Jul 2022",
-    logo: "EpitechLogo.png",
+    logo: "EpitechLogo.webp",
     title: "Innovation Hub Coordinator",
     description:
       "Led Epitech Bordeaux's innovation program. Mentored students on personal innovative projects, organized events, talks and workshops with external industry speakers.",
@@ -155,7 +155,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://www.ptdigital.com/",
     startDate: "Jul 2021",
     endDate: "Dec 2021",
-    logo: "PremierTechLogo.png",
+    logo: "PremierTechLogo.webp",
     title: "Industrial Application Developer",
     description:
       "Developed tools for production line management. Built integrated programs for automated calculations and sensor data processing.",
@@ -166,7 +166,7 @@ export const ExperiencesList: Experience[] = [
     link: "https://www.epitech.eu/",
     startDate: "Sep 2020",
     endDate: "Sep 2025",
-    logo: "EpitechLogo.png",
+    logo: "EpitechLogo.webp",
     title: "Computer Science Student",
     description:
       "5-year degree covering low-level programming, object-oriented design, web development, DevOps and cybersecurity.",

@@ -4,10 +4,10 @@ import { IconDeviceGamepad2 } from "@tabler/icons-vue";
 
 useHead({ title: "Flare — Nathan LEMALE" });
 
-import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
-import MapPreview from "@/assets/images/Projects/Flare/MapPreview.png";
-import FlarePathfinding from "@/assets/images/Projects/Flare/FlarePathfinding.gif";
-import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.gif";
+import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
+import MapPreview from "@/assets/images/Projects/Flare/MapPreview.webp";
+import FlarePathfinding from "@/assets/images/Projects/Flare/FlarePathfinding.mp4?url";
+import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.mp4?url";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
@@ -93,7 +93,9 @@ function openProject() {
         </div>
         <div class="flex flex-col justify-center gap-4 md:flex-row">
           <img :src="MapPreview" alt="Map preview" class="shadow-elevated w-full rounded-2xl md:max-w-[70%]" />
-          <img :src="PlayerPreview" alt="Player preview" class="shadow-elevated rounded-2xl md:max-w-[30%]" />
+          <video class="shadow-elevated rounded-2xl md:max-w-[30%]" autoplay loop muted playsinline preload="metadata">
+            <source :src="PlayerPreview" type="video/mp4" />
+          </video>
         </div>
       </div>
       <div class="flex flex-col gap-4 md:gap-8">
@@ -111,7 +113,9 @@ function openProject() {
           However, weakened from falling from the sun, the player’s health, represented through light, decreases when
           using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns.
         </p>
-        <img :src="FlarePathfinding" alt="Flare pathfinding" class="shadow-elevated rounded-2xl" />
+        <video class="shadow-elevated w-full rounded-2xl" autoplay loop muted playsinline preload="metadata">
+          <source :src="FlarePathfinding" type="video/mp4" />
+        </video>
       </div>
     </div>
   </div>

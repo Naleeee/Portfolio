@@ -6,7 +6,7 @@ useHead({ title: "Bomberman — Nathan LEMALE" });
 
 import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
 import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";
-import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.png";
+import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";

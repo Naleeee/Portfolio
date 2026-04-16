@@ -7,11 +7,11 @@ const { t } = useI18n();
 useHead({ title: () => t("home.title") });
 import HomeVisual from "@/components/homepage/HomeVisual.vue";
 import ProjectCard from "@/components/homepage/ProjectCard.vue";
-import AreaLogo from "@/assets/images/Projects/Area21Logo.png";
-import BombermanLogo from "@/assets/images/Projects/BombermanLogo.png";
+import AreaLogo from "@/assets/images/Projects/Area21Logo.webp";
+import BombermanLogo from "@/assets/images/Projects/BombermanLogo.webp";
 import DotfilesLogo from "@/assets/images/Projects/DotfilesLogoOutline.svg?url";
-import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
-import MedaliLogo from "@/assets/images/Projects/MedaliLogo.png";
+import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
+import MedaliLogo from "@/assets/images/Projects/MedaliLogo.webp";
 
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 import SectionDivider from "@/components/layout/SectionDivider.vue";

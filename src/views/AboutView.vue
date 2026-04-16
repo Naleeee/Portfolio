@@ -2,7 +2,7 @@
 import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
 import { ref, onMounted } from "vue";
-import BlossomLeft from "@/assets/images/BlossomLeft.jpg";
+import BlossomLeft from "@/assets/images/BlossomLeft.webp";
 
 const { t } = useI18n();
 useHead({ title: () => t("about.title") });
@@ -11,7 +11,7 @@ import PassionSection from "@/components/about/PassionSection.vue";
 import MusicCd from "@/assets/icons/MusicCd.svg?url";
 import EarthGlobe from "@/assets/icons/EarthGlobe.svg?url";
 import ModernJoystick from "@/assets/icons/ModernJoystick.svg?url";
-import TopIllustration from "@/assets/images/TwentyOnePilots.png";
+import TopIllustration from "@/assets/images/TwentyOnePilots.webp";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
