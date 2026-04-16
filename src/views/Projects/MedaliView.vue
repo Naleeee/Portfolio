@@ -80,7 +80,7 @@ function openProject() {
           the development of the solution, but also a market survey, a business model and a brand image for example.
           Everything that is required to build a great project.
         </p>
-        <img :src="MedaliLogin" alt="Medali Login Page" class="rounded-lg shadow-lg" />
+        <img :src="MedaliLogin" alt="Medali Login Page" class="shadow-soft rounded-2xl" />
 
         <iframe
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
@@ -90,7 +90,7 @@ function openProject() {
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"
-          class="aspect-video w-full rounded-lg"
+          class="aspect-video w-full rounded-2xl"
         />
       </div>
       <div class="flex flex-col gap-4">
@@ -116,7 +116,7 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="MedaliAdmin" alt="Medali admin page" class="rounded-lg shadow-2xl" />
+      <img :src="MedaliAdmin" alt="Medali admin page" class="shadow-elevated rounded-2xl" />
     </div>
   </div>
 </template>

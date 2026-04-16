@@ -19,7 +19,7 @@ const props = defineProps<ProjectCardProps>();
   >
     <router-link :to="`/projects/${props.route}`" class="flex flex-col gap-6">
       <div
-        class="flex aspect-[4/3] w-full flex-col justify-center rounded-3xl p-[8%] shadow-xl md:min-h-[280px]"
+        class="shadow-card flex aspect-[4/3] w-full flex-col justify-center rounded-3xl p-[8%] md:min-h-[280px]"
         :class="`${props.color}`"
       >
         <img

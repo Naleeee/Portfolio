@@ -64,14 +64,14 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
         :delay="0"
       >
         <img
-          class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
+          class="shadow-elevated h-auto w-full rounded-2xl lg:w-[40vw]"
           :src="props.illustration"
           :alt="`${props.title} illustration`"
         />
       </AnimatedContent>
       <video
         v-else
-        class="h-auto w-full rounded-xl shadow-2xl lg:w-[40vw]"
+        class="shadow-elevated h-auto w-full rounded-2xl lg:w-[40vw]"
         autoplay
         loop
         muted

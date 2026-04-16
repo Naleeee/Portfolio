@@ -65,7 +65,7 @@ function openProject() {
           working environment feel important to me since I like to use NeoVim with a custom configuration as a text
           editor.
         </p>
-        <img :src="TmuxPreview" alt="Tmux preview" class="rounded-lg shadow-lg" />
+        <img :src="TmuxPreview" alt="Tmux preview" class="shadow-soft rounded-2xl" />
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
@@ -113,7 +113,7 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="NeovimPreview" alt="Neovim preview" class="rounded-lg shadow-2xl" />
+      <img :src="NeovimPreview" alt="Neovim preview" class="shadow-elevated rounded-2xl" />
     </div>
   </div>
 </template>
