@@ -16,12 +16,12 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 </script>
 
 <template>
-  <div class="flex h-full flex-col gap-6 px-[10vw] py-8 md:px-[15vw]">
+  <div class="page-container flex h-full flex-col gap-6 py-12 md:py-16">
     <div class="flex flex-col gap-6 md:gap-12">
       <div class="flex flex-col items-center justify-center gap-4 md:flex-row md:gap-20">
         <FadeContent :blur="true">
           <img
-            class="h-48 w-48 rounded-full object-cover md:h-[300px] md:w-[300px]"
+            class="h-48 w-48 rounded-full object-cover md:h-[220px] md:w-[220px] xl:h-[300px] xl:w-[300px]"
             :src="BlossomLeft"
             alt="Nathan Lemale portrait"
           />

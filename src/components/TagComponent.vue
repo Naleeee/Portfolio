@@ -7,7 +7,9 @@ const props = defineProps<TagProps>();
 </script>
 
 <template>
-  <div class="bg-primary-400 text-text-primary inline-block rounded-4xl px-[15px] py-[10px] text-base">
+  <span
+    class="bg-primary-400/15 border-primary-400/40 text-primary-500 inline-block rounded-md border px-3 py-1 text-xs font-medium tracking-wide uppercase"
+  >
     {{ props.title }}
-  </div>
+  </span>
 </template>

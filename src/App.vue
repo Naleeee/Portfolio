@@ -1,7 +1,13 @@
 <script setup lang="ts">
-import { RouterView } from "vue-router";
+import { computed } from "vue";
+import { RouterView, useRoute } from "vue-router";
 import FooterComponent from "@/components/layout/FooterComponent.vue";
 import HeaderComponent from "@/components/layout/HeaderComponent.vue";
+import PreFooterCTA from "@/components/layout/PreFooterCTA.vue";
+import ScrollToTop from "@/components/layout/ScrollToTop.vue";
+
+const route = useRoute();
+const showPreFooter = computed(() => route.name !== "NotFound");
 </script>
 
 <template>
@@ -14,6 +20,8 @@ import HeaderComponent from "@/components/layout/HeaderComponent.vue";
   <HeaderComponent />
   <main id="main-content" class="no-scrollbar h-full pt-[70px]">
     <RouterView />
+    <PreFooterCTA v-if="showPreFooter" />
   </main>
   <FooterComponent />
+  <ScrollToTop />
 </template>

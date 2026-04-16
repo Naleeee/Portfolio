@@ -65,7 +65,7 @@ function openProject() {
         @click="openProject"
       />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
           children="Project Details"

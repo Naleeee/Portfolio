@@ -17,7 +17,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 <template>
   <div class="flex h-full flex-col gap-2">
     <HomeVisual />
-    <div class="flex flex-col justify-center gap-16 px-[10vw] py-8 md:px-[15vw]">
+    <div class="page-container flex flex-col justify-center gap-16 py-12 md:py-20">
       <ScrollFloat
         children="Explore my experiences"
         :scroll-start="'center bottom+=30%'"
@@ -26,12 +26,13 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
       />
       <ExperienceSection />
       <ScrollFloat
+        id="projects"
         children="Discover my projects"
         :scroll-start="'center bottom+=30%'"
         :scroll-end="'bottom bottom-=60%'"
         :text-class-name="'family-momcake font-bold uppercase'"
       />
-      <div class="flex flex-col gap-20">
+      <div class="flex flex-col gap-12 md:gap-16">
         <ProjectCard
           :logo="MedaliLogo"
           name="Medali"
@@ -39,7 +40,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
           color="bg-medali-secondary"
           route="medali"
         />
-        <div class="flex flex-col gap-20 md:flex-row">
+        <div class="flex flex-col gap-12 md:flex-row md:gap-8">
           <ProjectCard
             :logo="FlareLogo"
             name="Flare"
@@ -55,7 +56,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
             route="dotfiles"
           />
         </div>
-        <div class="flex flex-col gap-20 md:flex-row">
+        <div class="flex flex-col gap-12 md:flex-row md:gap-8">
           <ProjectCard
             :logo="AreaLogo"
             name="Area 21"
