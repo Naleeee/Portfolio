@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, watch, onMounted, onBeforeUnmount } from "vue";
 import { useRouter } from "vue-router";
+import { IconDownload } from "@tabler/icons-vue";
 import LogoName from "@/assets/images/LogoName.svg";
 
 const router = useRouter();
@@ -94,10 +95,21 @@ onBeforeUnmount(() => {
           class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
-          <router-link class="py-2" to="/" @click="closeMenu">Home</router-link>
-          <button type="button" class="cursor-pointer py-2" @click="goToProjects">Projects</button>
-          <router-link class="py-2" to="/about" @click="closeMenu">About</router-link>
-          <a class="py-2" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
+          <router-link class="nav-link py-2" to="/" @click="closeMenu">Home</router-link>
+          <button type="button" class="nav-link cursor-pointer py-2" @click="goToProjects">Projects</button>
+          <router-link class="nav-link py-2" to="/about" @click="closeMenu">About</router-link>
+          <a
+            class="group inline-flex items-center gap-1 py-2"
+            href="/CV_EN_Nathan_LEMALE.pdf"
+            download="CV Nathan LEMALE.pdf"
+          >
+            Resume
+            <IconDownload
+              :size="16"
+              stroke-width="2"
+              class="transition-transform duration-300 group-hover:translate-y-0.5"
+            />
+          </a>
           <a
             class="bg-primary-400 hover:bg-primary-400 inline-block transform rounded-3xl px-6 py-2 font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95 active:shadow-inner"
             href="mailto:nthn.lemale@gmail.com"
