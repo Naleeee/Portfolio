@@ -35,14 +35,14 @@ function scrollToProjects() {
       class="page-container flex w-full flex-col-reverse items-center justify-start gap-6 py-16 md:py-20 lg:flex-row-reverse lg:justify-center lg:gap-20 lg:py-0"
     >
       <AnimatedContent
-        :distance="700"
+        :distance="120"
         direction="horizontal"
         :reverse="false"
-        :duration="1.4"
+        :duration="0.8"
         ease="power3.out"
         :initial-opacity="0"
         :animate-opacity="true"
-        :scale="1"
+        :scale="0.97"
         :threshold="0.1"
         :delay="0"
       >
