@@ -5,7 +5,7 @@ import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
 <template>
   <section class="pt-16 pb-8 md:pt-24 md:pb-12">
     <div class="page-container flex flex-col items-center gap-8 text-center">
-      <p class="text-subtitle text-xs font-medium tracking-[0.3em] uppercase">Let's work together</p>
+      <p class="text-subtitle font-mono text-xs font-medium tracking-[0.3em] uppercase">Let's work together</p>
       <h2 class="font-momcake text-[clamp(2.5rem,7vw,6rem)] leading-tight font-bold tracking-tight">
         Got an idea? <span class="text-primary-400 italic">Let's talk.</span>
       </h2>
