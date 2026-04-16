@@ -12,6 +12,7 @@ import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
 import MedaliLogo from "@/assets/images/Projects/MedaliLogo.png";
 
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
+import SectionDivider from "@/components/layout/SectionDivider.vue";
 </script>
 
 <template>
@@ -25,6 +26,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
         :text-class-name="'family-momcake font-bold uppercase'"
       />
       <ExperienceSection />
+      <SectionDivider />
       <ScrollFloat
         id="projects"
         children="Discover my projects"

@@ -14,6 +14,7 @@ import TopIllustration from "@/assets/images/TwentyOnePilots.png";
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
 import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
+import SectionDivider from "@/components/layout/SectionDivider.vue";
 import { observe, unobserve } from "@/composables/useSharedObserver";
 
 // Stats count-up
@@ -99,6 +100,8 @@ onMounted(() => {
       </p>
     </div>
 
+    <SectionDivider />
+
     <!-- Stats strip -->
     <FadeContent :blur="true" :delay="200">
       <div
@@ -123,6 +126,8 @@ onMounted(() => {
         </p>
       </blockquote>
     </FadeContent>
+
+    <SectionDivider />
 
     <!-- Passions -->
     <div class="flex flex-col gap-6">
