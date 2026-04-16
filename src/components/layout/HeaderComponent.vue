@@ -5,6 +5,11 @@ import LogoName from "@/assets/images/LogoName.svg";
 
 const router = useRouter();
 const menuOpen = ref(false);
+const scrolled = ref(false);
+
+function onScroll() {
+  scrolled.value = window.scrollY > 30;
+}
 
 function toggleMenu() {
   menuOpen.value = !menuOpen.value;
@@ -35,16 +40,26 @@ watch(menuOpen, (open) => {
 
 onMounted(() => {
   document.addEventListener("keydown", onEscape);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 });
 
 onBeforeUnmount(() => {
   document.removeEventListener("keydown", onEscape);
+  window.removeEventListener("scroll", onScroll);
   document.body.style.overflow = "";
 });
 </script>
 
 <template>
-  <header class="bg-background-100 fixed top-0 left-0 z-30 w-full border-b">
+  <header
+    class="fixed top-0 left-0 z-30 w-full transition-all duration-500"
+    :class="
+      scrolled
+        ? 'bg-white/70 shadow-[0_1px_0_0_rgba(0,0,0,0.05)] backdrop-blur-xl backdrop-saturate-150'
+        : 'bg-transparent'
+    "
+  >
     <div class="page-container flex h-[70px] flex-row items-center">
       <div class="flex h-[4vh] w-full items-center">
         <router-link to="/" aria-label="Nathan LEMALE — Home">
