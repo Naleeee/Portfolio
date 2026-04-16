@@ -5,8 +5,8 @@ import { IconExternalLink } from "@tabler/icons-vue";
 useHead({ title: "Dotfiles — Nathan LEMALE" });
 
 import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
-import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.png";
-import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.png";
+import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.webp";
+import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";

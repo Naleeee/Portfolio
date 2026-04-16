@@ -4,7 +4,7 @@ import { useI18n } from "vue-i18n";
 
 const { t, tm } = useI18n();
 
-import BlossomFace from "@/assets/images/BlossomFace.jpg";
+import BlossomFace from "@/assets/images/BlossomFace.webp";
 import ExpressLogo from "@/assets/images/Projects/TechIcons/Express.svg?url";
 import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
 import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";

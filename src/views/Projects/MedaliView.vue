@@ -4,9 +4,9 @@ import { IconExternalLink } from "@tabler/icons-vue";
 
 useHead({ title: "Medali — Nathan LEMALE" });
 
-import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
-import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";
-import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.png";
+import MedaliIllustration from "@/assets/images/Projects/Medali/Service.webp";
+import MedaliLogin from "@/assets/images/Projects/Medali/Login.webp";
+import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
