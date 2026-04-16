@@ -104,8 +104,8 @@ const initializeAnimation = () => {
         trigger: el,
         scroller,
         start: props.scrollStart,
-        end: props.scrollEnd,
-        scrub: 0.5,
+        toggleActions: "play none none none",
+        once: true,
       },
     },
   );
