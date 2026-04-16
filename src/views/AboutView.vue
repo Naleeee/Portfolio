@@ -17,8 +17,10 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
 import { observe, unobserve } from "@/composables/useSharedObserver";
 
 // Stats count-up
+const yearsCoding = new Date().getFullYear() - 2020;
+
 const stats = [
-  { value: 5, suffix: "+", label: "Years coding" },
+  { value: yearsCoding, suffix: "+", label: "Years coding" },
   { value: 7, label: "Countries" },
   { value: 5, label: "Projects shipped" },
 ];
