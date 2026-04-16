@@ -14,6 +14,7 @@ import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
 import { IconUser, IconCode } from "@tabler/icons-vue";
 
+import { IconChevronDown } from "@tabler/icons-vue";
 import TextType from "@/TextAnimations/TextType/TextType.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
 import AnimatedContent from "@/Animations/AnimatedContent/AnimatedContent.vue";
@@ -30,7 +31,7 @@ function scrollToProjects() {
 }
 </script>
 <template>
-  <section class="lg:flex lg:min-h-[calc(100dvh-70px)] lg:items-center">
+  <section class="relative lg:flex lg:min-h-[calc(100dvh-70px)] lg:items-center">
     <div
       class="page-container flex w-full flex-col-reverse items-center justify-start gap-6 py-16 md:py-20 lg:flex-row-reverse lg:justify-center lg:gap-20 lg:py-0"
     >
@@ -47,9 +48,10 @@ function scrollToProjects() {
         :delay="0"
       >
         <img
-          class="shadow-elevated h-auto w-full rounded-2xl lg:w-[30vw]"
+          class="shadow-elevated h-auto w-full cursor-pointer rounded-2xl ring-1 ring-black/5 transition-all duration-500 hover:scale-[1.03] hover:-rotate-1 hover:shadow-[0_20px_60px_-20px_rgba(69,80,95,0.2)] lg:w-[30vw]"
           :src="BlossomFace"
           alt="Nathan Lemale portrait with cherry blossoms"
+          @click="navigateToAbout"
         />
       </AnimatedContent>
       <div class="flex w-full max-w-[600px] flex-col gap-4">
@@ -102,6 +104,11 @@ function scrollToProjects() {
           <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
         </div>
       </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="pointer-events-none absolute bottom-6 left-1/2 hidden -translate-x-1/2 lg:block" aria-hidden="true">
+      <IconChevronDown :size="28" stroke-width="1.5" class="text-subtitle animate-bounce" />
     </div>
   </section>
 </template>
