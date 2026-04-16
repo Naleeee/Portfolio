@@ -32,51 +32,58 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
         :scroll-end="'bottom bottom-=60%'"
         :text-class-name="'family-momcake font-bold uppercase'"
       />
-      <div class="flex flex-col gap-12 md:gap-16">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-6 md:gap-6 lg:gap-8">
+        <!-- Medali: hero, spans left 4 cols + 2 rows -->
         <ProjectCard
+          class="md:col-span-4 md:row-span-2"
           :logo="MedaliLogo"
           name="Medali"
           description="Hospital bed management software"
           color="bg-medali-secondary"
           route="medali"
+          :hero="true"
           :delay="0"
         />
-        <div class="flex flex-col gap-12 md:flex-row md:gap-8">
-          <ProjectCard
-            :logo="FlareLogo"
-            name="Flare"
-            description="2D platformer video game"
-            color="bg-flare-primary"
-            route="flare"
-            :delay="100"
-          />
-          <ProjectCard
-            :logo="DotfilesLogo"
-            name="Dotfiles"
-            description="Personal configuration environment"
-            color="bg-dotfiles-secondary"
-            route="dotfiles"
-            :delay="200"
-          />
-        </div>
-        <div class="flex flex-col gap-12 md:flex-row md:gap-8">
-          <ProjectCard
-            :logo="AreaLogo"
-            name="Area 21"
-            description="IFTTT like web page and mobile app"
-            color="bg-area-secondary"
-            route="area-21"
-            :delay="300"
-          />
-          <ProjectCard
-            :logo="BombermanLogo"
-            name="Bomberman"
-            description="3D video game + game engine"
-            color="bg-bomberman-secondary"
-            route="bomberman"
-            :delay="400"
-          />
-        </div>
+        <!-- Flare: top-right -->
+        <ProjectCard
+          class="md:col-span-2"
+          :logo="FlareLogo"
+          name="Flare"
+          description="2D platformer video game"
+          color="bg-flare-primary"
+          route="flare"
+          :delay="100"
+        />
+        <!-- Dotfiles: below Flare -->
+        <ProjectCard
+          class="md:col-span-2"
+          :logo="DotfilesLogo"
+          name="Dotfiles"
+          description="Dev environment config"
+          color="bg-dotfiles-secondary"
+          route="dotfiles"
+          :delay="200"
+        />
+        <!-- Area 21: bottom-left -->
+        <ProjectCard
+          class="md:col-span-3"
+          :logo="AreaLogo"
+          name="Area 21"
+          description="IFTTT like web page and mobile app"
+          color="bg-area-secondary"
+          route="area-21"
+          :delay="300"
+        />
+        <!-- Bomberman: bottom-right -->
+        <ProjectCard
+          class="md:col-span-3"
+          :logo="BombermanLogo"
+          name="Bomberman"
+          description="3D video game + game engine"
+          color="bg-bomberman-secondary"
+          route="bomberman"
+          :delay="400"
+        />
       </div>
     </div>
   </div>
