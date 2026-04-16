@@ -12,6 +12,7 @@ import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
+import BrowserFrame from "@/components/BrowserFrame.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
 import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg?url";
@@ -80,7 +81,9 @@ function openProject() {
           the development of the solution, but also a market survey, a business model and a brand image for example.
           Everything that is required to build a great project.
         </p>
-        <img :src="MedaliLogin" alt="Medali Login Page" class="shadow-soft rounded-2xl" />
+        <BrowserFrame url="medali.fr/login">
+          <img :src="MedaliLogin" alt="Medali Login Page" class="block w-full border-0" />
+        </BrowserFrame>
 
         <iframe
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
@@ -116,7 +119,9 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="MedaliAdmin" alt="Medali admin page" class="shadow-elevated rounded-2xl" />
+      <BrowserFrame url="medali.fr/admin">
+        <img :src="MedaliAdmin" alt="Medali admin page" class="block w-full border-0" />
+      </BrowserFrame>
     </div>
   </div>
 </template>

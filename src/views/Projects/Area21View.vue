@@ -10,6 +10,7 @@ import WebPreview from "@/assets/images/Projects/Area21/WebPreview.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import BrowserFrame from "@/components/BrowserFrame.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import AndroidLogo from "@/assets/images/Projects/TechIcons/Android.svg?url";
@@ -92,7 +93,9 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="WebPreview" alt="Web preview" class="shadow-elevated rounded-2xl" />
+      <BrowserFrame url="area-21.app">
+        <img :src="WebPreview" alt="Web preview" class="block w-full border-0" />
+      </BrowserFrame>
     </div>
   </div>
 </template>

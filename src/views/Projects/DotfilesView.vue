@@ -11,6 +11,7 @@ import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.png";
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import BrowserFrame from "@/components/BrowserFrame.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import ArchLinuxLogo from "@/assets/images/Projects/TechIcons/Arch Linux.svg?url";
@@ -65,7 +66,9 @@ function openProject() {
           working environment feel important to me since I like to use NeoVim with a custom configuration as a text
           editor.
         </p>
-        <img :src="TmuxPreview" alt="Tmux preview" class="shadow-soft rounded-2xl" />
+        <BrowserFrame>
+          <img :src="TmuxPreview" alt="Tmux preview" class="block w-full border-0" />
+        </BrowserFrame>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
@@ -113,7 +116,9 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="NeovimPreview" alt="Neovim preview" class="shadow-elevated rounded-2xl" />
+      <BrowserFrame>
+        <img :src="NeovimPreview" alt="Neovim preview" class="block w-full border-0" />
+      </BrowserFrame>
     </div>
   </div>
 </template>
