@@ -19,25 +19,29 @@ function setActiveExperience(index: number) {
 <template>
   <div class="flex w-full flex-col justify-center gap-5 md:flex-row md:items-start md:gap-7 xl:gap-12">
     <div class="flex w-full flex-col items-center justify-between gap-7 md:min-w-0 md:basis-1/3">
-      <a
-        v-if="logoUrl"
-        :href="currentExperience.link"
-        target="_blank"
-        rel="noopener noreferrer"
-        :aria-label="`Visit ${currentExperience.company} website`"
-        class="transition-transform duration-300 ease-in-out hover:scale-105"
-      >
-        <img class="max-h-[200px] max-w-full" :src="logoUrl" :alt="currentExperience.company + ' logo'" />
-      </a>
+      <Transition name="xp" mode="out-in">
+        <div :key="activeExperience" class="flex w-full flex-col items-center gap-7">
+          <a
+            v-if="logoUrl"
+            :href="currentExperience.link"
+            target="_blank"
+            rel="noopener noreferrer"
+            :aria-label="`Visit ${currentExperience.company} website`"
+            class="transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img class="max-h-[200px] max-w-full" :src="logoUrl" :alt="currentExperience.company + ' logo'" />
+          </a>
 
-      <div class="flex h-full w-full flex-col gap-5">
-        <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
-        <p class="text-base leading-relaxed">{{ currentExperience.description }}</p>
-        <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
-        <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5">
-          <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
+          <div class="flex h-full w-full flex-col gap-5">
+            <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
+            <p class="text-base leading-relaxed">{{ currentExperience.description }}</p>
+            <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
+            <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5">
+              <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
+            </div>
+          </div>
         </div>
-      </div>
+      </Transition>
     </div>
 
     <div class="flex w-full flex-col md:max-h-[520px] md:min-w-0 md:basis-2/3 md:overflow-y-auto">
@@ -54,3 +58,25 @@ function setActiveExperience(index: number) {
     </div>
   </div>
 </template>
+
+<style scoped>
+.xp-enter-active,
+.xp-leave-active {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.xp-enter-from {
+  opacity: 0;
+  transform: translateY(16px);
+  filter: blur(4px);
+}
+
+.xp-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+  filter: blur(4px);
+}
+</style>
