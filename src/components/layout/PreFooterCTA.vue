@@ -1,7 +1,7 @@
 <script setup lang="ts"></script>
 
 <template>
-  <section class="bg-background-200 page-section">
+  <section class="page-section">
     <div class="page-container flex flex-col items-center gap-6 text-center">
       <p class="text-subtitle text-xs font-medium tracking-[0.3em] uppercase">Let's work together</p>
       <h2 class="font-momcake text-[clamp(2.5rem,7vw,6rem)] leading-tight font-bold tracking-tight">
