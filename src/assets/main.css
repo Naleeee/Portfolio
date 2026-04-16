@@ -98,7 +98,7 @@
 }
 
 ::selection {
-  background: var(--color-primary-500);
+  background: var(--color-primary-400);
   color: white;
 }
 
@@ -149,7 +149,7 @@ router-link {
 }
 
 *:focus-visible {
-  outline: 2px solid var(--color-primary-500);
+  outline: 2px solid var(--color-primary-400);
   outline-offset: 2px;
 }
 

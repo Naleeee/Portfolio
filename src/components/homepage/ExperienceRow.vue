@@ -22,7 +22,7 @@ const props = withDefaults(defineProps<ExperienceRowProps>(), {
       'group flex min-h-[48px] w-full cursor-pointer items-center justify-center transition-colors duration-300 hover:bg-gray-50',
       'flex-row',
       props.isActive
-        ? 'bg-primary-400/10 border-primary-500 border-l-2'
+        ? 'bg-primary-400/10 border-primary-400 border-l-2'
         : 'border-l-2 border-transparent bg-transparent',
     ]"
     @click="$emit('click')"
