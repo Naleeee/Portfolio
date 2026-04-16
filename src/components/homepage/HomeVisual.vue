@@ -49,7 +49,7 @@ function scrollToProjects() {
         :delay="0"
       >
         <img
-          class="h-auto w-full rounded-xl shadow-2xl lg:w-[30vw]"
+          class="shadow-elevated h-auto w-full rounded-2xl lg:w-[30vw]"
           :src="BlossomFace"
           alt="Nathan Lemale portrait with cherry blossoms"
         />

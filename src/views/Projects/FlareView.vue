@@ -70,7 +70,7 @@ function openProject() {
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"
-          class="aspect-video w-full rounded-lg"
+          class="aspect-video w-full rounded-2xl"
         />
       </div>
       <div class="flex flex-col gap-4">
@@ -96,8 +96,8 @@ function openProject() {
           </p>
         </div>
         <div class="flex flex-col justify-center gap-4 md:flex-row">
-          <img :src="MapPreview" alt="Map preview" class="w-full rounded-lg shadow-2xl md:max-w-[70%]" />
-          <img :src="PlayerPreview" alt="Player preview" class="rounded-lg shadow-2xl md:max-w-[30%]" />
+          <img :src="MapPreview" alt="Map preview" class="shadow-elevated w-full rounded-2xl md:max-w-[70%]" />
+          <img :src="PlayerPreview" alt="Player preview" class="shadow-elevated rounded-2xl md:max-w-[30%]" />
         </div>
       </div>
       <div class="flex flex-col gap-4 md:gap-8">
@@ -115,7 +115,7 @@ function openProject() {
           However, weakened from falling from the sun, the player’s health, represented through light, decreases when
           using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns.
         </p>
-        <img :src="FlarePathfinding" alt="Flare pathfinding" class="rounded-lg shadow-2xl" />
+        <img :src="FlarePathfinding" alt="Flare pathfinding" class="shadow-elevated rounded-2xl" />
       </div>
     </div>
   </div>

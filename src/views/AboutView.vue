@@ -71,7 +71,7 @@ import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
             very touching. I can't wait for their next album!
           </p>
         </PassionSection>
-        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />
+        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="shadow-elevated rounded-2xl md:w-1/2" />
       </div>
       <div class="flex w-full flex-col gap-6 md:flex-row">
         <PassionSection title="Traveler" :image-path="EarthGlobe">

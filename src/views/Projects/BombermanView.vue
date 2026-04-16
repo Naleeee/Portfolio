@@ -73,7 +73,7 @@ function openProject() {
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"
-          class="aspect-video w-full rounded-lg"
+          class="aspect-video w-full rounded-2xl"
         />
       </div>
       <div class="flex flex-col gap-4">
@@ -98,8 +98,8 @@ function openProject() {
           </p>
         </div>
       </div>
-      <img :src="GameIntro" alt="Bomberman game intro" class="rounded-lg shadow-2xl" />
-      <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted playsinline preload="metadata">
+      <img :src="GameIntro" alt="Bomberman game intro" class="shadow-elevated rounded-2xl" />
+      <video class="shadow-elevated h-auto w-full rounded-2xl" autoplay loop muted playsinline preload="metadata">
         <source :src="Gameplay" type="video/mp4" />
       </video>
     </div>

@@ -92,7 +92,7 @@ function openProject() {
         </div>
       </div>
 
-      <img :src="WebPreview" alt="Web preview" class="rounded-lg shadow-2xl" />
+      <img :src="WebPreview" alt="Web preview" class="shadow-elevated rounded-2xl" />
     </div>
   </div>
 </template>
