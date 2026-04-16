@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import { useRouter } from "vue-router";
+import { useI18n } from "vue-i18n";
+
+const { t, tm } = useI18n();
 
 import BlossomFace from "@/assets/images/BlossomFace.jpg";
 import ExpressLogo from "@/assets/images/Projects/TechIcons/Express.svg?url";
@@ -57,7 +60,7 @@ function scrollToProjects() {
       <div class="flex w-full max-w-[600px] flex-col gap-4">
         <TextType
           as="h1"
-          :text="['Hi, I\'m Nathan.', 'I\'m a fullstack developer.', 'Welcome to my portfolio.']"
+          :text="tm('hero.typing') as string[]"
           :typing-speed="75"
           :pause-duration="1500"
           :show-cursor="true"
@@ -67,20 +70,23 @@ function scrollToProjects() {
         />
         <hr class="border-secondary-300 border-t-0.5" />
 
-        <p>
-          A passionate
-          <DecryptedText text="fullstack developer" :speed="90" class="font-bold" sequential animate-on="view" />
-          driven by
-          <DecryptedText text="curiosity" :speed="90" class="font-bold" sequential animate-on="view" />
-          and a love for building impactful products.
-        </p>
-        <p>
-          Currently in my final year at
-          <DecryptedText text="Epitech" :speed="90" class="font-bold" sequential animate-on="view" />
-          and working at
-          <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />.
-        </p>
-        <p>Technologies I work with:</p>
+        <i18n-t keypath="hero.description1" tag="p">
+          <template #developer>
+            <DecryptedText :text="t('hero.developer')" :speed="90" class="font-bold" sequential animate-on="view" />
+          </template>
+          <template #curiosity>
+            <DecryptedText :text="t('hero.curiosity')" :speed="90" class="font-bold" sequential animate-on="view" />
+          </template>
+        </i18n-t>
+        <i18n-t keypath="hero.description2" tag="p">
+          <template #epitech>
+            <DecryptedText :text="t('hero.epitech')" :speed="90" class="font-bold" sequential animate-on="view" />
+          </template>
+          <template #treefrog>
+            <DecryptedText :text="t('hero.treefrog')" :speed="90" class="font-bold" sequential animate-on="view" />
+          </template>
+        </i18n-t>
+        <p>{{ t("hero.techTitle") }}</p>
         <AutoSlidingPictures
           :images="[
             { url: VueLogo, name: 'Vue.js' },
@@ -95,12 +101,17 @@ function scrollToProjects() {
         />
         <div class="flex flex-col gap-3 md:flex-row">
           <ButtonComponent
-            title="See my projects"
+            :title="t('hero.ctaProjects')"
             :icon="IconCode"
             color-class="bg-primary-400"
             @click="scrollToProjects"
           />
-          <ButtonComponent title="About me" :icon="IconUser" color-class="bg-secondary-300" @click="navigateToAbout" />
+          <ButtonComponent
+            :title="t('hero.ctaAbout')"
+            :icon="IconUser"
+            color-class="bg-secondary-300"
+            @click="navigateToAbout"
+          />
         </div>
       </div>
     </div>

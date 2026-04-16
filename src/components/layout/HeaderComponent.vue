@@ -4,9 +4,11 @@ import { useRouter } from "vue-router";
 import { IconDownload, IconSun, IconMoon } from "@tabler/icons-vue";
 import LogoName from "@/assets/images/LogoName.svg";
 import { useDarkMode } from "@/composables/useDarkMode";
+import { useLocale } from "@/composables/useLocale";
 
 const router = useRouter();
 const { isDark, toggle: toggleDark } = useDarkMode();
+const { locale, toggle: toggleLocale } = useLocale();
 const menuOpen = ref(false);
 const scrolled = ref(false);
 
@@ -97,37 +99,61 @@ onBeforeUnmount(() => {
           class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
-          <router-link class="nav-link py-2" to="/" @click="closeMenu">Home</router-link>
+          <router-link class="nav-link py-2" to="/" @click="closeMenu">{{ $t("nav.home") }}</router-link>
           <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToProjects">
-            Projects
+            {{ $t("nav.projects") }}
           </button>
-          <router-link class="nav-link py-2" to="/about" @click="closeMenu">About</router-link>
+          <router-link class="nav-link py-2" to="/about" @click="closeMenu">{{ $t("nav.about") }}</router-link>
           <a
             class="group inline-flex items-center gap-1 py-2"
-            href="/CV_EN_Nathan_LEMALE.pdf"
-            download="CV Nathan LEMALE.pdf"
+            :href="locale === 'fr' ? '/CV_FR_Nathan_LEMALE.pdf' : '/CV_EN_Nathan_LEMALE.pdf'"
+            :download="locale === 'fr' ? 'CV Nathan LEMALE FR.pdf' : 'CV Nathan LEMALE EN.pdf'"
           >
-            Resume
+            {{ $t("nav.resume") }}
             <IconDownload
               :size="16"
               stroke-width="2"
               class="transition-transform duration-300 group-hover:translate-y-0.5"
             />
           </a>
-          <button
-            type="button"
-            :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
-            class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 transition-colors duration-300"
-            @click="toggleDark"
-          >
-            <IconMoon v-if="!isDark" :size="20" stroke-width="1.5" />
-            <IconSun v-else :size="20" stroke-width="1.5" />
-          </button>
+          <div class="flex items-center gap-1">
+            <button
+              type="button"
+              :aria-label="isDark ? $t('theme.light') : $t('theme.dark')"
+              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 transition-colors duration-300"
+              @click="toggleDark"
+            >
+              <IconMoon v-if="!isDark" :size="20" stroke-width="1.5" />
+              <IconSun v-else :size="20" stroke-width="1.5" />
+            </button>
+            <button
+              type="button"
+              aria-label="Toggle language"
+              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 text-lg leading-none transition-colors duration-300"
+              @click="toggleLocale"
+            >
+              <!-- French flag -->
+              <!-- UK flag (current: English) -->
+              <svg v-if="locale === 'en'" class="h-5 w-8 rounded-sm shadow-sm" viewBox="0 0 5 3">
+                <rect width="5" height="3" fill="#012169" />
+                <path d="M0,0 L5,3 M5,0 L0,3" stroke="#fff" stroke-width="0.6" />
+                <path d="M0,0 L5,3 M5,0 L0,3" stroke="#C8102E" stroke-width="0.35" />
+                <path d="M2.5,0 V3 M0,1.5 H5" stroke="#fff" stroke-width="1" />
+                <path d="M2.5,0 V3 M0,1.5 H5" stroke="#C8102E" stroke-width="0.6" />
+              </svg>
+              <!-- French flag (current: French) -->
+              <svg v-else class="h-5 w-8 rounded-sm shadow-sm" viewBox="0 0 3 2">
+                <rect width="1" height="2" fill="#002395" />
+                <rect x="1" width="1" height="2" fill="#fff" />
+                <rect x="2" width="1" height="2" fill="#ED2939" />
+              </svg>
+            </button>
+          </div>
           <a
             class="bg-primary-400 hover:bg-primary-400 inline-block transform rounded-3xl px-6 py-2 font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95 active:shadow-inner"
             href="mailto:nthn.lemale@gmail.com"
           >
-            Contact me
+            {{ $t("nav.contact") }}
           </a>
         </div>
       </nav>

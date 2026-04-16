@@ -10,7 +10,7 @@ const currentYear = new Date().getFullYear();
         <!-- Left: Name + copyright -->
         <div class="text-center md:text-left">
           <p class="font-momcake !text-text-secondary text-xl font-bold tracking-wide uppercase">Nathan Lemale</p>
-          <p class="!text-text-secondary/60 mt-1 text-sm">© {{ currentYear }} — All rights reserved</p>
+          <p class="!text-text-secondary/60 mt-1 text-sm">© {{ currentYear }} — {{ $t("footer.rights") }}</p>
         </div>
 
         <!-- Right: Navigation links -->
@@ -18,26 +18,26 @@ const currentYear = new Date().getFullYear();
           <router-link
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             to="/"
-            >Home</router-link
+            >{{ $t("nav.home") }}</router-link
           >
           <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
           <router-link
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             to="/about"
-            >About</router-link
+            >{{ $t("nav.about") }}</router-link
           >
           <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
           <a
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             href="/CV_EN_Nathan_LEMALE.pdf"
             download="CV Nathan LEMALE.pdf"
-            >Resume</a
+            >{{ $t("nav.resume") }}</a
           >
           <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
           <a
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             href="mailto:nthn.lemale@gmail.com"
-            >Contact</a
+            >{{ $t("footer.contact") }}</a
           >
         </nav>
       </div>
