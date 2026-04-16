@@ -57,7 +57,7 @@ function scrollToProjects() {
       <div class="flex w-full max-w-[600px] flex-col gap-4">
         <TextType
           as="h1"
-          :text="['Hey there, I\'m Nathan !', 'I am a french developer', 'Welcome on my website !']"
+          :text="['Hi, I\'m Nathan.', 'I\'m a fullstack developer.', 'Welcome to my portfolio.']"
           :typing-speed="75"
           :pause-duration="1500"
           :show-cursor="true"
@@ -68,20 +68,19 @@ function scrollToProjects() {
         <hr class="border-secondary-300 border-t-0.5" />
 
         <p>
-          I'm a passionate
+          A passionate
           <DecryptedText text="fullstack developer" :speed="90" class="font-bold" sequential animate-on="view" />
-          always on the lookout for a
-          <DecryptedText text="new discovery" :speed="90" class="font-bold" sequential animate-on="view" />
-          !
+          driven by
+          <DecryptedText text="curiosity" :speed="90" class="font-bold" sequential animate-on="view" />
+          and a love for building impactful products.
         </p>
         <p>
-          Currently studying at
+          Currently in my final year at
           <DecryptedText text="Epitech" :speed="90" class="font-bold" sequential animate-on="view" />
-          for my 5th year and working at
-          <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />
-          .
+          and working at
+          <DecryptedText text="Treefrog Therapeutics" :speed="90" class="font-bold" sequential animate-on="view" />.
         </p>
-        <p>Favorite technologies:</p>
+        <p>Technologies I work with:</p>
         <AutoSlidingPictures
           :images="[
             { url: VueLogo, name: 'Vue.js' },

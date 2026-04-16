@@ -62,9 +62,8 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
-          As a developer, I want to keep a maintainable development configuration. To do so, creating a personalized
-          working environment feel important to me since I like to use NeoVim with a custom configuration as a text
-          editor.
+          Having a maintainable, personalized development environment matters to me. I use NeoVim with a custom
+          configuration as my primary editor, and I keep all my settings version-controlled.
         </p>
         <BrowserFrame>
           <img :src="TmuxPreview" alt="Tmux preview" class="block w-full border-0" />
@@ -78,17 +77,10 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-dotfiles-primary w-px self-stretch"></div>
-            <p>
-              Dotfiles are configuration files for various programs, and they help those programs manage their
-              functionality.
-            </p>
-          </div>
+          <p>Dotfiles are configuration files that control how your development tools behave.</p>
           <p>
-            What sets them apart from regular files and directories is their prefix. Most programs store their
-            configurations in your home directory by default. In my case, I have a specific configuration for NeoVim,
-            Zsh, Hyperland, Kitty and much more !
+            Named for their `.` prefix, they typically live in your home directory. My setup includes custom
+            configurations for NeoVim, Zsh, Hyprland, Kitty and more.
           </p>
         </div>
       </div>
@@ -101,18 +93,13 @@ function openProject() {
         />
         <div class="flex flex-col gap-4">
           <p>
-            NeoVim is a Vim-based text editor engineered for extensibility and usability. It is not a rewrite but a
-            continuation and extension of Vim. It is extremely extensible, tons of plugins and configuration settings
-            can be added to NeoVim.
+            NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a
+            continuation of Vim — with a rich plugin ecosystem and deep customization options.
           </p>
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-dotfiles-primary w-px self-stretch"></div>
-            <p>
-              I personally started using NeoVim in 2021 for its flexibility and time savings, but also because I found
-              it stylish to use. Nowadays, my configuration handle several types of languages and I feel very satisfied
-              by using it !
-            </p>
-          </div>
+          <p>
+            I switched to NeoVim in 2021 for its flexibility and efficiency — and honestly, because it looks great.
+            Today, my configuration handles multiple languages and I couldn't be happier with the workflow.
+          </p>
         </div>
       </div>
 

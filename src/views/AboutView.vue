@@ -78,25 +78,24 @@ onMounted(() => {
         <div class="flex w-full max-w-3xl flex-col gap-4">
           <SplitText tag="h1" class="!text-start !text-4xl font-bold" :text="'About me'" :duration="0.5" />
           <p>
-            My name is Nathan. I'm a French
+            I'm Nathan, a French
             <DecryptedText text="developer" :speed="90" sequential animate-on="view" class="font-bold" />
-            currently studying at Epitech Technology. My passion for
+            currently completing my studies at Epitech. My interest in
             <DecryptedText text="technology" :speed="90" sequential animate-on="view" class="font-bold" />
-            and <strong>computing</strong> started at a very young age and intensified during my high school years. I
-            was able to discover fascinating tools such as programming, voice recognition and 3D modelling, by creating
-            a voice-activated piece of furniture.
+            and <strong>computing</strong> started early and grew throughout high school, where I explored programming,
+            voice recognition and 3D modeling — eventually building a voice-controlled piece of furniture.
           </p>
           <p>
-            I then developed a <strong>passion</strong> for the vast world of programming during my studies, moving on
-            to low-level programming, the web and DevOps.
+            That curiosity led me deeper into <strong>software engineering</strong> — from low-level systems to web
+            development and DevOps.
           </p>
         </div>
       </div>
       <p>
-        Nowadays, I'm fascinated by the almost infinite
+        Today, I'm driven by the
         <DecryptedText text="possibilities" :speed="90" sequential animate-on="view" class="font-bold" />
-        that technology offers. I love working on great projects that have a real impact on society and I'm always ready
-        to discover new and exciting horizons.
+        that technology creates. I thrive on projects that solve real problems, and I'm always looking for the next
+        challenge.
       </p>
     </div>
 
@@ -121,8 +120,8 @@ onMounted(() => {
     <FadeContent :blur="true" :delay="100">
       <blockquote class="text-center">
         <p class="font-momcake text-text-primary text-[clamp(1.5rem,4vw,2.5rem)] leading-tight font-bold italic">
-          "I love working on projects that have a
-          <span class="text-primary-400">real impact</span> on society."
+          "I thrive on building things that make a
+          <span class="text-primary-400">real difference</span>."
         </p>
       </blockquote>
     </FadeContent>
@@ -131,19 +130,18 @@ onMounted(() => {
 
     <!-- Passions -->
     <div class="flex flex-col gap-6">
-      <h2 class="text-2xl font-bold">Outside work, I'm a ...</h2>
+      <h2 class="text-2xl font-bold">Beyond the code...</h2>
 
       <!-- Bento grid: Music (wide + photo) | Travel / Gaming stacked -->
       <div class="grid grid-cols-1 gap-6 md:grid-cols-5">
         <!-- Music: spans 3 cols -->
         <div class="flex flex-col gap-4 md:col-span-3">
-          <PassionSection title="Music fan" :image-path="MusicCd">
+          <PassionSection title="Music lover" :image-path="MusicCd">
             <p>
-              I find the <strong>emotions</strong> that music can convey fascinating and the
-              <strong>diversity</strong> of styles that make up this great art. I'm always keen to
-              <strong>discover</strong> new artists and their worlds. My favorite music band are the
-              <strong>Twenty One Pilots</strong>, I find their universe so complete. The themes they tackle are really
-              powerful and the emotions they convey very touching. I can't wait for their next album!
+              I'm fascinated by the <strong>emotions</strong> music conveys and the sheer <strong>diversity</strong> of
+              genres that exist. I'm always eager to <strong>discover</strong> new artists and dive into their worlds.
+              My all-time favorite band is <strong>Twenty One Pilots</strong> — their universe feels incredibly
+              complete. The themes they explore are powerful, and the emotions they convey are deeply moving.
             </p>
           </PassionSection>
           <img
@@ -157,19 +155,18 @@ onMounted(() => {
         <div class="flex flex-col gap-6 md:col-span-2">
           <PassionSection title="Traveler" :image-path="EarthGlobe">
             <p>
-              I've been lucky enough to <strong>travel</strong> a number of countries, including South Korea, where I
-              spent an exchange year at Keimyung University. I've also visited Sweden, Cyprus, the Azores archipelago
-              and England on several occasions. I like to think that this has given me the ability to
-              <strong>adapt</strong> and boosted my <strong>curiosity</strong> about the unknown.
+              I've had the chance to <strong>travel</strong> to several countries, including South Korea for an exchange
+              year at Keimyung University, as well as Sweden, Cyprus, the Azores and England. These experiences have
+              sharpened my ability to <strong>adapt</strong> and fueled my <strong>curiosity</strong> for the
+              unfamiliar.
             </p>
           </PassionSection>
           <PassionSection title="Gamer" :image-path="ModernJoystick">
             <p>
-              Passionate about video games since a very young age, I love spending time with friends
-              <strong>exploring</strong> beautiful environments or finding the most <strong>original</strong> way to
-              achieve my goal. I really enjoy strategy games like Hearthstone, playing as part of a
-              <strong>team</strong> in Overwatch, exploring the world of Red Dead Redemption 2 or admiring the
-              relationship with the player in Undertale.
+              A lifelong gamer, I enjoy <strong>exploring</strong> vast open worlds and finding the most
+              <strong>creative</strong> solutions to challenges. Whether it's strategy in Hearthstone,
+              <strong>teamwork</strong> in Overwatch, roaming Red Dead Redemption 2 or experiencing the unique
+              storytelling of Undertale — games inspire me.
             </p>
           </PassionSection>
         </div>

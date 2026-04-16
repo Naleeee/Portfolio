@@ -53,12 +53,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Apr 2025",
     endDate: "Present",
     logo: "TreefrogLogo.png",
-    title: "Fullstack web developer",
-    description: `
-      Creation of an app to visualize, compare and organize data. Multiple chart generation
-      through many available formulas types. Uses Prime Vue components for a better user experience and prisma ORM for database management.
-      Easily import and centralize data throughout many teams.
-    `,
+    title: "Fullstack Developer",
+    description:
+      "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization.",
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -74,9 +71,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Sep 2024",
     endDate: "Feb 2025",
     logo: "YalinkLogo.svg",
-    title: "Fullstack web AI developer",
+    title: "Fullstack AI Developer",
     description:
-      "Development of a web application to help freelancers find jobs and manage their projects. Uses nhost and hasura for simple backend and database management. Integration of AI features to enhance salesman experience and productivity.",
+      "Developed a web platform connecting freelancers with job opportunities. Built on Nhost and Hasura for backend and database management. Integrated AI features to boost sales team efficiency and productivity.",
     technos: [
       { url: NextLogo, name: "Next.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -90,9 +87,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Aug 2023",
     endDate: "Jun 2024",
     logo: "KeimyungLogo.png",
-    title: "Game designer and developer",
+    title: "Game Designer & Developer",
     description:
-      "Exchange program in South Korea. Development of multiple 2D and 3D games using Unity and C#. IA bosses, level design multiplayer and game mechanics implementation.",
+      "Exchange year in South Korea. Developed multiple 2D and 3D games using Unity and C#, including AI boss behaviors, multiplayer level design and core game mechanics.",
     technos: [
       { url: UnityLogo, name: "Unity" },
       { url: CSharpLogo, name: "CSharp" },
@@ -107,9 +104,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Apr 2023",
     endDate: "Aug 2023",
     logo: "YalinkLogo.svg",
-    title: "Fullstack web developer",
+    title: "Fullstack Developer",
     description:
-      "Creation of a web application to help freelancers find jobs and manage their projects. UI design and improvement of existing project.",
+      "Built a web application helping freelancers find opportunities and manage projects. Designed UI components and improved the existing codebase.",
     technos: [
       { url: NextLogo, name: "Next.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -123,9 +120,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Sep 2023",
     endDate: "Present",
     logo: "MedaliLogo.png",
-    title: "Frontend app and web developer",
+    title: "Frontend Developer",
     description:
-      "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare professionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
+      "Built a hospital bed management platform to streamline patient flow and support healthcare professionals. Collaborated with a distributed team of 8 across multiple time zones.",
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -148,9 +145,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Jan 2022",
     endDate: "Jul 2022",
     logo: "EpitechLogo.png",
-    title: "Innovation Hub coordinator",
+    title: "Innovation Hub Coordinator",
     description:
-      "Coordinator of the innovation section of Epitech at Bordeaux. Mentoring and assisting students on their personal innovative projects. Coordinated events, talks and workshops featuring guest speakers from external organizations.",
+      "Led Epitech Bordeaux's innovation program. Mentored students on personal innovative projects, organized events, talks and workshops with external industry speakers.",
     tags: ["Project management", "Arduino", "3D Printing"],
   },
   {
@@ -159,9 +156,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Jul 2021",
     endDate: "Dec 2021",
     logo: "PremierTechLogo.png",
-    title: "Industrial application developer",
+    title: "Industrial Application Developer",
     description:
-      "Creation of multiple tools to manage production lines. Development of integrated programs to manage calculations and sensors.",
+      "Developed tools for production line management. Built integrated programs for automated calculations and sensor data processing.",
     tags: ["C#", "Ignition", "Operations Hub"],
   },
   {
@@ -170,9 +167,9 @@ export const ExperiencesList: Experience[] = [
     startDate: "Sep 2020",
     endDate: "Sep 2025",
     logo: "EpitechLogo.png",
-    title: "Informatic developer student",
+    title: "Computer Science Student",
     description:
-      "5 years diploma including multiple IT sectors like low-level programming, object oriented, web, devops,  cybersecurity...",
+      "5-year degree covering low-level programming, object-oriented design, web development, DevOps and cybersecurity.",
     technos: [
       { url: CLogo, name: "C" },
       { url: CppLogo, name: "C++" },
