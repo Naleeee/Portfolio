@@ -6,7 +6,7 @@
   <h2 ref="containerRef" :class="`overflow-hidden ${containerClassName}`">
     <span
       :class="`inline-block text-center leading-relaxed font-black ${textClassName}`"
-      style="font-size: clamp(1.2rem, 4vw, 6rem)"
+      style="font-size: clamp(1.2rem, 3.5vw, 4.5rem)"
     >
       <span v-for="(char, index) in splitText" :key="index" class="char inline-block">
         {{ char === " " ? "\u00A0" : char }}
