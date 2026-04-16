@@ -21,7 +21,7 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
 
 <template>
   <section
-    class="from-background-200 to-background-100 bg-gradient-to-b lg:flex lg:min-h-[calc(100dvh-70px)] lg:items-center"
+    class="from-background-200/60 bg-gradient-to-b to-transparent lg:flex lg:min-h-[calc(100dvh-70px)] lg:items-center"
   >
     <div
       class="page-container flex w-full flex-col justify-start gap-6 py-16 md:py-20 lg:flex-row-reverse lg:items-center lg:justify-center lg:gap-20 lg:py-0"
