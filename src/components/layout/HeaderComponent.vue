@@ -96,7 +96,9 @@ onBeforeUnmount(() => {
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
           <router-link class="nav-link py-2" to="/" @click="closeMenu">Home</router-link>
-          <button type="button" class="nav-link cursor-pointer py-2" @click="goToProjects">Projects</button>
+          <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToProjects">
+            Projects
+          </button>
           <router-link class="nav-link py-2" to="/about" @click="closeMenu">About</router-link>
           <a
             class="group inline-flex items-center gap-1 py-2"

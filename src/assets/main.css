@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme {
+  /* Fonts */
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
   /* Primary */
   --color-primary-100: #f5f5f5;
   --color-primary-400: #ffb271;
@@ -99,7 +102,7 @@
     line-height: 1.2;
   }
   .text-eyebrow {
-    @apply text-subtitle text-xs font-medium tracking-[0.2em] uppercase;
+    @apply text-subtitle font-mono text-xs font-medium tracking-[0.2em] uppercase;
   }
 }
 

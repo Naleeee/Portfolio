@@ -109,7 +109,7 @@ onMounted(() => {
           <span class="font-momcake text-primary-400 text-4xl font-bold md:text-5xl">
             {{ counters[i] }}{{ stat.suffix || "" }}
           </span>
-          <span class="text-subtitle text-sm font-medium tracking-wide uppercase">{{ stat.label }}</span>
+          <span class="text-subtitle font-mono text-sm font-medium tracking-wide uppercase">{{ stat.label }}</span>
         </div>
       </div>
     </FadeContent>
