@@ -45,11 +45,13 @@ function onLeave(el: Element, done: () => void) {
 <template>
   <!-- Gradient mesh + grain noise backdrop -->
   <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
-    <div class="bg-primary-400/8 absolute -top-[40%] -left-[30%] h-[50vw] w-[50vw] rounded-full blur-[160px]" />
     <div
-      class="bg-medali-secondary/12 absolute -right-[20%] -bottom-[30%] h-[40vw] w-[40vw] rounded-full blur-[160px]"
+      class="bg-primary-400/8 dark:bg-primary-400/5 absolute -top-[40%] -left-[30%] h-[50vw] w-[50vw] rounded-full blur-[160px]"
     />
-    <div class="absolute inset-0 bg-[url('/noise.png')] opacity-[0.03] mix-blend-overlay" />
+    <div
+      class="bg-medali-secondary/12 dark:bg-medali-secondary/6 absolute -right-[20%] -bottom-[30%] h-[40vw] w-[40vw] rounded-full blur-[160px]"
+    />
+    <div class="absolute inset-0 bg-[url('/noise.png')] opacity-[0.03] mix-blend-overlay dark:opacity-[0.06]" />
   </div>
 
   <a

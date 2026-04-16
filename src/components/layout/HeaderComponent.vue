@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { ref, watch, onMounted, onBeforeUnmount } from "vue";
 import { useRouter } from "vue-router";
-import { IconDownload } from "@tabler/icons-vue";
+import { IconDownload, IconSun, IconMoon } from "@tabler/icons-vue";
 import LogoName from "@/assets/images/LogoName.svg";
+import { useDarkMode } from "@/composables/useDarkMode";
 
 const router = useRouter();
+const { isDark, toggle: toggleDark } = useDarkMode();
 const menuOpen = ref(false);
 const scrolled = ref(false);
 
@@ -57,7 +59,7 @@ onBeforeUnmount(() => {
     class="fixed top-0 left-0 z-30 w-full transition-all duration-500"
     :class="
       scrolled
-        ? 'bg-white/70 shadow-[0_1px_0_0_rgba(0,0,0,0.05)] backdrop-blur-xl backdrop-saturate-150'
+        ? 'bg-background-100/70 shadow-[0_1px_0_0_rgba(0,0,0,0.05)] backdrop-blur-xl backdrop-saturate-150'
         : 'bg-transparent'
     "
   >
@@ -76,15 +78,15 @@ onBeforeUnmount(() => {
         @click="toggleMenu"
       >
         <span
-          class="block h-[3px] w-6 rounded bg-black transition-all duration-300"
+          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
           :class="menuOpen ? 'translate-y-[7px] rotate-45' : 'mb-1'"
         />
         <span
-          class="block h-[3px] w-6 rounded bg-black transition-all duration-300"
+          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
           :class="menuOpen ? 'opacity-0' : 'mb-1'"
         />
         <span
-          class="block h-[3px] w-6 rounded bg-black transition-all duration-300"
+          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
           :class="menuOpen ? '-translate-y-[7px] -rotate-45' : ''"
         />
       </button>
@@ -112,6 +114,15 @@ onBeforeUnmount(() => {
               class="transition-transform duration-300 group-hover:translate-y-0.5"
             />
           </a>
+          <button
+            type="button"
+            :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
+            class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 transition-colors duration-300"
+            @click="toggleDark"
+          >
+            <IconMoon v-if="!isDark" :size="20" stroke-width="1.5" />
+            <IconSun v-else :size="20" stroke-width="1.5" />
+          </button>
           <a
             class="bg-primary-400 hover:bg-primary-400 inline-block transform rounded-3xl px-6 py-2 font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95 active:shadow-inner"
             href="mailto:nthn.lemale@gmail.com"

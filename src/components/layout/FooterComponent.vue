@@ -3,7 +3,7 @@ const currentYear = new Date().getFullYear();
 </script>
 
 <template>
-  <footer class="bg-secondary-300 relative overflow-hidden py-12 md:py-10">
+  <footer class="relative overflow-hidden bg-[#45505f] py-12 md:py-10 dark:bg-[#1a1b1e]">
     <div class="page-container relative z-10">
       <!-- Main footer content -->
       <div class="flex flex-col items-center gap-6 md:flex-row md:items-center md:justify-between">

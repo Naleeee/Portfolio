@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   /* Fonts */
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
@@ -47,6 +49,31 @@
   --shadow-soft: 0 1px 2px rgba(69, 80, 95, 0.04), 0 4px 12px rgba(69, 80, 95, 0.06);
   --shadow-card: 0 4px 16px -4px rgba(69, 80, 95, 0.1), 0 12px 32px -8px rgba(69, 80, 95, 0.08);
   --shadow-elevated: 0 8px 24px -8px rgba(69, 80, 95, 0.12), 0 20px 48px -16px rgba(69, 80, 95, 0.1);
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-primary-100: #1a1b1e;
+  --color-primary-400: #ff7721;
+  --color-secondary-300: #9ca3af;
+  --color-text-primary: #f0f0f0;
+  --color-subtitle: #9ca3af;
+  --color-placeholder: #2a2520;
+  --color-background-100: #0f1012;
+  --color-background-200: #1a1b1e;
+
+  /* Darker project card backgrounds */
+  --color-medali-secondary: #0a2d5a;
+  --color-flare-primary: #0e022f;
+  --color-flare-secondary: #1e1840;
+  --color-dotfiles-secondary: #2a2822;
+  --color-area-secondary: #1a2940;
+  --color-bomberman-secondary: #1e2830;
+
+  /* Shadows — stronger on dark backgrounds */
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.2), 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-card: 0 4px 16px -4px rgba(0, 0, 0, 0.3), 0 12px 32px -8px rgba(0, 0, 0, 0.2);
+  --shadow-elevated: 0 8px 24px -8px rgba(0, 0, 0, 0.35), 0 20px 48px -16px rgba(0, 0, 0, 0.25);
 }
 
 @layer utilities {
@@ -184,12 +211,18 @@ html {
   scrollbar-width: thin;
   scrollbar-color: var(--color-primary-400) transparent;
   scroll-behavior: smooth;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 body {
   min-height: 100vh;
   color: var(--color-text-primary);
   background: var(--color-background-100);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
   font-family:
     Roboto,
     Inter,
