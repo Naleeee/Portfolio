@@ -1,55 +1,53 @@
 <script setup lang="ts">
-import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
-
 const currentYear = new Date().getFullYear();
 </script>
 
 <template>
-  <footer class="bg-secondary-300 text-text-secondary py-12 md:py-8">
-    <div class="page-container flex flex-col items-center justify-center gap-8 md:flex-row-reverse md:gap-12">
-      <div class="flex justify-center gap-6 md:max-lg:gap-4">
-        <a
-          href="https://github.com/Naleeee"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub profile"
-          class="p-1"
-        >
-          <IconBrandGithub :size="40" stroke-width="1" />
-        </a>
-        <a
-          href="https://www.linkedin.com/in/nathan-lemale/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn profile"
-          class="p-1"
-        >
-          <IconBrandLinkedin :size="40" stroke-width="1" />
-        </a>
+  <footer class="bg-secondary-300 relative overflow-hidden py-12 md:py-10">
+    <div class="page-container relative z-10">
+      <!-- Main footer content -->
+      <div class="flex flex-col items-center gap-6 md:flex-row md:items-center md:justify-between">
+        <!-- Left: Name + copyright -->
+        <div class="text-center md:text-left">
+          <p class="font-momcake !text-text-secondary text-xl font-bold tracking-wide uppercase">Nathan Lemale</p>
+          <p class="!text-text-secondary/60 mt-1 text-sm">© {{ currentYear }} — All rights reserved</p>
+        </div>
+
+        <!-- Right: Navigation links -->
+        <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2" aria-label="Footer navigation">
+          <router-link class="!text-text-secondary/80 hover:!text-text-secondary py-1 text-sm transition-colors" to="/"
+            >Home</router-link
+          >
+          <router-link
+            class="!text-text-secondary/80 hover:!text-text-secondary py-1 text-sm transition-colors"
+            to="/about"
+            >About</router-link
+          >
+          <a
+            class="!text-text-secondary/80 hover:!text-text-secondary py-1 text-sm transition-colors"
+            href="/CV_EN_Nathan_LEMALE.pdf"
+            download="CV Nathan LEMALE.pdf"
+            >Resume</a
+          >
+          <a
+            class="!text-text-secondary/80 hover:!text-text-secondary py-1 text-sm transition-colors"
+            href="mailto:nthn.lemale@gmail.com"
+            >Contact</a
+          >
+        </nav>
       </div>
-      <nav
-        class="flex flex-col items-center justify-center gap-2 whitespace-nowrap md:flex-row md:max-lg:gap-4"
-        aria-label="Footer navigation"
+    </div>
+
+    <!-- Giant watermark wordmark -->
+    <div
+      class="pointer-events-none absolute bottom-0 left-0 w-full overflow-hidden text-center select-none"
+      aria-hidden="true"
+    >
+      <p
+        class="font-momcake translate-y-[35%] text-[clamp(4rem,15vw,14rem)] leading-none font-bold tracking-wide text-white/[0.04] uppercase"
       >
-        <router-link class="!text-text-secondary hover:text-primary-400 py-2 transition-colors" to="/"
-          >Home</router-link
-        >
-        <router-link class="!text-text-secondary hover:text-primary-400 py-2 transition-colors" to="/about"
-          >About</router-link
-        >
-        <a
-          class="!text-text-secondary hover:text-primary-400 py-2 transition-colors"
-          href="/CV_EN_Nathan_LEMALE.pdf"
-          download="CV Nathan LEMALE.pdf"
-          >Resume</a
-        >
-        <a
-          class="!text-text-secondary hover:text-primary-400 py-2 transition-colors"
-          href="mailto:nthn.lemale@gmail.com"
-          >Contact me</a
-        >
-      </nav>
-      <p class="!text-text-secondary md:w-full">Nathan LEMALE - {{ currentYear }}</p>
+        Nathan Lemale
+      </p>
     </div>
   </footer>
 </template>

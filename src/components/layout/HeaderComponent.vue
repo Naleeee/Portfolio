@@ -99,7 +99,7 @@ onBeforeUnmount(() => {
           <router-link class="py-2" to="/about" @click="closeMenu">About</router-link>
           <a class="py-2" href="/CV_EN_Nathan_LEMALE.pdf" download="CV Nathan LEMALE.pdf">Resume</a>
           <a
-            class="bg-primary-400 hover:bg-primary-500 inline-block transform rounded-3xl px-6 py-2 font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95 active:shadow-inner"
+            class="bg-primary-400 hover:bg-primary-400 inline-block transform rounded-3xl px-6 py-2 font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95 active:shadow-inner"
             href="mailto:nthn.lemale@gmail.com"
           >
             Contact me

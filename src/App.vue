@@ -54,7 +54,7 @@ function onLeave(el: Element, done: () => void) {
 
   <a
     href="#main-content"
-    class="focus:bg-primary-500 sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:text-white"
+    class="focus:bg-primary-400 sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:text-white"
   >
     Skip to content
   </a>
