@@ -39,6 +39,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
           description="Hospital bed management software"
           color="bg-medali-secondary"
           route="medali"
+          :delay="0"
         />
         <div class="flex flex-col gap-12 md:flex-row md:gap-8">
           <ProjectCard
@@ -47,6 +48,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
             description="2D platformer video game"
             color="bg-flare-primary"
             route="flare"
+            :delay="100"
           />
           <ProjectCard
             :logo="DotfilesLogo"
@@ -54,6 +56,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
             description="Personal configuration environment"
             color="bg-dotfiles-secondary"
             route="dotfiles"
+            :delay="200"
           />
         </div>
         <div class="flex flex-col gap-12 md:flex-row md:gap-8">
@@ -63,6 +66,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
             description="IFTTT like web page and mobile app"
             color="bg-area-secondary"
             route="area-21"
+            :delay="300"
           />
           <ProjectCard
             :logo="BombermanLogo"
@@ -70,6 +74,7 @@ import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
             description="3D video game + game engine"
             color="bg-bomberman-secondary"
             route="bomberman"
+            :delay="400"
           />
         </div>
       </div>

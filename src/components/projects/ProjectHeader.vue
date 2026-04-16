@@ -50,14 +50,14 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
       </div>
       <AnimatedContent
         v-if="props.illustrationType == 'image'"
-        :distance="700"
+        :distance="120"
         direction="horizontal"
         :reverse="true"
-        :duration="1.4"
+        :duration="0.8"
         ease="power3.out"
         :initial-opacity="0"
         :animate-opacity="true"
-        :scale="1"
+        :scale="0.97"
         :threshold="0.1"
         :delay="0"
       >

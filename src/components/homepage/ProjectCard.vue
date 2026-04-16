@@ -7,14 +7,18 @@ interface ProjectCardProps {
   color: string;
   logo: string;
   route: string;
+  delay?: number;
 }
 
-const props = defineProps<ProjectCardProps>();
+const props = withDefaults(defineProps<ProjectCardProps>(), {
+  delay: 0,
+});
 </script>
 
 <template>
   <FadeContent
     :blur="true"
+    :delay="props.delay"
     class="flex w-full flex-col gap-6 transition-transform duration-300 ease-in-out hover:scale-[1.02]"
   >
     <router-link :to="`/projects/${props.route}`" class="flex flex-col gap-6">

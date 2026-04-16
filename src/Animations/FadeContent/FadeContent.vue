@@ -8,7 +8,8 @@
     :class="className"
     :style="{
       opacity: inView ? 1 : initialOpacity,
-      transition: `opacity ${duration}ms ${easing}, filter ${duration}ms ${easing}`,
+      transform: inView ? 'translateY(0)' : 'translateY(24px)',
+      transition: `opacity ${duration}ms ${easing}, filter ${duration}ms ${easing}, transform ${duration}ms ${easing}`,
       filter: blur ? (inView ? 'blur(0px)' : 'blur(10px)') : 'none',
     }"
   >
