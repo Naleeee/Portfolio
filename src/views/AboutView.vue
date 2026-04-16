@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { ref, onMounted } from "vue";
 import BlossomLeft from "@/assets/images/BlossomLeft.jpg";
 
-useHead({ title: "About — Nathan LEMALE" });
+const { t } = useI18n();
+useHead({ title: () => t("about.title") });
 import PassionSection from "@/components/about/PassionSection.vue";
 
 import MusicCd from "@/assets/icons/MusicCd.svg?url";
@@ -21,9 +23,9 @@ import { observe, unobserve } from "@/composables/useSharedObserver";
 const yearsCoding = new Date().getFullYear() - 2020;
 
 const stats = [
-  { value: yearsCoding, suffix: "+", label: "Years coding" },
-  { value: 7, label: "Countries" },
-  { value: 5, label: "Projects shipped" },
+  { value: yearsCoding, suffix: "+", labelKey: "about.statsYears" },
+  { value: 7, labelKey: "about.statsCountries" },
+  { value: 5, labelKey: "about.statsProjects" },
 ];
 
 const counters = ref(stats.map(() => 0));
@@ -76,28 +78,30 @@ onMounted(() => {
         </FadeContent>
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
-          <SplitText tag="h1" class="!text-start !text-4xl font-bold" :text="'About me'" :duration="0.5" />
-          <p>
-            My name is Nathan. I'm a French
-            <DecryptedText text="developer" :speed="90" sequential animate-on="view" class="font-bold" />
-            currently studying at Epitech Technology. My passion for
-            <DecryptedText text="technology" :speed="90" sequential animate-on="view" class="font-bold" />
-            and <strong>computing</strong> started at a very young age and intensified during my high school years. I
-            was able to discover fascinating tools such as programming, voice recognition and 3D modelling, by creating
-            a voice-activated piece of furniture.
-          </p>
-          <p>
-            I then developed a <strong>passion</strong> for the vast world of programming during my studies, moving on
-            to low-level programming, the web and DevOps.
-          </p>
+          <SplitText tag="h1" class="!text-start !text-4xl font-bold" :text="t('about.heading')" :duration="0.5" />
+          <i18n-t keypath="about.bio1" tag="p">
+            <template #developer>
+              <DecryptedText :text="t('about.developer')" :speed="90" sequential animate-on="view" class="font-bold" />
+            </template>
+            <template #technology>
+              <DecryptedText :text="t('about.technology')" :speed="90" sequential animate-on="view" class="font-bold" />
+            </template>
+            <template #computing>
+              <strong>{{ t("about.computing") }}</strong>
+            </template>
+          </i18n-t>
+          <i18n-t keypath="about.bio2" tag="p">
+            <template #engineering>
+              <strong>{{ t("about.engineering") }}</strong>
+            </template>
+          </i18n-t>
         </div>
       </div>
-      <p>
-        Nowadays, I'm fascinated by the almost infinite
-        <DecryptedText text="possibilities" :speed="90" sequential animate-on="view" class="font-bold" />
-        that technology offers. I love working on great projects that have a real impact on society and I'm always ready
-        to discover new and exciting horizons.
-      </p>
+      <i18n-t keypath="about.bio3" tag="p">
+        <template #possibilities>
+          <DecryptedText :text="t('about.possibilities')" :speed="90" sequential animate-on="view" class="font-bold" />
+        </template>
+      </i18n-t>
     </div>
 
     <SectionDivider />
@@ -108,11 +112,13 @@ onMounted(() => {
         ref="statsRef"
         class="bg-secondary-300/5 flex flex-col items-center justify-center gap-8 rounded-3xl py-8 md:flex-row md:gap-16 md:py-10"
       >
-        <div v-for="(stat, i) in stats" :key="stat.label" class="flex flex-col items-center gap-1">
+        <div v-for="(stat, i) in stats" :key="stat.labelKey" class="flex flex-col items-center gap-1">
           <span class="font-momcake text-primary-400 text-4xl font-bold md:text-5xl">
             {{ counters[i] }}{{ stat.suffix || "" }}
           </span>
-          <span class="text-subtitle font-mono text-sm font-medium tracking-wide uppercase">{{ stat.label }}</span>
+          <span class="text-subtitle font-mono text-sm font-medium tracking-wide uppercase">{{
+            t(stat.labelKey)
+          }}</span>
         </div>
       </div>
     </FadeContent>
@@ -121,8 +127,8 @@ onMounted(() => {
     <FadeContent :blur="true" :delay="100">
       <blockquote class="text-center">
         <p class="font-momcake text-text-primary text-[clamp(1.5rem,4vw,2.5rem)] leading-tight font-bold italic">
-          "I love working on projects that have a
-          <span class="text-primary-400">real impact</span> on society."
+          {{ t("about.pullQuote", { highlight: "" }) }}
+          <span class="text-primary-400">{{ t("about.pullQuoteHighlight") }}</span>
         </p>
       </blockquote>
     </FadeContent>
@@ -131,20 +137,14 @@ onMounted(() => {
 
     <!-- Passions -->
     <div class="flex flex-col gap-6">
-      <h2 class="text-2xl font-bold">Outside work, I'm a ...</h2>
+      <h2 class="text-2xl font-bold">{{ t("about.passionsHeading") }}</h2>
 
       <!-- Bento grid: Music (wide + photo) | Travel / Gaming stacked -->
       <div class="grid grid-cols-1 gap-6 md:grid-cols-5">
         <!-- Music: spans 3 cols -->
         <div class="flex flex-col gap-4 md:col-span-3">
-          <PassionSection title="Music fan" :image-path="MusicCd">
-            <p>
-              I find the <strong>emotions</strong> that music can convey fascinating and the
-              <strong>diversity</strong> of styles that make up this great art. I'm always keen to
-              <strong>discover</strong> new artists and their worlds. My favorite music band are the
-              <strong>Twenty One Pilots</strong>, I find their universe so complete. The themes they tackle are really
-              powerful and the emotions they convey very touching. I can't wait for their next album!
-            </p>
+          <PassionSection :title="t('about.musicTitle')" :image-path="MusicCd">
+            <p>{{ t("about.musicText") }}</p>
           </PassionSection>
           <img
             :src="TopIllustration"
@@ -155,22 +155,11 @@ onMounted(() => {
 
         <!-- Travel + Gaming: stacked in right 2 cols -->
         <div class="flex flex-col gap-6 md:col-span-2">
-          <PassionSection title="Traveler" :image-path="EarthGlobe">
-            <p>
-              I've been lucky enough to <strong>travel</strong> a number of countries, including South Korea, where I
-              spent an exchange year at Keimyung University. I've also visited Sweden, Cyprus, the Azores archipelago
-              and England on several occasions. I like to think that this has given me the ability to
-              <strong>adapt</strong> and boosted my <strong>curiosity</strong> about the unknown.
-            </p>
+          <PassionSection :title="t('about.travelerTitle')" :image-path="EarthGlobe">
+            <p>{{ t("about.travelerText") }}</p>
           </PassionSection>
-          <PassionSection title="Gamer" :image-path="ModernJoystick">
-            <p>
-              Passionate about video games since a very young age, I love spending time with friends
-              <strong>exploring</strong> beautiful environments or finding the most <strong>original</strong> way to
-              achieve my goal. I really enjoy strategy games like Hearthstone, playing as part of a
-              <strong>team</strong> in Overwatch, exploring the world of Red Dead Redemption 2 or admiring the
-              relationship with the player in Undertale.
-            </p>
+          <PassionSection :title="t('about.gamerTitle')" :image-path="ModernJoystick">
+            <p>{{ t("about.gamerText") }}</p>
           </PassionSection>
         </div>
       </div>

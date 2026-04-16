@@ -37,7 +37,7 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       title="Medali"
-      description="Hospital bed management tool optimizer"
+      description="Hospital bed management and optimization platform"
       role="Front-end developer, UX/UI Designer"
       duration="Started September 2022"
       :illustration="MedaliIllustration"
@@ -61,7 +61,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="Discover the project"
+        title="View project"
         color-class="bg-medali-primary text-text-secondary"
         @click="openProject"
       />
@@ -75,11 +75,10 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
-          Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
-          project students have to work on from 3rd year to 5th year.<br /><br />
-          The aim is to respond to a concrete problem with an innovative project in its entirety. This includes not only
-          the development of the solution, but also a market survey, a business model and a brand image for example.
-          Everything that is required to build a great project.
+          Medali is my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year.<br /><br />
+          The goal is to address a real-world problem with a fully realized solution. This includes not just
+          development, but also market research, business modeling, branding and everything needed to ship a complete
+          product.
         </p>
         <BrowserFrame url="medali.fr/login">
           <img :src="MedaliLogin" alt="Medali Login Page" class="block w-full border-0" />
@@ -104,17 +103,13 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-medali-primary w-px self-stretch"></div>
-            <p>
-              Our goal was to get a real impact with our project. Give some strong solution to a concrete issue. After
-              some research, we realized that hospitals and clinics in France were lagging behind technologically in a
-              field where time is precious.
-            </p>
-          </div>
           <p>
-            That's why, with the advice of specialists, we decided to create a website to manage and optimize hospital
-            beds.
+            We set out to create something with real impact. After extensive research, we discovered that French
+            hospitals and clinics were lagging behind technologically — in a field where every minute counts.
+          </p>
+          <p>
+            Working alongside healthcare professionals, we built a web platform to manage and optimize hospital bed
+            allocation.
           </p>
         </div>
       </div>

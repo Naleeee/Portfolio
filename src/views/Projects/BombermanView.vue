@@ -47,7 +47,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="Discover the project"
+        title="View project"
         color-class="bg-bomberman-primary text-text-secondary"
         @click="openProject"
       />
@@ -61,9 +61,9 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
-          Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group of 6, we created a
-          game engine based on an ECSE style. This game engine is built using the Raylib graphic library. With this game
-          engine, we needed to create a 3D game in the style of a bomberman.
+          Bomberman is my take on Epitech's second-year “Indie Studio” project. As a team of 6, we built a custom game
+          engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style
+          game.
         </p>
         <iframe
           src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
@@ -84,17 +84,13 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-bomberman-primary w-px self-stretch"></div>
-            <p>
-              The game takes place in a child’s room where everything is modelized in 3D. The camera only moves between
-              different elements to display the different menus and the game scene.
-            </p>
-          </div>
           <p>
-            Either in solo or multiplayer game, the goal is to drop bombs on the playground to kill every enemy and be
-            the last player alive. By breaking walls, players can obtain power-ups such as increased speed, more range
-            or more bombs.
+            The game is set in a child’s room, fully modeled in 3D. The camera transitions between different elements to
+            navigate menus and the game scene.
+          </p>
+          <p>
+            In both solo and multiplayer modes, players drop bombs to eliminate opponents and be the last one standing.
+            Destroying walls reveals power-ups like increased speed, extended range and extra bombs.
           </p>
         </div>
       </div>

@@ -81,15 +81,11 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-flare-primary w-px self-stretch"></div>
-            <p>
-              Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and
-              attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a
-              deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat
-              his brothers.
-            </p>
-          </div>
+          <p>
+            Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and attempted
+            to take all the power. As they fought, one of his brothers pushed him off the sky right into a deep cavern.
+            Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat his brothers.
+          </p>
           <p>
             To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top,
             acquiring more power and abilities on his quest for revenge.

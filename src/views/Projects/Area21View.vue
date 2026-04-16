@@ -32,7 +32,7 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       title="Area 21"
-      description="Mobile app and web page recreating self IFTTT management"
+      description="IFTTT-style automation platform — mobile and web"
       role="Desktop/mobile front-end developer, UX/UI Designer"
       duration="8 weeks"
       :illustration="WhatIsAnArea"
@@ -52,7 +52,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="Discover the project"
+        title="View project"
         color-class="bg-area-primary text-text-secondary"
         @click="openProject"
       />
@@ -66,9 +66,8 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>
-          Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
-          application, a website and a backend solution The goal of the app is to manage an IFTTT like panel in order to
-          create an element called an AREA
+          Area 21 is my take on Epitech's third-year “Area” project. As a team of 4, we built a mobile app, a web
+          dashboard and a backend API. The platform lets users create automation workflows called AREAs.
         </p>
       </div>
       <div class="flex flex-col gap-4">
@@ -79,16 +78,13 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-area-primary w-px self-stretch"></div>
-            <p>
-              An AREA is the combination of an action and a reaction. Whenever a specific element happened then a
-              specific action is automatically triggered.
-            </p>
-          </div>
           <p>
-            For exemple, whenever a mail is received, a new todo is added on my todo list which tell me to check my
-            mail.
+            An AREA combines a trigger with a reaction. When a specific event occurs, an action is automatically
+            executed.
+          </p>
+          <p>
+            For example, when an email is received, a new task is automatically added to your to-do list reminding you
+            to check it.
           </p>
         </div>
       </div>

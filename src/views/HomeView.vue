@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import ExperienceSection from "@/components/homepage/ExperienceSection.vue";
 
-useHead({ title: "Nathan LEMALE — Fullstack Developer Portfolio" });
+const { t } = useI18n();
+useHead({ title: () => t("home.title") });
 import HomeVisual from "@/components/homepage/HomeVisual.vue";
 import ProjectCard from "@/components/homepage/ProjectCard.vue";
 import AreaLogo from "@/assets/images/Projects/Area21Logo.png";
@@ -20,7 +22,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
     <HomeVisual />
     <div class="page-container flex flex-col justify-center gap-16 py-12 md:py-20">
       <ScrollFloat
-        children="Explore my experiences"
+        :children="t('home.experiences')"
         :scroll-start="'center bottom+=30%'"
         :scroll-end="'bottom bottom-=60%'"
         :text-class-name="'family-momcake font-bold uppercase'"
@@ -29,7 +31,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
       <SectionDivider />
       <ScrollFloat
         id="projects"
-        children="Discover my projects"
+        :children="t('home.projects')"
         :scroll-start="'center bottom+=30%'"
         :scroll-end="'bottom bottom-=60%'"
         :text-class-name="'family-momcake font-bold uppercase'"
@@ -40,7 +42,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           class="md:col-span-4 md:row-span-2"
           :logo="MedaliLogo"
           name="Medali"
-          description="Hospital bed management software"
+          :description="t('projects.cards.medali')"
           color="bg-medali-secondary"
           route="medali"
           :hero="true"
@@ -51,7 +53,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           class="md:col-span-2"
           :logo="FlareLogo"
           name="Flare"
-          description="2D platformer video game"
+          :description="t('projects.cards.flare')"
           color="bg-flare-primary"
           route="flare"
           :delay="100"
@@ -61,7 +63,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           class="md:col-span-2"
           :logo="DotfilesLogo"
           name="Dotfiles"
-          description="Dev environment config"
+          :description="t('projects.cards.dotfiles')"
           color="bg-dotfiles-secondary"
           route="dotfiles"
           :delay="200"
@@ -71,7 +73,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           class="md:col-span-3"
           :logo="AreaLogo"
           name="Area 21"
-          description="IFTTT like web page and mobile app"
+          :description="t('projects.cards.area21')"
           color="bg-area-secondary"
           route="area-21"
           :delay="300"
@@ -81,7 +83,7 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           class="md:col-span-3"
           :logo="BombermanLogo"
           name="Bomberman"
-          description="3D video game + game engine"
+          :description="t('projects.cards.bomberman')"
           color="bg-bomberman-secondary"
           route="bomberman"
           :delay="400"
