@@ -8,6 +8,7 @@ const { t } = useI18n();
 useHead({ title: () => t("about.title") });
 import TopIllustration from "@/assets/images/BreachTop.jpg";
 import VinylPlayer from "@/components/about/VinylPlayer.vue";
+import MiniTetris from "@/components/about/MiniTetris.vue";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
@@ -151,7 +152,7 @@ onMounted(() => {
               </div>
               <p class="text-sm leading-relaxed md:text-base">{{ t("about.musicText") }}</p>
             </div>
-            <div class="flex shrink-0 items-center justify-center">
+            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
               <VinylPlayer :album-art="TopIllustration" :size="140" />
             </div>
           </div>
@@ -189,6 +190,9 @@ onMounted(() => {
                 </div>
               </div>
               <p class="text-sm leading-relaxed md:text-base">{{ t("about.gamerText") }}</p>
+            </div>
+            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
+              <MiniTetris :size="70" :speed="80" />
             </div>
           </div>
         </FadeContent>
