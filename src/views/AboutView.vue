@@ -12,6 +12,7 @@ import MusicCd from "@/assets/icons/MusicCd.svg?url";
 import EarthGlobe from "@/assets/icons/EarthGlobe.svg?url";
 import ModernJoystick from "@/assets/icons/ModernJoystick.svg?url";
 import TopIllustration from "@/assets/images/TwentyOnePilots.webp";
+import VinylPlayer from "@/components/about/VinylPlayer.vue";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
@@ -146,11 +147,9 @@ onMounted(() => {
           <PassionSection :title="t('about.musicTitle')" :image-path="MusicCd">
             <p>{{ t("about.musicText") }}</p>
           </PassionSection>
-          <img
-            :src="TopIllustration"
-            alt="Twenty One Pilots illustration"
-            class="shadow-elevated w-full rounded-2xl object-cover"
-          />
+          <div class="flex items-center justify-center py-4">
+            <VinylPlayer :album-art="TopIllustration" :size="260" />
+          </div>
         </div>
 
         <!-- Travel + Gaming: stacked in right 2 cols -->
