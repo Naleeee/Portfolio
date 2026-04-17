@@ -9,7 +9,7 @@ interface VinylPlayerProps {
   size?: number;
 }
 
-const { albumArt, labelColor, size } = withDefaults(defineProps<VinylPlayerProps>(), {
+const props = withDefaults(defineProps<VinylPlayerProps>(), {
   albumArt: "",
   labelColor: "var(--color-primary-400)",
   size: 280,
@@ -76,7 +76,7 @@ onBeforeUnmount(() => {
   <div
     ref="containerRef"
     class="relative cursor-pointer select-none"
-    :style="{ width: `${size}px`, height: `${size}px` }"
+    :style="{ width: `${props.size}px`, height: `${props.size}px` }"
     @click="toggle"
   >
     <!-- Vinyl disc -->
@@ -103,12 +103,12 @@ onBeforeUnmount(() => {
       <div
         class="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center overflow-hidden rounded-full"
         :style="{
-          width: `${size * 0.3}px`,
-          height: `${size * 0.3}px`,
-          backgroundColor: labelColor,
+          width: `${props.size * 0.3}px`,
+          height: `${props.size * 0.3}px`,
+          backgroundColor: props.labelColor,
         }"
       >
-        <img v-if="albumArt" :src="albumArt" alt="" class="h-full w-full object-cover" />
+        <img v-if="props.albumArt" :src="props.albumArt" alt="" class="h-full w-full object-cover" />
         <div v-else class="h-3 w-3 rounded-full bg-black/30" />
       </div>
 
@@ -126,32 +126,32 @@ onBeforeUnmount(() => {
       ref="tonearmRef"
       class="absolute"
       :style="{
-        top: `${size * 0.05}px`,
-        right: `${size * 0.12}px`,
+        top: `${props.size * 0.05}px`,
+        right: `${props.size * 0.12}px`,
         transformOrigin: 'top right',
-        width: `${size * 0.45}px`,
-        height: `${size * 0.06}px`,
+        width: `${props.size * 0.45}px`,
+        height: `${props.size * 0.06}px`,
       }"
     >
       <!-- Arm base (pivot) -->
       <div
         class="absolute -top-1 right-0 rounded-full bg-gray-400"
-        :style="{ width: `${size * 0.05}px`, height: `${size * 0.05}px` }"
+        :style="{ width: `${props.size * 0.05}px`, height: `${props.size * 0.05}px` }"
       />
       <!-- Arm body -->
       <div
         class="absolute top-1/2 right-0 -translate-y-1/2 rounded-full bg-gradient-to-l from-gray-400 to-gray-500"
         :style="{
-          width: `${size * 0.4}px`,
-          height: `${size * 0.02}px`,
+          width: `${props.size * 0.4}px`,
+          height: `${props.size * 0.02}px`,
         }"
       />
       <!-- Cartridge/head -->
       <div
         class="absolute top-1/2 left-0 -translate-y-1/2 rounded-sm bg-gray-600"
         :style="{
-          width: `${size * 0.05}px`,
-          height: `${size * 0.04}px`,
+          width: `${props.size * 0.05}px`,
+          height: `${props.size * 0.04}px`,
         }"
       />
     </div>
