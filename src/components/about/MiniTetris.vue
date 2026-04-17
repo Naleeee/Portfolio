@@ -14,7 +14,8 @@ const props = withDefaults(defineProps<MiniTetrisProps>(), {
 
 const canvasRef = ref<HTMLCanvasElement | null>(null);
 const containerRef = ref<HTMLDivElement | null>(null);
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const prefersReducedMotion =
+  typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
 
 const COLS = 10;
 const ROWS = 20;
@@ -69,8 +70,10 @@ const PIECES = [
 
 let grid: (string | null)[][] = [];
 let currentPiece: { shape: number[][]; color: string; x: number; y: number } | null = null;
-let interval: ReturnType<typeof setInterval> | null = null;
+let rafId: number | null = null;
+let lastTick = 0;
 let isVisible = false;
+let started = false;
 
 function createGrid(): (string | null)[][] {
   return Array.from({ length: ROWS }, () => Array(COLS).fill(null));
@@ -248,6 +251,20 @@ function tick() {
   draw();
 }
 
+function gameLoop(timestamp: number) {
+  if (!isVisible) {
+    rafId = requestAnimationFrame(gameLoop);
+    return;
+  }
+
+  if (timestamp - lastTick >= props.speed) {
+    tick();
+    lastTick = timestamp;
+  }
+
+  rafId = requestAnimationFrame(gameLoop);
+}
+
 function start() {
   grid = createGrid();
   currentPiece = randomPiece();
@@ -257,7 +274,15 @@ function start() {
   }
   currentPiece!.x = move.x;
   draw();
-  interval = setInterval(tick, props.speed);
+  lastTick = performance.now();
+  rafId = requestAnimationFrame(gameLoop);
+}
+
+function stop() {
+  if (rafId !== null) {
+    cancelAnimationFrame(rafId);
+    rafId = null;
+  }
 }
 
 onMounted(() => {
@@ -266,7 +291,8 @@ onMounted(() => {
   if (containerRef.value) {
     observe(containerRef.value, (entry) => {
       isVisible = entry.isIntersecting;
-      if (entry.isIntersecting && !interval) {
+      if (entry.isIntersecting && !started) {
+        started = true;
         start();
       }
     });
@@ -274,7 +300,7 @@ onMounted(() => {
 });
 
 onBeforeUnmount(() => {
-  if (interval) clearInterval(interval);
+  stop();
   if (containerRef.value) unobserve(containerRef.value);
 });
 </script>

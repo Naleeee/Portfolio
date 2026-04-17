@@ -21,7 +21,8 @@ const tonearmRef = ref<HTMLDivElement | null>(null);
 
 let spinTween: gsap.core.Tween | null = null;
 const isPlaying = ref(false);
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const prefersReducedMotion =
+  typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
 
 function play() {
   if (prefersReducedMotion) return;
