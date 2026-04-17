@@ -9,6 +9,7 @@ useHead({ title: () => t("about.title") });
 import TopIllustration from "@/assets/images/BreachTop.jpg";
 import VinylPlayer from "@/components/about/VinylPlayer.vue";
 import MiniTetris from "@/components/about/MiniTetris.vue";
+import InteractiveGlobe from "@/components/about/InteractiveGlobe.vue";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
@@ -172,6 +173,9 @@ onMounted(() => {
                 </div>
               </div>
               <p class="text-sm leading-relaxed md:text-base">{{ t("about.travelerText") }}</p>
+            </div>
+            <div class="flex h-[200px] w-[160px] shrink-0 items-center justify-center">
+              <InteractiveGlobe :size="150" />
             </div>
           </div>
         </FadeContent>
