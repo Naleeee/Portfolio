@@ -2,7 +2,7 @@
 import { nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 
 interface AutoSlidingPicturesProps {
-  images: { url: string; name: string }[];
+  images: { url: string; name: string; darkInvert?: boolean }[];
 }
 
 const props = defineProps<AutoSlidingPicturesProps>();
@@ -104,6 +104,7 @@ watch(
       >
         <img
           class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
+          :class="{ 'dark:invert': imgObj.darkInvert }"
           :src="imgObj.url"
           :alt="imgObj.name"
           width="70"

@@ -53,7 +53,7 @@ function openProject() {
           { url: JiraLogo, name: 'Jira' },
           { url: GitLabLogo, name: 'GitLab' },
           { url: FigmaLogo, name: 'Figma' },
-          { url: CypressLogo, name: 'Cypress' },
+          { url: CypressLogo, name: 'Cypress', darkInvert: true },
           { url: SonarQubeLogo, name: 'SonarQube' },
           { url: MySQLLogo, name: 'MySQL' },
           { url: ConfluenceLogo, name: 'Confluence' },

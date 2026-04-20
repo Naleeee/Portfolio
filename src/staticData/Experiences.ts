@@ -13,6 +13,7 @@ import GraphQLLogo from "@/assets/images/Projects/TechIcons/GraphQL.svg?url";
 import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
 import KubernetesLogo from "@/assets/images/Projects/TechIcons/Kubernetes.svg?url";
 import MySQLLogo from "@/assets/images/Projects/TechIcons/MySQL.svg?url";
+import NestLogo from "@/assets/images/Projects/TechIcons/Nest.js.svg?url";
 import DotNetLogo from "@/assets/images/Projects/TechIcons/NET core.svg?url";
 import NextLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
 import PostgreSQLLogo from "@/assets/images/Projects/TechIcons/PostgreSQL.svg?url";
@@ -30,9 +31,10 @@ export interface Experience {
   startDate: string;
   endDate: string;
   logo?: string;
+  logoDarkInvert?: boolean;
   title: string;
   description: string;
-  technos?: { url: string; name: string }[];
+  technos?: { url: string; name: string; darkInvert?: boolean }[];
   tags?: string[];
 }
 
@@ -50,18 +52,16 @@ export const ExperiencesList: Experience[] = [
   {
     company: "Comptastar / Paystar",
     link: "https://comptastar.fr/",
-    startDate: "Apr 2025",
+    startDate: "Dec 2025",
     endDate: "Present",
-    logo: "TreefrogLogo.webp",
-    title: "Fullstack Developer",
+    logo: "ComptastarLogo.svg",
+    title: "Fullstack AI Developer",
     description:
-      "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization.",
+      "Created an application for managing companies. From accounting to invoicing and managing OCR for documents analyses by AI, it streamlines operations and provides real-time insights by using AI to optimize results and user experience. Developed with Next.js, TypeScript, Nest.js and PostgreSQL for a seamless user experience.",
     technos: [
-      { url: VueLogo, name: "Vue.js" },
+      { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
-      { url: ExpressLogo, name: "Express" },
-      { url: CypressLogo, name: "Cypress" },
-      { url: FigmaLogo, name: "Figma" },
+      { url: NestLogo, name: "Nest" },
       { url: PostgreSQLLogo, name: "PostgreSQL" },
     ],
   },
@@ -69,7 +69,7 @@ export const ExperiencesList: Experience[] = [
     company: "Treefrog Therapeutics",
     link: "https://treefrog.fr/",
     startDate: "Apr 2025",
-    endDate: "Present",
+    endDate: "Oct 2025",
     logo: "TreefrogLogo.webp",
     title: "Fullstack Developer",
     description:
@@ -77,8 +77,8 @@ export const ExperiencesList: Experience[] = [
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
-      { url: ExpressLogo, name: "Express" },
-      { url: CypressLogo, name: "Cypress" },
+      { url: ExpressLogo, name: "Express", darkInvert: true },
+      { url: CypressLogo, name: "Cypress", darkInvert: true },
       { url: FigmaLogo, name: "Figma" },
       { url: PostgreSQLLogo, name: "PostgreSQL" },
     ],
@@ -89,11 +89,12 @@ export const ExperiencesList: Experience[] = [
     startDate: "Sep 2024",
     endDate: "Feb 2025",
     logo: "YalinkLogo.svg",
+    logoDarkInvert: true,
     title: "Fullstack AI Developer",
     description:
       "Developed a web platform connecting freelancers with job opportunities. Built on Nhost and Hasura for backend and database management. Integrated AI features to boost sales team efficiency and productivity.",
     technos: [
-      { url: NextLogo, name: "Next.js" },
+      { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
       { url: GraphQLLogo, name: "GraphQL" },
       { url: FigmaLogo, name: "Figma" },
@@ -109,11 +110,11 @@ export const ExperiencesList: Experience[] = [
     description:
       "Exchange year in South Korea. Developed multiple 2D and 3D games using Unity and C#, including AI boss behaviors, multiplayer level design and core game mechanics.",
     technos: [
-      { url: UnityLogo, name: "Unity" },
+      { url: UnityLogo, name: "Unity", darkInvert: true },
       { url: CSharpLogo, name: "CSharp" },
       { url: CppLogo, name: "C++" },
       { url: JiraLogo, name: "Jira" },
-      { url: GitHubLogo, name: "GitHub" },
+      { url: GitHubLogo, name: "GitHub", darkInvert: true },
     ],
   },
   {
@@ -122,11 +123,12 @@ export const ExperiencesList: Experience[] = [
     startDate: "Apr 2023",
     endDate: "Aug 2023",
     logo: "YalinkLogo.svg",
+    logoDarkInvert: true,
     title: "Fullstack Developer",
     description:
       "Built a web application helping freelancers find opportunities and manage projects. Designed UI components and improved the existing codebase.",
     technos: [
-      { url: NextLogo, name: "Next.js" },
+      { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
       { url: GraphQLLogo, name: "GraphQL" },
       { url: FigmaLogo, name: "Figma" },
@@ -151,7 +153,7 @@ export const ExperiencesList: Experience[] = [
       { url: JiraLogo, name: "Jira" },
       { url: GitLabLogo, name: "GitLab" },
       { url: FigmaLogo, name: "Figma" },
-      { url: CypressLogo, name: "Cypress" },
+      { url: CypressLogo, name: "Cypress", darkInvert: true },
       { url: SonarQubeLogo, name: "SonarQube" },
       { url: MySQLLogo, name: "MySQL" },
       { url: ConfluenceLogo, name: "Confluence" },
@@ -174,6 +176,7 @@ export const ExperiencesList: Experience[] = [
     startDate: "Jul 2021",
     endDate: "Dec 2021",
     logo: "PremierTechLogo.webp",
+    logoDarkInvert: true,
     title: "Industrial Application Developer",
     description:
       "Developed tools for production line management. Built integrated programs for automated calculations and sensor data processing.",

@@ -35,10 +35,10 @@ function openProject() {
     >
       <AutoSlidingPictures
         :images="[
-          { url: UnityLogo, name: 'Unity' },
+          { url: UnityLogo, name: 'Unity', darkInvert: true },
           { url: CSharpLogo, name: 'CSharp' },
           { url: JiraLogo, name: 'Jira' },
-          { url: GitHubLogo, name: 'GitHub' },
+          { url: GitHubLogo, name: 'GitHub', darkInvert: true },
         ]"
       />
       <ButtonComponent

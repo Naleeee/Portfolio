@@ -41,7 +41,7 @@ function openProject() {
           { url: VimLogo, name: 'Vim' },
           { url: LuaLogo, name: 'Lua' },
           { url: ArchLinuxLogo, name: 'Arch Linux' },
-          { url: BashLogo, name: 'Bash' },
+          { url: BashLogo, name: 'Bash', darkInvert: true },
           { url: OhMyZshLogo, name: 'Oh My Zsh' },
           { url: LinuxLogo, name: 'Linux' },
         ]"
