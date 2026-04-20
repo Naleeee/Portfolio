@@ -6,12 +6,10 @@ import BlossomLeft from "@/assets/images/BlossomLeft.webp";
 
 const { t } = useI18n();
 useHead({ title: () => t("about.title") });
-import PassionSection from "@/components/about/PassionSection.vue";
-
-import MusicCd from "@/assets/icons/MusicCd.svg?url";
-import EarthGlobe from "@/assets/icons/EarthGlobe.svg?url";
-import ModernJoystick from "@/assets/icons/ModernJoystick.svg?url";
-import TopIllustration from "@/assets/images/TwentyOnePilots.webp";
+import TopIllustration from "@/assets/images/BreachTop.jpg";
+import VinylPlayer from "@/components/about/VinylPlayer.vue";
+import MiniTetris from "@/components/about/MiniTetris.vue";
+import InteractiveGlobe from "@/components/about/InteractiveGlobe.vue";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
@@ -24,7 +22,7 @@ const yearsCoding = new Date().getFullYear() - 2020;
 
 const stats = [
   { value: yearsCoding, suffix: "+", labelKey: "about.statsYears" },
-  { value: 7, labelKey: "about.statsCountries" },
+  { value: 9, labelKey: "about.statsCountries" },
   { value: 5, labelKey: "about.statsProjects" },
 ];
 
@@ -139,29 +137,69 @@ onMounted(() => {
     <div class="flex flex-col gap-6">
       <h2 class="text-2xl font-bold">{{ t("about.passionsHeading") }}</h2>
 
-      <!-- Bento grid: Music (wide + photo) | Travel / Gaming stacked -->
-      <div class="grid grid-cols-1 gap-6 md:grid-cols-5">
-        <!-- Music: spans 3 cols -->
-        <div class="flex flex-col gap-4 md:col-span-3">
-          <PassionSection :title="t('about.musicTitle')" :image-path="MusicCd">
-            <p>{{ t("about.musicText") }}</p>
-          </PassionSection>
-          <img
-            :src="TopIllustration"
-            alt="Twenty One Pilots illustration"
-            class="shadow-elevated w-full rounded-2xl object-cover"
-          />
-        </div>
+      <div class="flex flex-col gap-5">
+        <!-- Music card -->
+        <FadeContent :blur="true" :delay="0">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">01</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.musicTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.musicTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.musicText") }}</p>
+            </div>
+            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
+              <VinylPlayer :album-art="TopIllustration" :size="140" />
+            </div>
+          </div>
+        </FadeContent>
 
-        <!-- Travel + Gaming: stacked in right 2 cols -->
-        <div class="flex flex-col gap-6 md:col-span-2">
-          <PassionSection :title="t('about.travelerTitle')" :image-path="EarthGlobe">
-            <p>{{ t("about.travelerText") }}</p>
-          </PassionSection>
-          <PassionSection :title="t('about.gamerTitle')" :image-path="ModernJoystick">
-            <p>{{ t("about.gamerText") }}</p>
-          </PassionSection>
-        </div>
+        <!-- Travel card -->
+        <FadeContent :blur="true" :delay="100">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">02</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.travelerTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.travelerTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.travelerText") }}</p>
+            </div>
+            <div class="flex shrink-0 items-center justify-center">
+              <InteractiveGlobe :size="180" />
+            </div>
+          </div>
+        </FadeContent>
+
+        <!-- Gamer card -->
+        <FadeContent :blur="true" :delay="200">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">03</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.gamerTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.gamerTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.gamerText") }}</p>
+            </div>
+            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
+              <MiniTetris :size="70" :speed="80" />
+            </div>
+          </div>
+        </FadeContent>
       </div>
     </div>
   </div>

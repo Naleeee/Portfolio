@@ -41,11 +41,14 @@
     "pullQuoteHighlight": "real difference",
     "passionsHeading": "Beyond the code...",
     "musicTitle": "Music lover",
-    "musicText": "I'm fascinated by the emotions music conveys and the sheer diversity of genres that exist. I'm always eager to discover new artists and dive into their worlds. My all-time favorite band is Twenty One Pilots — their universe feels incredibly complete. The themes they explore are powerful, and the emotions they convey are deeply moving.",
+    "musicText": "Fascinated by the diversity of genres and the emotions music conveys. Always discovering new artists — currently obsessed with Twenty One Pilots and their incredible universe.",
     "travelerTitle": "Traveler",
-    "travelerText": "I've had the chance to travel to several countries, including South Korea for an exchange year at Keimyung University, as well as Sweden, Cyprus, the Azores and England. These experiences have sharpened my ability to adapt and fueled my curiosity for the unfamiliar.",
+    "travelerText": "Exchange year in South Korea, trips to Sweden, Cyprus, the Azores and England. Each journey sharpened my ability to adapt and fueled my curiosity for the unfamiliar.",
     "gamerTitle": "Gamer",
-    "gamerText": "A lifelong gamer, I enjoy exploring vast open worlds and finding the most creative solutions to challenges. Whether it's strategy in Hearthstone, teamwork in Overwatch, roaming Red Dead Redemption 2 or experiencing the unique storytelling of Undertale — games inspire me."
+    "gamerText": "From strategy in Hearthstone to teamwork in Overwatch, open-world exploration in Red Dead Redemption 2 and the unique storytelling of Undertale — games inspire me.",
+    "musicTagline": "Where emotions meet sound",
+    "travelerTagline": "Curious about the world",
+    "gamerTagline": "Player since day one"
   },
   "notFound": {
     "title": "Page Not Found — Nathan LEMALE",

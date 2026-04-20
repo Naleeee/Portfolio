@@ -41,11 +41,14 @@
     "pullQuoteHighlight": "vraie différence",
     "passionsHeading": "En dehors du code...",
     "musicTitle": "Mélomane",
-    "musicText": "Je suis fasciné par les émotions que la musique transmet et par l'incroyable diversité des genres qui existent. Je suis toujours curieux de découvrir de nouveaux artistes et de plonger dans leurs univers. Mon groupe préféré est Twenty One Pilots — leur univers est incroyablement complet. Les thèmes qu'ils abordent sont puissants et les émotions qu'ils transmettent profondément touchantes.",
+    "musicText": "Fasciné par la diversité des genres et les émotions que la musique transmet. Toujours en quête de nouveaux artistes — actuellement fan absolu de Twenty One Pilots et de leur univers incroyable.",
     "travelerTitle": "Voyageur",
-    "travelerText": "J'ai eu la chance de voyager dans plusieurs pays, notamment en Corée du Sud pour une année d'échange à l'université de Keimyung, ainsi qu'en Suède, à Chypre, aux Açores et en Angleterre. Ces expériences ont renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
+    "travelerText": "Année d'échange en Corée du Sud, voyages en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
     "gamerTitle": "Gamer",
-    "gamerText": "Joueur depuis toujours, j'aime explorer de vastes mondes ouverts et trouver les solutions les plus créatives aux défis. Que ce soit la stratégie dans Hearthstone, le travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 ou le storytelling unique d'Undertale — les jeux m'inspirent."
+    "gamerText": "De la stratégie dans Hearthstone au travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 et le storytelling unique d'Undertale — les jeux m'inspirent.",
+    "musicTagline": "Là où les émotions rencontrent le son",
+    "travelerTagline": "Curieux du monde",
+    "gamerTagline": "Joueur depuis toujours"
   },
   "notFound": {
     "title": "Page introuvable — Nathan LEMALE",
