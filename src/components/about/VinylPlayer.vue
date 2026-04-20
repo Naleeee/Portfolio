@@ -45,7 +45,6 @@ function toggle() {
 onMounted(() => {
   if (!discRef.value || prefersReducedMotion) return;
 
-  // Continuous spin — starts paused
   spinTween = gsap.to(discRef.value, {
     rotation: 360,
     duration: 3,
@@ -54,14 +53,14 @@ onMounted(() => {
     paused: true,
   });
 
-  // Set tonearm to "off" position
   gsap.set(tonearmRef.value, { rotation: -25 });
 
-  // Auto-play when scrolled into view
   if (containerRef.value) {
     observe(containerRef.value, (entry) => {
-      if (entry.isIntersecting && !isPlaying.value) {
-        play();
+      if (entry.isIntersecting) {
+        if (!isPlaying.value) play();
+      } else {
+        if (isPlaying.value) pause();
       }
     });
   }
@@ -69,6 +68,7 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   spinTween?.kill();
+  spinTween = null;
   if (containerRef.value) unobserve(containerRef.value);
 });
 </script>
@@ -134,35 +134,19 @@ onBeforeUnmount(() => {
         height: `${props.size * 0.06}px`,
       }"
     >
-      <!-- Arm base (pivot) -->
       <div
         class="absolute -top-1 right-0 rounded-full bg-gray-400"
         :style="{ width: `${props.size * 0.05}px`, height: `${props.size * 0.05}px` }"
       />
-      <!-- Arm body -->
       <div
         class="absolute top-1/2 right-0 -translate-y-1/2 rounded-full bg-gradient-to-l from-gray-400 to-gray-500"
-        :style="{
-          width: `${props.size * 0.4}px`,
-          height: `${props.size * 0.02}px`,
-        }"
+        :style="{ width: `${props.size * 0.4}px`, height: `${props.size * 0.02}px` }"
       />
-      <!-- Cartridge/head -->
       <div
         class="absolute top-1/2 left-0 -translate-y-1/2 rounded-sm bg-gray-600"
-        :style="{
-          width: `${props.size * 0.05}px`,
-          height: `${props.size * 0.04}px`,
-        }"
+        :style="{ width: `${props.size * 0.05}px`, height: `${props.size * 0.04}px` }"
       />
     </div>
 
-    <!-- Play/pause indicator -->
-    <div
-      class="absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-black/20 px-3 py-1 text-[10px] font-medium text-white/60 opacity-0 transition-opacity duration-300"
-      :class="{ 'opacity-100': !isPlaying }"
-    >
-      ▶ Play
-    </div>
   </div>
 </template>

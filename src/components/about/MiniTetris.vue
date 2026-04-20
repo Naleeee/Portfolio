@@ -252,20 +252,27 @@ function tick() {
 }
 
 function gameLoop(timestamp: number) {
-  if (!isVisible) {
-    rafId = requestAnimationFrame(gameLoop);
-    return;
-  }
-
   if (timestamp - lastTick >= props.speed) {
     tick();
     lastTick = timestamp;
   }
-
   rafId = requestAnimationFrame(gameLoop);
 }
 
-function start() {
+function startLoop() {
+  if (rafId !== null) return;
+  lastTick = performance.now();
+  rafId = requestAnimationFrame(gameLoop);
+}
+
+function stopLoop() {
+  if (rafId !== null) {
+    cancelAnimationFrame(rafId);
+    rafId = null;
+  }
+}
+
+function init() {
   grid = createGrid();
   currentPiece = randomPiece();
   const move = findBestMove(currentPiece, grid);
@@ -274,15 +281,6 @@ function start() {
   }
   currentPiece!.x = move.x;
   draw();
-  lastTick = performance.now();
-  rafId = requestAnimationFrame(gameLoop);
-}
-
-function stop() {
-  if (rafId !== null) {
-    cancelAnimationFrame(rafId);
-    rafId = null;
-  }
 }
 
 onMounted(() => {
@@ -291,16 +289,21 @@ onMounted(() => {
   if (containerRef.value) {
     observe(containerRef.value, (entry) => {
       isVisible = entry.isIntersecting;
-      if (entry.isIntersecting && !started) {
-        started = true;
-        start();
+      if (entry.isIntersecting) {
+        if (!started) {
+          started = true;
+          init();
+        }
+        startLoop();
+      } else {
+        stopLoop();
       }
     });
   }
 });
 
 onBeforeUnmount(() => {
-  stop();
+  stopLoop();
   if (containerRef.value) unobserve(containerRef.value);
 });
 </script>
