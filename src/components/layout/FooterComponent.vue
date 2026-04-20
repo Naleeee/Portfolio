@@ -42,17 +42,5 @@ const currentYear = new Date().getFullYear();
         </nav>
       </div>
     </div>
-
-    <!-- Giant watermark wordmark -->
-    <div
-      class="pointer-events-none absolute bottom-0 left-0 w-full overflow-hidden text-center select-none"
-      aria-hidden="true"
-    >
-      <p
-        class="font-momcake translate-y-[35%] text-[clamp(4rem,15vw,14rem)] leading-none font-bold tracking-wide text-white/[0.04] uppercase"
-      >
-        Nathan Lemale
-      </p>
-    </div>
   </footer>
 </template>
