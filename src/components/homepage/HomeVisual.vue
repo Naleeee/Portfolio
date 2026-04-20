@@ -85,8 +85,8 @@ function scrollToProjects() {
           <template #epitech>
             <DecryptedText :text="t('hero.epitech')" :speed="90" class="font-bold" sequential animate-on="view" />
           </template>
-          <template #treefrog>
-            <DecryptedText :text="t('hero.treefrog')" :speed="90" class="font-bold" sequential animate-on="view" />
+          <template #company>
+            <DecryptedText :text="t('hero.company')" :speed="90" class="font-bold" sequential animate-on="view" />
           </template>
         </i18n-t>
         <p>{{ t("hero.techTitle") }}</p>

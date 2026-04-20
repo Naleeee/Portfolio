@@ -9,14 +9,14 @@
   "hero": {
     "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio."],
     "description1": "A passionate {developer} driven by {curiosity} and a love for building impactful products.",
-    "description2": "Currently in my final year at {epitech} and working at {treefrog}.",
+    "description2": "Recently graduated at {epitech}, I am currently working at {company} as a fullstack software developer.",
     "techTitle": "Technologies I work with:",
     "ctaProjects": "See my projects",
     "ctaAbout": "About me",
     "developer": "fullstack developer",
     "curiosity": "curiosity",
     "epitech": "Epitech",
-    "treefrog": "Treefrog Therapeutics"
+    "company": "Comptastar"
   },
   "home": {
     "title": "Nathan LEMALE — Fullstack Developer Portfolio",
