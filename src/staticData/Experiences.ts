@@ -48,6 +48,24 @@ export function getExperienceLogo(filename: string): string {
 
 export const ExperiencesList: Experience[] = [
   {
+    company: "Comptastar / Paystar",
+    link: "https://comptastar.fr/",
+    startDate: "Apr 2025",
+    endDate: "Present",
+    logo: "TreefrogLogo.webp",
+    title: "Fullstack Developer",
+    description:
+      "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization.",
+    technos: [
+      { url: VueLogo, name: "Vue.js" },
+      { url: TypeScriptLogo, name: "TypeScript" },
+      { url: ExpressLogo, name: "Express" },
+      { url: CypressLogo, name: "Cypress" },
+      { url: FigmaLogo, name: "Figma" },
+      { url: PostgreSQLLogo, name: "PostgreSQL" },
+    ],
+  },
+  {
     company: "Treefrog Therapeutics",
     link: "https://treefrog.fr/",
     startDate: "Apr 2025",
