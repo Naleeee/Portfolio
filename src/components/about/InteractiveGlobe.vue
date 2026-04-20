@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from "vue";
 import createGlobe from "cobe";
+import { observe, unobserve } from "@/composables/useSharedObserver";
 
 interface Location {
   name: string;
@@ -22,42 +23,27 @@ const props = withDefaults(defineProps<GlobeProps>(), {
     { name: "Cyprus", lat: 35.1, lng: 33.4 },
     { name: "Azores", lat: 37.7, lng: -25.7 },
     { name: "England", lat: 52.4, lng: -1.5 },
+    { name: "Sicily", lat: 37.5, lng: 14.3 },
+    { name: "Tunisia", lat: 34.0, lng: 9.0 },
   ],
 });
 
 const canvasRef = ref<HTMLCanvasElement | null>(null);
-const containerRef = ref<HTMLDivElement | null>(null);
+const wrapperRef = ref<HTMLDivElement | null>(null);
 
 const prefersReducedMotion =
   typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
 
 let globe: ReturnType<typeof createGlobe> | null = null;
-let phi = 0;
 let rafId = 0;
-let isDragging = false;
-let pointerX = 0;
-
-function onPointerDown(e: PointerEvent) {
-  isDragging = true;
-  pointerX = e.clientX;
-}
-
-function onPointerMove(e: PointerEvent) {
-  if (!isDragging) return;
-  const delta = e.clientX - pointerX;
-  pointerX = e.clientX;
-  phi += delta * 0.005;
-}
-
-function onPointerUp() {
-  isDragging = false;
-}
+let phi = 0;
+let isVisible = false;
 
 function animate() {
-  if (!isDragging) {
+  if (isVisible) {
     phi += 0.003;
+    globe?.update({ phi });
   }
-  globe?.update({ phi });
   rafId = requestAnimationFrame(animate);
 }
 
@@ -66,7 +52,7 @@ onMounted(() => {
 
   const markers = props.locations.map((loc) => ({
     location: [loc.lat, loc.lng] as [number, number],
-    size: 0.06,
+    size: 0.05,
   }));
 
   const isDark = document.documentElement.classList.contains("dark");
@@ -78,15 +64,21 @@ onMounted(() => {
     phi: 0,
     theta: 0.25,
     dark: isDark ? 1 : 0,
-    diffuse: 1.2,
-    mapSamples: 16000,
-    mapBrightness: 6,
-    mapBaseBrightness: isDark ? 0.05 : 0,
-    baseColor: isDark ? [0.3, 0.3, 0.3] : [0.62, 0.65, 0.76],
+    diffuse: 2,
+    mapSamples: 40000,
+    mapBrightness: isDark ? 8 : 4,
+    mapBaseBrightness: isDark ? 0.08 : 0.01,
+    baseColor: isDark ? [0.15, 0.15, 0.2] : [0.55, 0.6, 0.7],
     markerColor: [1, 0.47, 0.13],
-    glowColor: isDark ? [0.3, 0.3, 0.3] : [1, 1, 1],
+    glowColor: isDark ? [0.08, 0.08, 0.12] : [0.9, 0.9, 0.95],
     markers,
   });
+
+  if (wrapperRef.value) {
+    observe(wrapperRef.value, (entry) => {
+      isVisible = entry.isIntersecting;
+    });
+  }
 
   animate();
 });
@@ -95,35 +87,25 @@ onBeforeUnmount(() => {
   cancelAnimationFrame(rafId);
   globe?.destroy();
   globe = null;
+  if (wrapperRef.value) unobserve(wrapperRef.value);
 });
 </script>
 
 <template>
-  <div ref="containerRef" class="flex flex-col items-center gap-2">
-    <div
-      class="relative cursor-grab active:cursor-grabbing"
+  <div
+    ref="wrapperRef"
+    class="relative"
+    :style="{
+      width: `${props.size}px`,
+      height: `${props.size}px`,
+      filter: 'drop-shadow(0 0 8px rgba(120, 130, 150, 0.15))',
+    }"
+  >
+    <canvas
+      ref="canvasRef"
+      :width="props.size * 2"
+      :height="props.size * 2"
       :style="{ width: `${props.size}px`, height: `${props.size}px` }"
-      @pointerdown="onPointerDown"
-      @pointermove="onPointerMove"
-      @pointerup="onPointerUp"
-      @pointerleave="onPointerUp"
-    >
-      <canvas
-        ref="canvasRef"
-        :width="props.size * 2"
-        :height="props.size * 2"
-        :style="{ width: `${props.size}px`, height: `${props.size}px` }"
-      />
-    </div>
-    <!-- Location chips -->
-    <div class="flex flex-wrap justify-center gap-1">
-      <span
-        v-for="loc in props.locations"
-        :key="loc.name"
-        class="bg-primary-400/10 text-primary-400 rounded-full px-2 py-0.5 text-[9px] font-medium"
-      >
-        {{ loc.name }}
-      </span>
-    </div>
+    />
   </div>
 </template>
