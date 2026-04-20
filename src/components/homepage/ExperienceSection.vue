@@ -29,7 +29,12 @@ function setActiveExperience(index: number) {
             :aria-label="`Visit ${currentExperience.company} website`"
             class="transition-transform duration-300 ease-in-out hover:scale-105"
           >
-            <img class="max-h-[200px] max-w-full" :src="logoUrl" :alt="currentExperience.company + ' logo'" />
+            <img
+              class="max-h-[200px] min-w-[120px] max-w-full object-contain"
+              :class="{ 'dark:invert': currentExperience.logoDarkInvert }"
+              :src="logoUrl"
+              :alt="currentExperience.company + ' logo'"
+            />
           </a>
 
           <div class="flex h-full w-full flex-col gap-5">
