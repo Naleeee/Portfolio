@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
-import { IconExternalLink } from "@tabler/icons-vue";
 
 const { t } = useI18n();
 useHead({ title: () => t("projects.medali.title") });
@@ -12,7 +11,6 @@ import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 import BrowserFrame from "@/components/BrowserFrame.vue";
 
@@ -29,10 +27,6 @@ import SonarQubeLogo from "@/assets/images/Projects/TechIcons/SonarQube.svg?url"
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
-
-function openProject() {
-  window.open("https://medali.fr", "_blank");
-}
 </script>
 
 <template>
@@ -61,12 +55,6 @@ function openProject() {
           { url: MySQLLogo, name: 'MySQL' },
           { url: ConfluenceLogo, name: 'Confluence' },
         ]"
-      />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        :title="t('projects.medali.cta')"
-        color-class="bg-medali-primary text-text-secondary"
-        @click="openProject"
       />
     </ProjectHeader>
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
