@@ -114,7 +114,7 @@
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
-      "description": "IFTTT-style automation platform — mobile and web",
+      "description": "IFTTT-style automation platform on mobile and web",
       "role": "Desktop/mobile front-end developer, UX/UI Designer",
       "duration": "8 weeks",
       "cta": "View project",
@@ -131,7 +131,7 @@
       "duration": "4 weeks",
       "cta": "View project",
       "detailsHeading": "Project Details",
-      "detailsText": "Bomberman is my take on Epitech's second-year \"Indie Studio\" project. As a team of 6, we built a custom game engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style game.",
+      "detailsText": "Bomberman is my take on Epitech's second-year \"Indie Studio\" project. As a team of 6, we built a game engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style game.",
       "designHeading": "Game design",
       "designQuote": "The game is set in a child's room, fully modeled in 3D. The camera transitions between different elements to navigate menus and the game scene.",
       "designText": "In both solo and multiplayer modes, players drop bombs to eliminate opponents and be the last one standing. Destroying walls reveals power-ups like increased speed, extended range and extra bombs."

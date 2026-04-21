@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
-useHead({ title: "Area 21 — Nathan LEMALE" });
+const { t } = useI18n();
+useHead({ title: () => t("projects.area21.title") });
 
 import WhatIsAnArea from "@/assets/images/Projects/Area21/WhatIsAnArea.png";
 import WebPreview from "@/assets/images/Projects/Area21/WebPreview.webp";
@@ -31,10 +33,11 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
+      :key="$i18n.locale"
       title="Area 21"
-      description="IFTTT-style automation platform — mobile and web"
-      role="Desktop/mobile front-end developer, UX/UI Designer"
-      duration="8 weeks"
+      :description="t('projects.area21.description')"
+      :role="t('projects.area21.role')"
+      :duration="t('projects.area21.duration')"
       :illustration="WhatIsAnArea"
     >
       <AutoSlidingPictures
@@ -52,7 +55,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="View project"
+        :title="t('projects.area21.cta')"
         color-class="bg-area-primary text-text-secondary"
         @click="openProject"
       />
@@ -60,32 +63,23 @@ function openProject() {
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
+          :children="t('projects.area21.detailsHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Area 21 is my take on Epitech's third-year “Area” project. As a team of 4, we built a mobile app, a web
-          dashboard and a backend API. The platform lets users create automation workflows called AREAs.
-        </p>
+        <p>{{ t("projects.area21.detailsText") }}</p>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What is an AREA ?"
+          :children="t('projects.area21.whatHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>
-            An AREA combines a trigger with a reaction. When a specific event occurs, an action is automatically
-            executed.
-          </p>
-          <p>
-            For example, when an email is received, a new task is automatically added to your to-do list reminding you
-            to check it.
-          </p>
+          <p>{{ t("projects.area21.whatQuote") }}</p>
+          <p>{{ t("projects.area21.whatText") }}</p>
         </div>
       </div>
 
