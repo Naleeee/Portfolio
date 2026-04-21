@@ -86,16 +86,16 @@
     "flare": {
       "title": "Flare — Nathan LEMALE",
       "description": "Jeu de plateforme 2D basé sur la gestion de la lumière",
-      "role": "Développeur de jeu, game designer",
+      "role": "Développeur, game designer",
       "duration": "12 semaines",
-      "cta": "Essayer le jeu",
+      "cta": "Jouer à Flare",
       "detailsHeading": "Détails du projet",
-      "detailsText": "L'objectif du projet est de créer un jeu complet, incluant le concept, les graphismes et tout ce qui est lié au jeu vidéo. En groupe de 4, nous avons créé un jeu complet avec son design, son histoire et ses mécaniques.|Flare a été créé durant le semestre d'automne 2023 de mon échange à l'université de Keimyung en Corée du Sud.",
+      "detailsText": "L'objectif du projet est de créer un jeu complet, incluant le concept, les graphismes, les mécaniques et tout ce qui est lié au jeu vidéo. En groupe de 4, nous avons créé Flare durant le semestre d'automne 2023 de mon échange à Keimyung University en Corée du Sud.",
       "storyHeading": "Histoire du jeu",
       "storyQuote": "Il y a cinq mille ans, cinq soleils régnaient sur le monde. Cependant, l'un d'eux devint jaloux de ses frères et tenta de prendre tout le pouvoir. Lors de leur combat, l'un de ses frères le poussa du ciel dans une caverne profonde. Brûlant de désir de vengeance, le soleil déchu veut désormais remonter au ciel et vaincre ses frères.",
       "storyText": "Pour y parvenir, il devra traverser de nombreuses cavernes, éviter les obstacles et se frayer un chemin vers le sommet, acquérant plus de puissance et de capacités dans sa quête de vengeance.",
       "flowHeading": "Gameplay",
-      "flowText": "Le joueur se lance dans une quête de vengeance contre ses quatre frères, chacun lié à un élément spécifique (mouvement, eau, vent et guépard). Dans ce jeu de plateforme 2D, il devra explorer différentes cavernes, éviter les obstacles et combattre différents ennemis sur son chemin vers le sommet.|Cependant, affaibli par sa chute du soleil, la santé du joueur, représentée par la lumière, diminue lors des attaques et des déplacements. Il devra réfléchir et naviguer avec précaution dans ce labyrinthe de cavernes."
+      "flowText": "Le joueur se lance dans une quête de vengeance contre ses quatre frères, chacun lié à un élément spécifique (mouvement, eau, vent et guépard). Dans ce jeu de plateforme 2D, il devra explorer différentes cavernes, éviter les obstacles et combattre différents ennemis sur son chemin vers le sommet. Cependant, affaibli par sa chute du soleil, la santé du joueur, représentée par la lumière, diminue lors des attaques et des déplacements. Il devra réfléchir et naviguer avec précaution dans ce labyrinthe de cavernes."
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",

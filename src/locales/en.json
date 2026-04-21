@@ -88,14 +88,14 @@
       "description": "2D platformer game based on light management",
       "role": "Game developer, game designer",
       "duration": "12 weeks",
-      "cta": "Try the game",
+      "cta": "Play Flare",
       "detailsHeading": "Project Details",
-      "detailsText": "The purpose of the project is to create a complete game, it includes the main concept, the graphics and everything linked to a videogame. As a group of 4, we created a complete game with its design, story and mechanics.|Flare has been created during the fall semester 2023 of my exchange with the Keimyung University in South Korea.",
+      "detailsText": "The purpose of the project is to create a complete game, it includes the main concept, the graphics, gameplay and everything linked to a videogame. As a group of 4, we created Flare during the fall semester 2023 of my exchange at Keimyung University in South Korea.",
       "storyHeading": "Game story",
       "storyQuote": "Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat his brothers.",
       "storyText": "To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top, acquiring more power and abilities on his quest for revenge.",
       "flowHeading": "Game flow",
-      "flowText": "The player embarks on a quest for revenge against his four brothers, each tied to a specific element (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have to explore different caverns, avoid obstacles and fight different enemies on his way to the top.|However, weakened from falling from the sun, the player's health, represented through light, decreases when using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns."
+      "flowText": "The player embarks on a quest for revenge against his four brothers, each tied to a specific element (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have to explore different caverns, avoid obstacles and fight different enemies on his way to the top. However, weakened from falling from the sun, the player's health, represented through light, decreases when using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns."
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
