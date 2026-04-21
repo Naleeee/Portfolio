@@ -4,7 +4,9 @@ import TagComponent from "@/components/TagComponent.vue";
 import ExperienceRow from "@/components/homepage/ExperienceRow.vue";
 import { ExperiencesList, getExperienceLogo } from "@/staticData/Experiences";
 import { computed, ref } from "vue";
+import { useI18n } from "vue-i18n";
 
+const { t } = useI18n();
 const activeExperience = ref(0);
 
 const currentExperience = computed(() => ExperiencesList[activeExperience.value]);
@@ -30,7 +32,7 @@ function setActiveExperience(index: number) {
             class="transition-transform duration-300 ease-in-out hover:scale-105"
           >
             <img
-              class="max-h-[200px] min-w-[120px] max-w-full object-contain"
+              class="max-h-[200px] max-w-full min-w-[120px] object-contain"
               :class="{ 'dark:invert': currentExperience.logoDarkInvert }"
               :src="logoUrl"
               :alt="currentExperience.company + ' logo'"
@@ -38,8 +40,8 @@ function setActiveExperience(index: number) {
           </a>
 
           <div class="flex h-full w-full flex-col gap-5">
-            <h2 class="text-xl font-semibold">{{ currentExperience.title }}</h2>
-            <p class="text-base leading-relaxed">{{ currentExperience.description }}</p>
+            <h2 class="text-xl font-semibold">{{ t(`experiences.${currentExperience.key}.title`) }}</h2>
+            <p class="text-base leading-relaxed">{{ t(`experiences.${currentExperience.key}.description`) }}</p>
             <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
             <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5">
               <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />

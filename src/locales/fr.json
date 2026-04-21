@@ -7,16 +7,16 @@
     "contact": "Me contacter"
   },
   "hero": {
-    "typing": ["Salut, moi c'est Nathan.", "Je suis développeur fullstack.", "Bienvenue sur mon portfolio."],
-    "description1": "Un {developer} passionné, animé par la {curiosity} et l'envie de créer des produits à impact.",
-    "description2": "Actuellement en dernière année à {epitech} et en poste chez {treefrog}.",
-    "techTitle": "Technologies que j'utilise :",
+    "typing": ["Salut, moi c'est Nathan.", "Je suis un développeur fullstack.", "Bienvenue sur mon portfolio !"],
+    "description1": "{developer} passionné, animé par la {curiosity} et l'envie de créer des produits innovants et impactants.",
+    "description2": "Récemment diplômé d'{epitech}, je travaille actuellement pour {company} en temps que développeur web fullstack.",
+    "techTitle": "Les technologies que j'utilise :",
     "ctaProjects": "Voir mes projets",
     "ctaAbout": "À propos de moi",
-    "developer": "développeur fullstack",
+    "developer": "Développeur fullstack",
     "curiosity": "curiosité",
     "epitech": "Epitech",
-    "treefrog": "Treefrog Therapeutics"
+    "company": "Comptastar"
   },
   "home": {
     "title": "Nathan LEMALE — Portfolio Développeur Fullstack",
@@ -26,9 +26,9 @@
   "about": {
     "title": "À propos — Nathan LEMALE",
     "heading": "À propos",
-    "bio1": "Je suis Nathan, un {developer} français actuellement en fin d'études à Epitech. Mon intérêt pour la {technology} et l'{computing} a commencé tôt et s'est développé au lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale.",
-    "bio2": "Cette curiosité m'a mené plus loin dans le {engineering} — des systèmes bas niveau au développement web et au DevOps.",
-    "bio3": "Aujourd'hui, je suis porté par les {possibilities} qu'offre la technologie. J'aime les projets qui résolvent de vrais problèmes, et je suis toujours à la recherche du prochain défi.",
+    "bio1": "Moi c'est Nathan, un {developer} français récemment diplômé d'Epitech. Ma passion pour la {technology} et l'{computing} a commencé dès le lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale.",
+    "bio2": "Cette curiosité m'a mené plus loin dans le {engineering} — des systèmes bas niveau au développement web et au DevOps. en passant par la cybersécurité.",
+    "bio3": "Aujourd'hui, je suis porté par les {possibilities} qu'offre la technologie. J'aime les projets qui résolvent de vrais problèmes, et je suis toujours à la recherche de la prochaine idée ou de la prochaine technologie.",
     "developer": "développeur",
     "technology": "technologie",
     "computing": "informatique",
@@ -41,18 +41,18 @@
     "pullQuoteHighlight": "vraie différence",
     "passionsHeading": "En dehors du code...",
     "musicTitle": "Mélomane",
-    "musicText": "Fasciné par la diversité des genres et les émotions que la musique transmet. Toujours en quête de nouveaux artistes — actuellement fan absolu de Twenty One Pilots et de leur univers incroyable.",
+    "musicText": "Fasciné par la diversité des genres musicaux et les émotions que la musique transmet. J'adore découvrir de nouveaux artistes. Je suis un fan absolu de Twenty One Pilots et de leur univers incroyable depuis des années.",
     "travelerTitle": "Voyageur",
-    "travelerText": "Année d'échange en Corée du Sud, voyages en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
+    "travelerText": "J'ai eu de la chance de pouvoir voyager en Corée du Sud pour une année d'échange, ou via des colonies en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
     "gamerTitle": "Gamer",
-    "gamerText": "De la stratégie dans Hearthstone au travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 et le storytelling unique d'Undertale — les jeux m'inspirent.",
-    "musicTagline": "Là où les émotions rencontrent le son",
-    "travelerTagline": "Curieux du monde",
-    "gamerTagline": "Joueur depuis toujours"
+    "gamerText": "Depuis toujours fan de jeux vidéos et la diversité proposée, j'aime la stratégie dans Hearthstone au travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 et le storytelling unique d'Undertale.",
+    "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
+    "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
+    "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
   },
   "notFound": {
     "title": "Page introuvable — Nathan LEMALE",
-    "message": "Cette page n'existe pas.",
+    "message": "Oh oh... Vous vous êtes perdu ?",
     "backHome": "Retour à l'accueil"
   },
   "cta": {
@@ -75,7 +75,7 @@
       "title": "Medali — Nathan LEMALE",
       "description": "Plateforme de gestion et d'optimisation des lits hospitaliers",
       "role": "Développeur front-end, Designer UX/UI",
-      "duration": "Depuis septembre 2022",
+      "duration": "2022 - 2025",
       "cta": "Voir le projet",
       "detailsHeading": "Détails du projet",
       "detailsText": "Medali est un projet en cours et mon Projet Innovant Epitech (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année.|L'objectif est de répondre à un problème concret avec une solution complète. Cela inclut non seulement le développement, mais aussi l'étude de marché, le business model, le branding et tout ce qu'il faut pour livrer un produit abouti.",
@@ -139,15 +139,19 @@
     "cards": {
       "medali": "Logiciel de gestion de lits hospitaliers",
       "flare": "Jeu de plateforme 2D",
-      "dotfiles": "Configuration d'environnement dev",
+      "dotfiles": "Config d'environnement dev",
       "area21": "App d'automatisation type IFTTT",
       "bomberman": "Jeu vidéo 3D + moteur de jeu"
     }
   },
   "experiences": {
+    "comptastar": {
+      "title": "Développeur Fullstack IA",
+      "description": "Création d'une application de gestion d'entreprise. De la comptabilité à la facturation et la gestion d'OCR pour l'analyse de documents par IA, elle automatise les opérations de gestion interne et fournit des données en temps réel."
+    },
     "treefrog": {
       "title": "Développeur Fullstack",
-      "description": "Développement d'une application de visualisation de données pour comparer et organiser des jeux de données. Génération dynamique de graphiques avec plusieurs types de formules, composants PrimeVue et ORM Prisma pour la gestion de base de données."
+      "description": "Développement d'une application de visualisation de données pour comparer et organiser des jeux de données inter expériences. Génération dynamique de graphiques avec plusieurs types de formules, composants PrimeVue et ORM Prisma pour la gestion de base de données."
     },
     "yalink2": {
       "title": "Développeur Fullstack IA",
@@ -155,7 +159,7 @@
     },
     "keimyung": {
       "title": "Game Designer & Développeur",
-      "description": "Année d'échange en Corée du Sud. Développement de plusieurs jeux 2D et 3D avec Unity et C#, incluant des comportements de boss IA, du level design multijoueur et des mécaniques de jeu."
+      "description": "Année d'échange en Corée du Sud. Développement de plusieurs jeux 2D et 3D avec Unity et C#, incluant des comportements d'IA intelligentes, du level design multijoueur et des mécaniques de jeu."
     },
     "yalink1": {
       "title": "Développeur Fullstack",
@@ -167,10 +171,10 @@
     },
     "innovationHub": {
       "title": "Coordinateur Hub Innovation",
-      "description": "Direction du programme innovation d'Epitech Bordeaux. Mentorat d'étudiants sur leurs projets innovants, organisation d'événements, conférences et ateliers avec des intervenants externes."
+      "description": "Gestion du programme innovation d'Epitech Bordeaux. Mentorat d'étudiants sur leurs projets innovants, organisation d'événements, conférences et ateliers avec des intervenants externes."
     },
     "premierTech": {
-      "title": "Développeur Applications Industrielles",
+      "title": "Développeur D'Applications Industrielles",
       "description": "Développement d'outils de gestion de lignes de production. Création de programmes intégrés pour les calculs automatisés et le traitement de données capteurs."
     },
     "epitech": {

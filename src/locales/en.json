@@ -7,7 +7,7 @@
     "contact": "Contact me"
   },
   "hero": {
-    "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio."],
+    "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio !"],
     "description1": "A passionate {developer} driven by {curiosity} and a love for building impactful products.",
     "description2": "Recently graduated at {epitech}, I am currently working at {company} as a fullstack software developer.",
     "techTitle": "Technologies I work with:",
@@ -46,9 +46,9 @@
     "travelerText": "Exchange year in South Korea, trips to Sweden, Cyprus, the Azores and England. Each journey sharpened my ability to adapt and fueled my curiosity for the unfamiliar.",
     "gamerTitle": "Gamer",
     "gamerText": "From strategy in Hearthstone to teamwork in Overwatch, open-world exploration in Red Dead Redemption 2 and the unique storytelling of Undertale — games inspire me.",
-    "musicTagline": "Where emotions meet sound",
-    "travelerTagline": "Curious about the world",
-    "gamerTagline": "Player since day one"
+    "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
+    "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
+    "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
   },
   "notFound": {
     "title": "Page Not Found — Nathan LEMALE",
@@ -75,7 +75,7 @@
       "title": "Medali — Nathan LEMALE",
       "description": "Hospital bed management and optimization platform",
       "role": "Front-end developer, UX/UI Designer",
-      "duration": "Started September 2022",
+      "duration": "2022 - 2025",
       "cta": "View project",
       "detailsHeading": "Project Details",
       "detailsText": "Medali is an ongoing project and my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year.|The goal is to address a real-world problem with a fully realized solution. This includes not just development, but also market research, business modeling, branding and everything needed to ship a complete product.",
@@ -145,6 +145,10 @@
     }
   },
   "experiences": {
+    "comptastar": {
+      "title": "Fullstack AI Developer",
+      "description": "Created an application for managing companies. From accounting to invoicing and managing OCR for documents analyses by AI, it streamlines operations and provides real-time insights by using AI to optimize results and user experience."
+    },
     "treefrog": {
       "title": "Fullstack Developer",
       "description": "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization."
