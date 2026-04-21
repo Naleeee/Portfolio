@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
-useHead({ title: "Bomberman — Nathan LEMALE" });
+const { t } = useI18n();
+useHead({ title: () => t("projects.bomberman.title") });
 
 import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
 import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";
@@ -28,10 +30,11 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
+      :key="$i18n.locale"
       title="Bomberman"
-      description="3D game created with self developed game engine"
-      role="Game engine developer, game developer"
-      duration="4 weeks"
+      :description="t('projects.bomberman.description')"
+      :role="t('projects.bomberman.role')"
+      :duration="t('projects.bomberman.duration')"
       :illustration="Preview"
       illustration-type="video"
     >
@@ -47,7 +50,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="View project"
+        :title="t('projects.bomberman.cta')"
         color-class="bg-bomberman-primary text-text-secondary"
         @click="openProject"
       />
@@ -55,16 +58,12 @@ function openProject() {
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
+          :children="t('projects.bomberman.detailsHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Bomberman is my take on Epitech's second-year “Indie Studio” project. As a team of 6, we built a custom game
-          engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style
-          game.
-        </p>
+        <p>{{ t("projects.bomberman.detailsText") }}</p>
         <iframe
           src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
           title="Bomberman gameplay demo video"
@@ -78,20 +77,14 @@ function openProject() {
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="Game design"
+          :children="t('projects.bomberman.designHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>
-            The game is set in a child’s room, fully modeled in 3D. The camera transitions between different elements to
-            navigate menus and the game scene.
-          </p>
-          <p>
-            In both solo and multiplayer modes, players drop bombs to eliminate opponents and be the last one standing.
-            Destroying walls reveals power-ups like increased speed, extended range and extra bombs.
-          </p>
+          <p>{{ t("projects.bomberman.designQuote") }}</p>
+          <p>{{ t("projects.bomberman.designText") }}</p>
         </div>
       </div>
       <img :src="GameIntro" alt="Bomberman game intro" class="shadow-elevated rounded-2xl" />

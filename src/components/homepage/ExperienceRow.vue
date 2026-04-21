@@ -19,7 +19,7 @@ const props = withDefaults(defineProps<ExperienceRowProps>(), {
   <button
     type="button"
     :class="[
-      'group flex min-h-[48px] w-full cursor-pointer items-center justify-center transition-colors duration-300 hover:bg-gray-50',
+      'group flex min-h-[48px] w-full cursor-pointer items-center justify-center transition-colors duration-300 hover:bg-gray-50 dark:hover:bg-white/5',
       'flex-row',
       props.isActive
         ? 'bg-primary-400/10 border-primary-400 border-l-2'

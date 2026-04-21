@@ -10,6 +10,9 @@ import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
 import GitHubLogo from "@/assets/images/Projects/TechIcons/GitHub.svg?url";
 import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
 import LuaLogo from "@/assets/images/Projects/TechIcons/Lua.svg?url";
+import NestLogo from "@/assets/images/Projects/TechIcons/Nest.js.svg?url";
+import NextLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
+import ReactLogo from "@/assets/images/Projects/TechIcons/React.svg?url";
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
 import VimLogo from "@/assets/images/Projects/TechIcons/Vim.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
@@ -82,20 +85,23 @@ function scrollToProjects() {
           <template #epitech>
             <DecryptedText :text="t('hero.epitech')" :speed="90" class="font-bold" sequential animate-on="view" />
           </template>
-          <template #treefrog>
-            <DecryptedText :text="t('hero.treefrog')" :speed="90" class="font-bold" sequential animate-on="view" />
+          <template #company>
+            <DecryptedText :text="t('hero.company')" :speed="90" class="font-bold" sequential animate-on="view" />
           </template>
         </i18n-t>
         <p>{{ t("hero.techTitle") }}</p>
         <AutoSlidingPictures
           :images="[
             { url: VueLogo, name: 'Vue.js' },
+            { url: ReactLogo, name: 'React.js' },
+            { url: NextLogo, name: 'Next.js', darkInvert: true },
             { url: TypeScriptLogo, name: 'TypeScript' },
-            { url: ExpressLogo, name: 'Express' },
+            { url: NestLogo, name: 'Nest.js' },
+            { url: ExpressLogo, name: 'Express', darkInvert: true },
             { url: LuaLogo, name: 'Lua' },
             { url: VimLogo, name: 'Vim' },
             { url: JiraLogo, name: 'Jira' },
-            { url: GitHubLogo, name: 'GitHub' },
+            { url: GitHubLogo, name: 'GitHub', darkInvert: true },
             { url: FigmaLogo, name: 'Figma' },
           ]"
         />

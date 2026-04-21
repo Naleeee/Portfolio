@@ -147,6 +147,5 @@ onBeforeUnmount(() => {
         :style="{ width: `${props.size * 0.05}px`, height: `${props.size * 0.04}px` }"
       />
     </div>
-
   </div>
 </template>

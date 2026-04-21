@@ -68,7 +68,7 @@ onBeforeUnmount(() => {
     <div class="page-container flex h-[70px] flex-row items-center">
       <div class="flex h-[4vh] w-full items-center">
         <router-link to="/" aria-label="Nathan LEMALE — Home">
-          <img :src="LogoName" alt="Nathan LEMALE" />
+          <img :src="LogoName" alt="Nathan LEMALE" class="dark:invert" />
         </router-link>
       </div>
 

@@ -2,14 +2,14 @@
 import { nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 
 interface AutoSlidingPicturesProps {
-  images: { url: string; name: string }[];
+  images: { url: string; name: string; darkInvert?: boolean }[];
 }
 
 const props = defineProps<AutoSlidingPicturesProps>();
 
 const container = ref<HTMLDivElement | null>(null);
 const innerContainer = ref<HTMLDivElement | null>(null);
-const visibleImages = ref<Array<{ url: string; name: string }>>([]);
+const visibleImages = ref<Array<{ url: string; name: string; darkInvert?: boolean }>>([]);
 
 const ITEM_WIDTH = 90;
 const SPEED = 0.6;
@@ -104,6 +104,7 @@ watch(
       >
         <img
           class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
+          :class="{ 'dark:invert': imgObj.darkInvert }"
           :src="imgObj.url"
           :alt="imgObj.name"
           width="70"

@@ -7,16 +7,16 @@
     "contact": "Contact me"
   },
   "hero": {
-    "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio."],
+    "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio !"],
     "description1": "A passionate {developer} driven by {curiosity} and a love for building impactful products.",
-    "description2": "Currently in my final year at {epitech} and working at {treefrog}.",
+    "description2": "Recently graduated at {epitech}, I am currently working at {company} as a fullstack software developer.",
     "techTitle": "Technologies I work with:",
     "ctaProjects": "See my projects",
     "ctaAbout": "About me",
     "developer": "fullstack developer",
     "curiosity": "curiosity",
     "epitech": "Epitech",
-    "treefrog": "Treefrog Therapeutics"
+    "company": "Comptastar"
   },
   "home": {
     "title": "Nathan LEMALE — Fullstack Developer Portfolio",
@@ -46,9 +46,9 @@
     "travelerText": "Exchange year in South Korea, trips to Sweden, Cyprus, the Azores and England. Each journey sharpened my ability to adapt and fueled my curiosity for the unfamiliar.",
     "gamerTitle": "Gamer",
     "gamerText": "From strategy in Hearthstone to teamwork in Overwatch, open-world exploration in Red Dead Redemption 2 and the unique storytelling of Undertale — games inspire me.",
-    "musicTagline": "Where emotions meet sound",
-    "travelerTagline": "Curious about the world",
-    "gamerTagline": "Player since day one"
+    "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
+    "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
+    "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
   },
   "notFound": {
     "title": "Page Not Found — Nathan LEMALE",
@@ -73,12 +73,12 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
-      "description": "Hospital bed management and optimization platform",
+      "description": "Hospital bed management and optimization tool",
       "role": "Front-end developer, UX/UI Designer",
-      "duration": "Started September 2022",
+      "duration": "2022 - 2025",
       "cta": "View project",
       "detailsHeading": "Project Details",
-      "detailsText": "Medali is an ongoing project and my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year.|The goal is to address a real-world problem with a fully realized solution. This includes not just development, but also market research, business modeling, branding and everything needed to ship a complete product.",
+      "detailsText": "Medali is an ongoing project and my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year. The goal is to address a real-world problem with a fully realized solution. This includes not just development, but also market research, business modeling, branding and everything needed to ship a complete product.",
       "whatHeading": "What is Medali?",
       "whatQuote": "We set out to create something with real impact. After extensive research, we discovered that French hospitals and clinics were lagging behind technologically — in a field where every minute counts.",
       "whatText": "Working alongside healthcare professionals, we built a web platform to manage and optimize hospital bed allocation."
@@ -88,33 +88,33 @@
       "description": "2D platformer game based on light management",
       "role": "Game developer, game designer",
       "duration": "12 weeks",
-      "cta": "Try the game",
+      "cta": "Play Flare",
       "detailsHeading": "Project Details",
-      "detailsText": "The purpose of the project is to create a complete game, it includes the main concept, the graphics and everything linked to a videogame. As a group of 4, we created a complete game with its design, story and mechanics.|Flare has been created during the fall semester 2023 of my exchange with the Keimyung University in South Korea.",
+      "detailsText": "The purpose of the project is to create a complete game, it includes the main concept, the graphics, gameplay and everything linked to a videogame. As a group of 4, we created Flare during the fall semester 2023 of my exchange at Keimyung University in South Korea.",
       "storyHeading": "Game story",
       "storyQuote": "Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat his brothers.",
       "storyText": "To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top, acquiring more power and abilities on his quest for revenge.",
       "flowHeading": "Game flow",
-      "flowText": "The player embarks on a quest for revenge against his four brothers, each tied to a specific element (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have to explore different caverns, avoid obstacles and fight different enemies on his way to the top.|However, weakened from falling from the sun, the player's health, represented through light, decreases when using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns."
+      "flowText": "The player embarks on a quest for revenge against his four brothers, each tied to a specific element (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have to explore different caverns, avoid obstacles and fight different enemies on his way to the top. However, weakened from falling from the sun, the player's health, represented through light, decreases when using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns."
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
-      "description": "Personal configuration of development tools",
+      "description": "Workspace configuration",
       "role": "Developer",
       "duration": "Started October 2022",
       "cta": "View on GitHub",
       "detailsHeading": "Project Details",
-      "detailsText": "Having a maintainable, personalized development environment matters to me. I use NeoVim with a custom configuration as my primary editor, and I keep all my settings version-controlled.",
+      "detailsText": "Having a maintainable, personalized development environment matters to me. Since I am using NeoVim with a custom configuration as my primary editor, I keep all my settings version-controlled for every tools I am using.",
       "whatHeading": "What are dotfiles?",
       "whatQuote": "Dotfiles are configuration files that control how your development tools behave.",
-      "whatText": "Named for their `.` prefix, they typically live in your home directory. My setup includes custom configurations for NeoVim, Zsh, Hyprland, Kitty and more.",
+      "whatText": "Named for their '.' prefix, they typically live in your home directory. My setup includes custom configurations for NeoVim, Zsh, Hyprland, Kitty and more.",
       "neovimHeading": "NeoVim",
       "neovimText": "NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a continuation of Vim — with a rich plugin ecosystem and deep customization options.",
-      "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency — and honestly, because it looks great. Today, my configuration handles multiple languages and I couldn't be happier with the workflow."
+      "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency but also because it looks great and fun. Today, my configuration handles multiple languages and I keep improving it every day with new tools I find."
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
-      "description": "IFTTT-style automation platform — mobile and web",
+      "description": "IFTTT-style automation platform on mobile and web",
       "role": "Desktop/mobile front-end developer, UX/UI Designer",
       "duration": "8 weeks",
       "cta": "View project",
@@ -131,7 +131,7 @@
       "duration": "4 weeks",
       "cta": "View project",
       "detailsHeading": "Project Details",
-      "detailsText": "Bomberman is my take on Epitech's second-year \"Indie Studio\" project. As a team of 6, we built a custom game engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style game.",
+      "detailsText": "Bomberman is my take on Epitech's second-year \"Indie Studio\" project. As a team of 6, we built a game engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style game.",
       "designHeading": "Game design",
       "designQuote": "The game is set in a child's room, fully modeled in 3D. The camera transitions between different elements to navigate menus and the game scene.",
       "designText": "In both solo and multiplayer modes, players drop bombs to eliminate opponents and be the last one standing. Destroying walls reveals power-ups like increased speed, extended range and extra bombs."
@@ -145,6 +145,10 @@
     }
   },
   "experiences": {
+    "comptastar": {
+      "title": "Fullstack AI Developer",
+      "description": "Created an application for managing companies. From accounting to invoicing and managing OCR for documents analyses by AI, it streamlines operations and provides real-time insights by using AI to optimize results and user experience."
+    },
     "treefrog": {
       "title": "Fullstack Developer",
       "description": "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization."

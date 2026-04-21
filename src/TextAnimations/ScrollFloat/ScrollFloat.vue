@@ -8,7 +8,7 @@
       :class="`inline-block text-center leading-relaxed font-black ${textClassName}`"
       style="font-size: clamp(1.2rem, 3.5vw, 4.5rem)"
     >
-      <span v-for="(char, index) in splitText" :key="index" class="char inline-block">
+      <span v-for="(char, index) in splitText" :key="index" class="char inline-block opacity-0">
         {{ char === " " ? "\u00A0" : char }}
       </span>
     </span>
@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
+import { computed, nextTick, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
 import { gsap } from "gsap";
 
 interface Props {
@@ -104,8 +104,8 @@ const initializeAnimation = () => {
         trigger: el,
         scroller,
         start: props.scrollStart,
-        end: props.scrollEnd,
-        scrub: 0.5,
+        toggleActions: "play none none none",
+        once: true,
       },
     },
   );
@@ -139,7 +139,8 @@ watch(
     () => props.scrollEnd,
     () => props.stagger,
   ],
-  () => {
+  async () => {
+    await nextTick();
     initializeAnimation();
   },
   { deep: true },
