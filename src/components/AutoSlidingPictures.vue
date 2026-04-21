@@ -9,7 +9,7 @@ const props = defineProps<AutoSlidingPicturesProps>();
 
 const container = ref<HTMLDivElement | null>(null);
 const innerContainer = ref<HTMLDivElement | null>(null);
-const visibleImages = ref<Array<{ url: string; name: string }>>([]);
+const visibleImages = ref<Array<{ url: string; name: string; darkInvert?: boolean }>>([]);
 
 const ITEM_WIDTH = 90;
 const SPEED = 0.6;
