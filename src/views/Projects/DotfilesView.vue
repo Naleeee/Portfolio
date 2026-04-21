@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
-useHead({ title: "Dotfiles — Nathan LEMALE" });
+const { t } = useI18n();
+useHead({ title: () => t("projects.dotfiles.title") });
 
 import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
 import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.webp";
@@ -29,10 +31,11 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
+      :key="$i18n.locale"
       title="Dotfiles"
-      description="Personal configuration of development tools"
-      role="Developer"
-      duration="Started October 2022"
+      :description="t('projects.dotfiles.description')"
+      :role="t('projects.dotfiles.role')"
+      :duration="t('projects.dotfiles.duration')"
       :illustration="DotfilesPreview"
       :illustration-type="'video'"
     >
@@ -48,7 +51,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="Browse configuration"
+        :title="t('projects.dotfiles.cta')"
         color-class="bg-dotfiles-primary text-text-secondary"
         @click="openProject"
       />
@@ -56,50 +59,38 @@ function openProject() {
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
+          :children="t('projects.dotfiles.detailsHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Having a maintainable, personalized development environment matters to me. I use NeoVim with a custom
-          configuration as my primary editor, and I keep all my settings version-controlled.
-        </p>
+        <p>{{ t("projects.dotfiles.detailsText") }}</p>
         <BrowserFrame>
           <img :src="TmuxPreview" alt="Tmux preview" class="block w-full border-0" />
         </BrowserFrame>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What are dotfiles ?"
+          :children="t('projects.dotfiles.whatHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>Dotfiles are configuration files that control how your development tools behave.</p>
-          <p>
-            Named for their `.` prefix, they typically live in your home directory. My setup includes custom
-            configurations for NeoVim, Zsh, Hyprland, Kitty and more.
-          </p>
+          <p>{{ t("projects.dotfiles.whatQuote") }}</p>
+          <p>{{ t("projects.dotfiles.whatText") }}</p>
         </div>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="NeoVim"
+          :children="t('projects.dotfiles.neovimHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>
-            NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a
-            continuation of Vim — with a rich plugin ecosystem and deep customization options.
-          </p>
-          <p>
-            I switched to NeoVim in 2021 for its flexibility and efficiency — and honestly, because it looks great.
-            Today, my configuration handles multiple languages and I couldn't be happier with the workflow.
-          </p>
+          <p>{{ t("projects.dotfiles.neovimText") }}</p>
+          <p>{{ t("projects.dotfiles.neovimQuote") }}</p>
         </div>
       </div>
 

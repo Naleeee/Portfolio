@@ -99,18 +99,18 @@
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
-      "description": "Configuration personnelle d'outils de développement",
+      "description": "Config de mon environnement de travail",
       "role": "Développeur",
       "duration": "Depuis octobre 2022",
       "cta": "Voir sur GitHub",
       "detailsHeading": "Détails du projet",
-      "detailsText": "Avoir un environnement de développement maintenable et personnalisé est important pour moi. J'utilise NeoVim avec une configuration personnalisée comme éditeur principal, et je garde tous mes paramètres versionnés.",
+      "detailsText": "Avoir un environnement de développement maintenable et personnalisé est pour moi primordial. Comme j'utilise NeoVim avec une configuration personnalisée comme éditeur principal, je garde tous mes paramètres versionnés pour chaque outil que j'utilise au quotidien.",
       "whatHeading": "C'est quoi les dotfiles ?",
       "whatQuote": "Les dotfiles sont des fichiers de configuration qui contrôlent le comportement de vos outils de développement.",
-      "whatText": "Nommés d'après leur préfixe `.`, ils résident généralement dans votre répertoire personnel. Ma configuration inclut NeoVim, Zsh, Hyprland, Kitty et bien plus.",
+      "whatText": "Nommés d'après leur préfixe '.', ils résident généralement dans votre répertoire personnel. Ma configuration inclut NeoVim, Zsh, Hyprland, Kitty et bien plus.",
       "neovimHeading": "NeoVim",
       "neovimText": "NeoVim est un éditeur basé sur Vim, conçu pour l'extensibilité et l'ergonomie. Plutôt qu'une réécriture, c'est une continuation de Vim — avec un riche écosystème de plugins et des options de personnalisation profondes.",
-      "neovimQuote": "J'ai adopté NeoVim en 2021 pour sa flexibilité et son efficacité — et honnêtement, parce qu'il a du style. Aujourd'hui, ma configuration gère plusieurs langages et je suis pleinement satisfait de mon workflow."
+      "neovimQuote": "J'ai adopté NeoVim en 2021 pour sa flexibilité et son efficacité mais aussi parce que je trouvais l'utilisation stylée. Aujourd'hui, mon setup gère plusieurs langages et je continue d'améliorer mon workflow chaque jour lorsque je découvre des nouveaux outils."
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",

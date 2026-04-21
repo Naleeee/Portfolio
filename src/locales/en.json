@@ -99,18 +99,18 @@
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
-      "description": "Personal configuration of development tools",
+      "description": "Workspace configuration",
       "role": "Developer",
       "duration": "Started October 2022",
       "cta": "View on GitHub",
       "detailsHeading": "Project Details",
-      "detailsText": "Having a maintainable, personalized development environment matters to me. I use NeoVim with a custom configuration as my primary editor, and I keep all my settings version-controlled.",
+      "detailsText": "Having a maintainable, personalized development environment matters to me. Since I am using NeoVim with a custom configuration as my primary editor, I keep all my settings version-controlled for every tools I am using.",
       "whatHeading": "What are dotfiles?",
       "whatQuote": "Dotfiles are configuration files that control how your development tools behave.",
-      "whatText": "Named for their `.` prefix, they typically live in your home directory. My setup includes custom configurations for NeoVim, Zsh, Hyprland, Kitty and more.",
+      "whatText": "Named for their '.' prefix, they typically live in your home directory. My setup includes custom configurations for NeoVim, Zsh, Hyprland, Kitty and more.",
       "neovimHeading": "NeoVim",
       "neovimText": "NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a continuation of Vim — with a rich plugin ecosystem and deep customization options.",
-      "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency — and honestly, because it looks great. Today, my configuration handles multiple languages and I couldn't be happier with the workflow."
+      "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency but also because it looks great and fun. Today, my configuration handles multiple languages and I keep improving it every day with new tools I find."
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
