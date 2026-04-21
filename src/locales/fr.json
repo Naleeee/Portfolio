@@ -73,15 +73,15 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
-      "description": "Plateforme de gestion et d'optimisation des lits hospitaliers",
+      "description": "Gestion et optimisation des lits hospitaliers",
       "role": "Développeur front-end, Designer UX/UI",
       "duration": "2022 - 2025",
       "cta": "Voir le projet",
       "detailsHeading": "Détails du projet",
-      "detailsText": "Medali est un projet en cours et mon Projet Innovant Epitech (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année.|L'objectif est de répondre à un problème concret avec une solution complète. Cela inclut non seulement le développement, mais aussi l'étude de marché, le business model, le branding et tout ce qu'il faut pour livrer un produit abouti.",
+      "detailsText": "Medali est mon Epitech Innovative Project (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année. L'objectif est de répondre à un problème concret avec une solution complète. Cela inclut non seulement le développement, mais aussi l'étude de marché, le business model, le branding et tout ce qu'il faut pour livrer un produit abouti.",
       "whatHeading": "Qu'est-ce que Medali ?",
-      "whatQuote": "Nous voulions créer quelque chose avec un vrai impact. Après des recherches approfondies, nous avons découvert que les hôpitaux et cliniques en France accusaient un retard technologique — dans un domaine où chaque minute compte.",
-      "whatText": "En collaboration avec des professionnels de santé, nous avons construit une plateforme web pour gérer et optimiser l'allocation des lits hospitaliers."
+      "whatQuote": "Nous voulions créer quelque chose avec un vrai impact. Après des recherches approfondies, nous avons établi que les hôpitaux et cliniques en France accusaient un retard technologique dans un domaine où chaque minute compte.",
+      "whatText": "En collaboration avec des professionnels de santé, nous avons construit une plateforme web pour gérer et optimiser la gestion des lits hospitaliers."
     },
     "flare": {
       "title": "Flare — Nathan LEMALE",

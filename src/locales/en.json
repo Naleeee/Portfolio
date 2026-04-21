@@ -73,12 +73,12 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
-      "description": "Hospital bed management and optimization platform",
+      "description": "Hospital bed management and optimization tool",
       "role": "Front-end developer, UX/UI Designer",
       "duration": "2022 - 2025",
       "cta": "View project",
       "detailsHeading": "Project Details",
-      "detailsText": "Medali is an ongoing project and my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year.|The goal is to address a real-world problem with a fully realized solution. This includes not just development, but also market research, business modeling, branding and everything needed to ship a complete product.",
+      "detailsText": "Medali is an ongoing project and my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year. The goal is to address a real-world problem with a fully realized solution. This includes not just development, but also market research, business modeling, branding and everything needed to ship a complete product.",
       "whatHeading": "What is Medali?",
       "whatQuote": "We set out to create something with real impact. After extensive research, we discovered that French hospitals and clinics were lagging behind technologically — in a field where every minute counts.",
       "whatText": "Working alongside healthcare professionals, we built a web platform to manage and optimize hospital bed allocation."

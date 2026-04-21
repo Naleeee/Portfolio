@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
-useHead({ title: "Medali — Nathan LEMALE" });
+const { t } = useI18n();
+useHead({ title: () => t("projects.medali.title") });
 
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.webp";
 import MedaliLogin from "@/assets/images/Projects/Medali/Login.webp";
@@ -36,10 +38,11 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
+      :key="$i18n.locale"
       title="Medali"
-      description="Hospital bed management and optimization platform"
-      role="Front-end developer, UX/UI Designer"
-      duration="Started September 2022"
+      :description="t('projects.medali.description')"
+      :role="t('projects.medali.role')"
+      :duration="t('projects.medali.duration')"
       :illustration="MedaliIllustration"
     >
       <AutoSlidingPictures
@@ -61,7 +64,7 @@ function openProject() {
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="View project"
+        :title="t('projects.medali.cta')"
         color-class="bg-medali-primary text-text-secondary"
         @click="openProject"
       />
@@ -69,16 +72,13 @@ function openProject() {
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
+          :children="t('projects.medali.detailsHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Medali is my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year.<br /><br />
-          The goal is to address a real-world problem with a fully realized solution. This includes not just
-          development, but also market research, business modeling, branding and everything needed to ship a complete
-          product.
+        <p v-for="(paragraph, i) in t('projects.medali.detailsText').split('|')" :key="i">
+          {{ paragraph }}
         </p>
         <BrowserFrame url="medali.fr/login">
           <img :src="MedaliLogin" alt="Medali Login Page" class="block w-full border-0" />
@@ -97,20 +97,14 @@ function openProject() {
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What is Medali ?"
+          :children="t('projects.medali.whatHeading')"
           :scroll-start="'center bottom+=30%'"
           :scroll-end="'bottom bottom-=60%'"
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>
-            We set out to create something with real impact. After extensive research, we discovered that French
-            hospitals and clinics were lagging behind technologically — in a field where every minute counts.
-          </p>
-          <p>
-            Working alongside healthcare professionals, we built a web platform to manage and optimize hospital bed
-            allocation.
-          </p>
+          <p>{{ t("projects.medali.whatQuote") }}</p>
+          <p>{{ t("projects.medali.whatText") }}</p>
         </div>
       </div>
 
