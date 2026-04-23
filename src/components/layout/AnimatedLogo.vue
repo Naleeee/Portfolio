@@ -5,6 +5,8 @@ import { gsap } from "gsap";
 const svgRef = ref<SVGSVGElement | null>(null);
 let timeline: gsap.core.Timeline | null = null;
 let timeline2: gsap.core.Timeline | null = null;
+let timeline3: gsap.core.Timeline | null = null;
+let timeline4: gsap.core.Timeline | null = null;
 
 const prefersReducedMotion =
   typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
@@ -63,6 +65,50 @@ onMounted(() => {
   timeline2.to(a2Top, { y: 0, duration: 0.5, ease: "power2.out" }, 0.8);
   timeline2.to(a2Mid, { y: 0, duration: 0.5, ease: "power2.out" }, 0.9);
   timeline2.to(a2Bot, { y: 0, duration: 0.5, ease: "power2.out" }, 1.0);
+
+  // --- h/m stem pulse ---
+  const stemPulse = svgRef.value.querySelector("#stem-pulse") as SVGRectElement;
+
+  if (stemPulse) {
+    timeline3 = gsap.timeline({
+      repeat: -1,
+      repeatDelay: 5,
+      delay: 4,
+    });
+
+    // Notch travels from above stem to below (clipped to stem area)
+    timeline3.fromTo(
+      stemPulse,
+      { attr: { y: 30 } },
+      { attr: { y: 88 }, duration: 0.8, ease: "power1.inOut" },
+    );
+  }
+
+  // --- l2 retract/extend ---
+  const l2 = svgRef.value.querySelector("#letter-l2") as SVGGElement;
+
+  if (l2) {
+    // l2 spans y=45 to y=92.5 — scale from the top (y=45)
+    const l2State = { sy: 1 };
+
+    function applyL2() {
+      const sy = l2State.sy;
+      l2.setAttribute("transform", `translate(0, ${45 * (1 - sy)}) scale(1, ${sy})`);
+    }
+
+    timeline4 = gsap.timeline({
+      repeat: -1,
+      repeatDelay: 5,
+      delay: 5,
+    });
+
+    // Retract upward
+    timeline4.to(l2State, { sy: 0, duration: 0.4, ease: "power2.in", onUpdate: applyL2 });
+    // Hold retracted
+    timeline4.to({}, { duration: 0.3 });
+    // Extend back down
+    timeline4.to(l2State, { sy: 1, duration: 0.4, ease: "power2.out", onUpdate: applyL2 });
+  }
 });
 
 onBeforeUnmount(() => {
@@ -70,6 +116,10 @@ onBeforeUnmount(() => {
   timeline = null;
   timeline2?.kill();
   timeline2 = null;
+  timeline3?.kill();
+  timeline3 = null;
+  timeline4?.kill();
+  timeline4 = null;
 });
 </script>
 
@@ -86,6 +136,9 @@ onBeforeUnmount(() => {
     <defs>
       <clipPath id="portal-right-clip">
         <rect x="155" y="1" width="44" height="90" />
+      </clipPath>
+      <clipPath id="stem-clip">
+        <rect x="118" y="37" width="9.984" height="47.488" />
       </clipPath>
     </defs>
 
@@ -120,6 +173,15 @@ onBeforeUnmount(() => {
     <g id="stem-shared">
       <path d="M118 84.488V37H127.984V84.488H118Z" fill="currentColor" />
     </g>
+    <rect
+      id="stem-pulse"
+      x="118"
+      y="30"
+      width="9.984"
+      height="6"
+      clip-path="url(#stem-clip)"
+      style="fill: var(--color-background-100, #ffffff)"
+    />
     <g id="portal-right-top-line">
       <path d="M157 1H197" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </g>
