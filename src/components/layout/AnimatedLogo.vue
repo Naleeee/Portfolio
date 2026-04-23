@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 
 const svgRef = ref<SVGSVGElement | null>(null);
 let timeline: gsap.core.Timeline | null = null;
+let timeline2: gsap.core.Timeline | null = null;
 
 const prefersReducedMotion =
   typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
@@ -11,17 +12,23 @@ const prefersReducedMotion =
 onMounted(() => {
   if (!svgRef.value || prefersReducedMotion) return;
 
-  const a1 = svgRef.value.querySelector("#letter-a1");
-  const e1 = svgRef.value.querySelector("#letter-e1");
+  const a1 = svgRef.value.querySelector("#letter-a1") as SVGGElement;
+  const e1 = svgRef.value.querySelector("#letter-e1") as SVGGElement;
+  const a2Top = svgRef.value.querySelector("#letter-a2-top") as SVGGElement;
+  const a2Mid = svgRef.value.querySelector("#letter-a2-mid") as SVGGElement;
+  const a2Bot = svgRef.value.querySelector("#letter-a2-bottom") as SVGGElement;
 
-  if (!a1 || !e1) return;
+  if (!a1 || !e1 || !a2Top || !a2Mid || !a2Bot) return;
 
-  // a1 center: x~66 y~30, e1 center: x~66 y~74
-  const swapDistance = 44;
+  // --- a1 ↔ e1 page-flip swap ---
+  const state = { t: 0 };
 
-  // Transform origin at each letter's own center for the flip
-  gsap.set(a1, { svgOrigin: "66 30" });
-  gsap.set(e1, { svgOrigin: "66 74" });
+  function applyFlips() {
+    const t = state.t;
+    const s = 1 - 2 * t;
+    a1.setAttribute("transform", `translate(${130.2 * t}, ${104 * t}) scale(${s}, ${s})`);
+    e1.setAttribute("transform", `translate(${132.7 * t}, ${104 * t}) scale(${s}, ${s})`);
+  }
 
   timeline = gsap.timeline({
     repeat: -1,
@@ -29,53 +36,40 @@ onMounted(() => {
     delay: 2,
   });
 
-  // Swap: slide down/up + flip vertically (both at once)
-  timeline.to(
-    a1,
-    {
-      y: swapDistance,
-      scaleY: -1,
-      duration: 0.6,
-      ease: "power2.inOut",
-    },
-    0,
-  );
-  timeline.to(
-    e1,
-    {
-      y: -swapDistance,
-      scaleY: -1,
-      duration: 0.6,
-      ease: "power2.inOut",
-    },
-    0,
-  );
-
-  // Hold swapped
+  timeline.to(state, { t: 1, duration: 0.6, ease: "power2.inOut", onUpdate: applyFlips }, 0);
   timeline.to({}, { duration: 2 });
+  timeline.to(state, { t: 0, duration: 0.6, ease: "power2.inOut", onUpdate: applyFlips });
 
-  // Swap back: slide + unflip
-  timeline.to(a1, {
-    y: 0,
-    scaleY: 1,
-    duration: 0.6,
-    ease: "power2.inOut",
+  // --- Right portal: falling 'a' pieces ---
+  const fall = 100;
+
+  timeline2 = gsap.timeline({
+    repeat: -1,
+    repeatDelay: 3,
+    delay: 3,
   });
-  timeline.to(
-    e1,
-    {
-      y: 0,
-      scaleY: 1,
-      duration: 0.6,
-      ease: "power2.inOut",
-    },
-    "<",
-  );
+
+  // Fall down with stagger
+  timeline2.to(a2Top, { y: fall, duration: 0.4, ease: "power2.in" }, 0);
+  timeline2.to(a2Mid, { y: fall, duration: 0.4, ease: "power2.in" }, 0.08);
+  timeline2.to(a2Bot, { y: fall, duration: 0.4, ease: "power2.in" }, 0.16);
+
+  // Snap above (clipped)
+  timeline2.set(a2Top, { y: -fall }, 0.7);
+  timeline2.set(a2Mid, { y: -fall }, 0.7);
+  timeline2.set(a2Bot, { y: -fall }, 0.7);
+
+  // Fall back into place with stagger
+  timeline2.to(a2Top, { y: 0, duration: 0.5, ease: "power2.out" }, 0.8);
+  timeline2.to(a2Mid, { y: 0, duration: 0.5, ease: "power2.out" }, 0.9);
+  timeline2.to(a2Bot, { y: 0, duration: 0.5, ease: "power2.out" }, 1.0);
 });
 
 onBeforeUnmount(() => {
   timeline?.kill();
   timeline = null;
+  timeline2?.kill();
+  timeline2 = null;
 });
 </script>
 
@@ -89,6 +83,12 @@ onBeforeUnmount(() => {
     xmlns="http://www.w3.org/2000/svg"
     class="overflow-visible"
   >
+    <defs>
+      <clipPath id="portal-right-clip">
+        <rect x="155" y="1" width="44" height="90" />
+      </clipPath>
+    </defs>
+
     <!-- NATHAN (top row) -->
     <g id="letter-N">
       <path
@@ -123,27 +123,29 @@ onBeforeUnmount(() => {
     <g id="portal-right-top-line">
       <path d="M157 1H197" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </g>
-    <g id="letter-a2-top">
-      <path
-        fill-rule="evenodd"
-        clip-rule="evenodd"
-        d="M184.36 14.6654V18.944H193.704V0H184.936H183.72H167.43C167.377 0.0210724 167.324 0.0424061 167.272 0.0639992C165.096 0.917334 163.496 2.112 162.472 3.648C161.491 5.184 161 6.976 161 9.024C161 10.9867 161.512 12.7573 162.536 14.336C163.56 15.9147 165.032 17.1733 166.952 18.112C168.872 19.008 171.176 19.456 173.864 19.456C176.893 19.456 179.368 18.88 181.288 17.728C182.584 16.9502 183.608 15.9294 184.36 14.6654ZM183.72 8.064V4.544H176.872C174.525 4.544 172.904 4.928 172.008 5.696C171.155 6.464 170.728 7.424 170.728 8.576C170.728 9.856 171.219 10.88 172.2 11.648C173.224 12.3733 174.611 12.736 176.36 12.736C178.024 12.736 179.517 12.352 180.84 11.584C182.163 10.7733 183.123 9.6 183.72 8.064Z"
-        fill="currentColor"
-      />
-    </g>
-    <g id="letter-a2-mid">
-      <path
-        d="M184.36 63.4001V56.6801L183.72 55.2081V43.1761C183.72 41.0427 183.059 39.3787 181.736 38.1841C180.456 36.9894 178.472 36.3921 175.784 36.3921C173.949 36.3921 172.136 36.6907 170.344 37.2881C168.595 37.8427 167.101 38.6107 165.864 39.5921L162.28 32.6161C164.157 31.2934 166.419 30.2694 169.064 29.5441C171.709 28.8187 174.397 28.4561 177.128 28.4561C182.376 28.4561 186.451 29.6934 189.352 32.1681C192.253 34.6427 193.704 38.5041 193.704 43.7521V63.4001H184.36ZM173.864 63.9121C171.176 63.9121 168.872 63.4641 166.952 62.5681C165.032 61.6294 163.56 60.3707 162.536 58.7921C161.512 57.2134 161 55.4427 161 53.4801C161 51.4321 161.491 49.6401 162.472 48.1041C163.496 46.5681 165.096 45.3734 167.272 44.5201C169.448 43.6241 172.285 43.1761 175.784 43.1761H184.936V49.0001H176.872C174.525 49.0001 172.904 49.3841 172.008 50.1521C171.155 50.9201 170.728 51.8801 170.728 53.0321C170.728 54.3121 171.219 55.3361 172.2 56.1041C173.224 56.8294 174.611 57.1921 176.36 57.1921C178.024 57.1921 179.517 56.8081 180.84 56.0401C182.163 55.2294 183.123 54.0561 183.72 52.5201L185.256 57.1281C184.531 59.3467 183.208 61.0321 181.288 62.1841C179.368 63.3361 176.893 63.9121 173.864 63.9121Z"
-        fill="currentColor"
-      />
-    </g>
-    <g id="letter-a2-bottom">
-      <path
-        fill-rule="evenodd"
-        clip-rule="evenodd"
-        d="M184.936 92H193.704V88.2081C193.704 82.9601 192.254 79.0988 189.352 76.6241C186.451 74.1494 182.376 72.9121 177.128 72.9121C174.398 72.9121 171.71 73.2748 169.064 74.0001C166.419 74.7254 164.158 75.7494 162.28 77.0721L165.864 84.0481C167.102 83.0668 168.595 82.2988 170.344 81.7441C172.136 81.1468 173.95 80.8481 175.784 80.8481C178.472 80.8481 180.456 81.4454 181.736 82.6401C183.059 83.8348 183.72 85.4988 183.72 87.6321H175.784C172.286 87.6321 169.448 88.0801 167.272 88.9761C165.368 89.7228 163.905 90.7307 162.883 92H183.72H184.936Z"
-        fill="currentColor"
-      />
+    <g clip-path="url(#portal-right-clip)">
+      <g id="letter-a2-top">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M184.36 14.6654V18.944H193.704V0H184.936H183.72H167.43C167.377 0.0210724 167.324 0.0424061 167.272 0.0639992C165.096 0.917334 163.496 2.112 162.472 3.648C161.491 5.184 161 6.976 161 9.024C161 10.9867 161.512 12.7573 162.536 14.336C163.56 15.9147 165.032 17.1733 166.952 18.112C168.872 19.008 171.176 19.456 173.864 19.456C176.893 19.456 179.368 18.88 181.288 17.728C182.584 16.9502 183.608 15.9294 184.36 14.6654ZM183.72 8.064V4.544H176.872C174.525 4.544 172.904 4.928 172.008 5.696C171.155 6.464 170.728 7.424 170.728 8.576C170.728 9.856 171.219 10.88 172.2 11.648C173.224 12.3733 174.611 12.736 176.36 12.736C178.024 12.736 179.517 12.352 180.84 11.584C182.163 10.7733 183.123 9.6 183.72 8.064Z"
+          fill="currentColor"
+        />
+      </g>
+      <g id="letter-a2-mid">
+        <path
+          d="M184.36 63.4001V56.6801L183.72 55.2081V43.1761C183.72 41.0427 183.059 39.3787 181.736 38.1841C180.456 36.9894 178.472 36.3921 175.784 36.3921C173.949 36.3921 172.136 36.6907 170.344 37.2881C168.595 37.8427 167.101 38.6107 165.864 39.5921L162.28 32.6161C164.157 31.2934 166.419 30.2694 169.064 29.5441C171.709 28.8187 174.397 28.4561 177.128 28.4561C182.376 28.4561 186.451 29.6934 189.352 32.1681C192.253 34.6427 193.704 38.5041 193.704 43.7521V63.4001H184.36ZM173.864 63.9121C171.176 63.9121 168.872 63.4641 166.952 62.5681C165.032 61.6294 163.56 60.3707 162.536 58.7921C161.512 57.2134 161 55.4427 161 53.4801C161 51.4321 161.491 49.6401 162.472 48.1041C163.496 46.5681 165.096 45.3734 167.272 44.5201C169.448 43.6241 172.285 43.1761 175.784 43.1761H184.936V49.0001H176.872C174.525 49.0001 172.904 49.3841 172.008 50.1521C171.155 50.9201 170.728 51.8801 170.728 53.0321C170.728 54.3121 171.219 55.3361 172.2 56.1041C173.224 56.8294 174.611 57.1921 176.36 57.1921C178.024 57.1921 179.517 56.8081 180.84 56.0401C182.163 55.2294 183.123 54.0561 183.72 52.5201L185.256 57.1281C184.531 59.3467 183.208 61.0321 181.288 62.1841C179.368 63.3361 176.893 63.9121 173.864 63.9121Z"
+          fill="currentColor"
+        />
+      </g>
+      <g id="letter-a2-bottom">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M184.936 92H193.704V88.2081C193.704 82.9601 192.254 79.0988 189.352 76.6241C186.451 74.1494 182.376 72.9121 177.128 72.9121C174.398 72.9121 171.71 73.2748 169.064 74.0001C166.419 74.7254 164.158 75.7494 162.28 77.0721L165.864 84.0481C167.102 83.0668 168.595 82.2988 170.344 81.7441C172.136 81.1468 173.95 80.8481 175.784 80.8481C178.472 80.8481 180.456 81.4454 181.736 82.6401C183.059 83.8348 183.72 85.4988 183.72 87.6321H175.784C172.286 87.6321 169.448 88.0801 167.272 88.9761C165.368 89.7228 163.905 90.7307 162.883 92H183.72H184.936Z"
+          fill="currentColor"
+        />
+      </g>
     </g>
     <g id="portal-right-bottom-line">
       <path d="M157 91H197" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
