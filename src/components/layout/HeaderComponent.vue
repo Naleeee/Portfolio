@@ -2,7 +2,7 @@
 import { ref, watch, onMounted, onBeforeUnmount } from "vue";
 import { useRouter } from "vue-router";
 import { IconDownload, IconSun, IconMoon } from "@tabler/icons-vue";
-import LogoName from "@/assets/images/LogoName.svg";
+import AnimatedLogo from "@/components/layout/AnimatedLogo.vue";
 import { useDarkMode } from "@/composables/useDarkMode";
 import { useLocale } from "@/composables/useLocale";
 
@@ -68,7 +68,7 @@ onBeforeUnmount(() => {
     <div class="page-container flex h-[70px] flex-row items-center">
       <div class="flex h-[4vh] w-full items-center">
         <router-link to="/" aria-label="Nathan LEMALE — Home">
-          <img :src="LogoName" alt="Nathan LEMALE" class="dark:invert" />
+          <AnimatedLogo class="h-[4vh] w-auto text-black dark:text-white" />
         </router-link>
       </div>
 
