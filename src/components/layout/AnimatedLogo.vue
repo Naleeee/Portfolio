@@ -34,8 +34,8 @@ onMounted(() => {
 
   timeline = gsap.timeline({
     repeat: -1,
-    repeatDelay: 4,
-    delay: 2,
+    repeatDelay: 7,
+    delay: 3,
   });
 
   timeline.to(state, { t: 1, duration: 0.6, ease: "power2.inOut", onUpdate: applyFlips }, 0);
@@ -47,8 +47,8 @@ onMounted(() => {
 
   timeline2 = gsap.timeline({
     repeat: -1,
-    repeatDelay: 3,
-    delay: 3,
+    repeatDelay: 18,
+    delay: 6,
   });
 
   // Fall down with stagger
@@ -72,8 +72,8 @@ onMounted(() => {
   if (stemPulse) {
     timeline3 = gsap.timeline({
       repeat: -1,
-      repeatDelay: 5,
-      delay: 4,
+      repeatDelay: 3,
+      delay: 2,
     });
 
     // Notch travels from above stem to below (clipped to stem area)
@@ -98,8 +98,8 @@ onMounted(() => {
 
     timeline4 = gsap.timeline({
       repeat: -1,
-      repeatDelay: 5,
-      delay: 5,
+      repeatDelay: 12,
+      delay: 8,
     });
 
     // Retract upward
