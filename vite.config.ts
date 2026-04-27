@@ -23,9 +23,9 @@ export default defineConfig(({ mode }) => ({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          gsap: ['gsap', 'gsap/ScrollTrigger', 'gsap/SplitText'],
-          vue: ['vue', 'vue-router'],
+        manualChunks(id) {
+          if (id.includes('node_modules/gsap')) return 'gsap'
+          if (/node_modules\/(vue|vue-router)\//.test(id)) return 'vue'
         },
       },
     },
