@@ -64,16 +64,16 @@ function openProject() {
           :text-class-name="'family-momcake font-bold uppercase'"
         />
         <p>{{ t("projects.bomberman.detailsText") }}</p>
-        <iframe
-          src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
-          title="Bomberman gameplay demo video"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-          loading="lazy"
-          class="aspect-video w-full rounded-2xl"
-        />
+        <!-- <iframe -->
+        <!--   src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH" -->
+        <!--   title="Bomberman gameplay demo video" -->
+        <!--   frameborder="0" -->
+        <!--   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;" -->
+        <!--   referrerpolicy="strict-origin-when-cross-origin" -->
+        <!--   allowfullscreen -->
+        <!--   loading="lazy" -->
+        <!--   class="aspect-video w-full rounded-2xl" -->
+        <!-- /> -->
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
