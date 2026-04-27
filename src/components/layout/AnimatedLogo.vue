@@ -77,11 +77,7 @@ onMounted(() => {
     });
 
     // Notch travels from above stem to below (clipped to stem area)
-    timeline3.fromTo(
-      stemPulse,
-      { attr: { y: 30 } },
-      { attr: { y: 88 }, duration: 0.8, ease: "power1.inOut" },
-    );
+    timeline3.fromTo(stemPulse, { attr: { y: 30 } }, { attr: { y: 88 }, duration: 0.8, ease: "power1.inOut" });
   }
 
   // --- l2 retract/extend ---
@@ -126,12 +122,12 @@ onBeforeUnmount(() => {
 <template>
   <svg
     ref="svgRef"
+    class="overflow-visible"
     width="121"
     height="40"
     viewBox="0 0 283 93"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    class="overflow-visible"
   >
     <defs>
       <clipPath id="portal-right-clip">

@@ -41,52 +41,52 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
         <ProjectCard
           class="md:col-span-4 md:row-span-2"
           :logo="MedaliLogo"
-          name="Medali"
           :description="t('projects.cards.medali')"
-          color="bg-medali-secondary"
-          route="medali"
           :hero="true"
           :delay="0"
+          name="Medali"
+          color="bg-medali-secondary"
+          route="medali"
         />
         <!-- Flare: top-right -->
         <ProjectCard
           class="md:col-span-2"
           :logo="FlareLogo"
-          name="Flare"
           :description="t('projects.cards.flare')"
+          :delay="100"
+          name="Flare"
           color="bg-flare-primary"
           route="flare"
-          :delay="100"
         />
         <!-- Dotfiles: below Flare -->
         <ProjectCard
           class="md:col-span-2"
           :logo="DotfilesLogo"
-          name="Dotfiles"
           :description="t('projects.cards.dotfiles')"
+          :delay="200"
+          name="Dotfiles"
           color="bg-dotfiles-secondary"
           route="dotfiles"
-          :delay="200"
         />
         <!-- Area 21: bottom-left -->
         <ProjectCard
           class="md:col-span-3"
           :logo="AreaLogo"
-          name="Area 21"
           :description="t('projects.cards.area21')"
+          :delay="300"
+          name="Area 21"
           color="bg-area-secondary"
           route="area-21"
-          :delay="300"
         />
         <!-- Bomberman: bottom-right -->
         <ProjectCard
           class="md:col-span-3"
           :logo="BombermanLogo"
-          name="Bomberman"
           :description="t('projects.cards.bomberman')"
+          :delay="400"
+          name="Bomberman"
           color="bg-bomberman-secondary"
           route="bomberman"
-          :delay="400"
         />
       </div>
     </div>

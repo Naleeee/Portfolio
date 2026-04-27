@@ -316,9 +316,9 @@ onBeforeUnmount(() => {
   >
     <canvas
       ref="canvasRef"
+      class="block"
       :width="props.size * 2"
       :height="props.size * 4"
-      class="block"
       :style="{ width: `${props.size}px`, height: `${props.size * 2}px` }"
     />
   </div>

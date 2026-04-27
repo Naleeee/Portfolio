@@ -33,11 +33,11 @@ import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
   <div class="flex flex-col">
     <ProjectHeader
       :key="$i18n.locale"
-      title="Medali"
       :description="t('projects.medali.description')"
       :role="t('projects.medali.role')"
       :duration="t('projects.medali.duration')"
       :illustration="MedaliIllustration"
+      title="Medali"
     >
       <AutoSlidingPictures
         :images="[
@@ -69,18 +69,18 @@ import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
           {{ paragraph }}
         </p>
         <BrowserFrame url="medali.fr/login">
-          <img :src="MedaliLogin" alt="Medali Login Page" class="block w-full border-0" />
+          <img class="block w-full border-0" :src="MedaliLogin" alt="Medali Login Page" />
         </BrowserFrame>
 
         <iframe
+          class="aspect-video w-full rounded-2xl"
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
           title="Medali product demo video"
           frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"
-          class="aspect-video w-full rounded-2xl"
         />
       </div>
       <div class="flex flex-col gap-4">
@@ -97,7 +97,7 @@ import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
       </div>
 
       <BrowserFrame url="medali.fr/admin">
-        <img :src="MedaliAdmin" alt="Medali admin page" class="block w-full border-0" />
+        <img class="block w-full border-0" :src="MedaliAdmin" alt="Medali admin page" />
       </BrowserFrame>
     </div>
   </div>

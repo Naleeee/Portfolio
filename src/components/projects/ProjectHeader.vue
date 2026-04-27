@@ -28,10 +28,10 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
         <div class="flex w-full flex-col gap-4">
           <div class="flex flex-col gap-2">
             <SplitText
-              tag="h1"
               class="!text-start !text-[3rem] font-bold md:!text-[4rem]"
               :text="props.title"
               :duration="0.5"
+              tag="h1"
             />
             <SplitText class="!text-start" :text="props.description" :delay="30" />
           </div>
@@ -51,15 +51,15 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
       <AnimatedContent
         v-if="props.illustrationType == 'image'"
         :distance="120"
-        direction="horizontal"
         :reverse="true"
         :duration="0.8"
-        ease="power3.out"
         :initial-opacity="0"
         :animate-opacity="true"
         :scale="0.97"
         :threshold="0.1"
         :delay="0"
+        direction="horizontal"
+        ease="power3.out"
       >
         <img
           class="shadow-elevated h-auto w-full rounded-2xl lg:w-[40vw]"

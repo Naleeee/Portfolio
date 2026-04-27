@@ -100,7 +100,7 @@ onBeforeUnmount(() => {
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
           <router-link class="nav-link py-2" to="/" @click="closeMenu">{{ $t("nav.home") }}</router-link>
-          <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToProjects">
+          <button class="nav-link cursor-pointer py-2 font-[Montserrat]" type="button" @click="goToProjects">
             {{ $t("nav.projects") }}
           </button>
           <router-link class="nav-link py-2" to="/about" @click="closeMenu">{{ $t("nav.about") }}</router-link>
@@ -111,25 +111,25 @@ onBeforeUnmount(() => {
           >
             {{ $t("nav.resume") }}
             <IconDownload
+              class="transition-transform duration-300 group-hover:translate-y-0.5"
               :size="16"
               stroke-width="2"
-              class="transition-transform duration-300 group-hover:translate-y-0.5"
             />
           </a>
           <div class="flex items-center gap-1">
             <button
-              type="button"
-              :aria-label="isDark ? $t('theme.light') : $t('theme.dark')"
               class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 transition-colors duration-300"
+              :aria-label="isDark ? $t('theme.light') : $t('theme.dark')"
+              type="button"
               @click="toggleDark"
             >
               <IconMoon v-if="!isDark" :size="20" stroke-width="1.5" />
               <IconSun v-else :size="20" stroke-width="1.5" />
             </button>
             <button
+              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 text-lg leading-none transition-colors duration-300"
               type="button"
               aria-label="Toggle language"
-              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 text-lg leading-none transition-colors duration-300"
               @click="toggleLocale"
             >
               <!-- French flag -->

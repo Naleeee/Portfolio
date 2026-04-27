@@ -25,11 +25,11 @@ function setActiveExperience(index: number) {
         <div :key="activeExperience" class="flex w-full flex-col items-center gap-7">
           <a
             v-if="logoUrl"
+            class="transition-transform duration-300 ease-in-out hover:scale-105"
             :href="currentExperience.link"
+            :aria-label="`Visit ${currentExperience.company} website`"
             target="_blank"
             rel="noopener noreferrer"
-            :aria-label="`Visit ${currentExperience.company} website`"
-            class="transition-transform duration-300 ease-in-out hover:scale-105"
           >
             <img
               class="max-h-[200px] max-w-full min-w-[120px] object-contain"

@@ -76,13 +76,13 @@ onMounted(() => {
         </FadeContent>
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
-          <SplitText tag="h1" class="!text-start !text-4xl font-bold" :text="t('about.heading')" :duration="0.5" />
+          <SplitText class="!text-start !text-4xl font-bold" :text="t('about.heading')" :duration="0.5" tag="h1" />
           <i18n-t keypath="about.bio1" tag="p">
             <template #developer>
-              <DecryptedText :text="t('about.developer')" :speed="90" sequential animate-on="view" class="font-bold" />
+              <DecryptedText class="font-bold" :text="t('about.developer')" :speed="90" sequential animate-on="view" />
             </template>
             <template #technology>
-              <DecryptedText :text="t('about.technology')" :speed="90" sequential animate-on="view" class="font-bold" />
+              <DecryptedText class="font-bold" :text="t('about.technology')" :speed="90" sequential animate-on="view" />
             </template>
             <template #computing>
               <strong>{{ t("about.computing") }}</strong>
@@ -97,7 +97,7 @@ onMounted(() => {
       </div>
       <i18n-t keypath="about.bio3" tag="p">
         <template #possibilities>
-          <DecryptedText :text="t('about.possibilities')" :speed="90" sequential animate-on="view" class="font-bold" />
+          <DecryptedText class="font-bold" :text="t('about.possibilities')" :speed="90" sequential animate-on="view" />
         </template>
       </i18n-t>
     </div>

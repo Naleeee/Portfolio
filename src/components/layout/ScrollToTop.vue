@@ -25,9 +25,9 @@ onBeforeUnmount(() => {
   <Transition name="fade">
     <button
       v-if="visible"
+      class="bg-primary-400 hover:bg-primary-400/80 fixed right-6 bottom-6 z-40 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full text-white shadow-lg transition-all duration-300 hover:scale-110"
       type="button"
       aria-label="Scroll to top"
-      class="bg-primary-400 hover:bg-primary-400/80 fixed right-6 bottom-6 z-40 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full text-white shadow-lg transition-all duration-300 hover:scale-110"
       @click="scrollToTop"
     >
       <IconArrowUp :size="24" stroke-width="2" />

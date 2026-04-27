@@ -10,8 +10,8 @@ import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
         {{ $t("cta.heading") }} <span class="text-primary-400 italic">{{ $t("cta.headingHighlight") }}</span>
       </h2>
       <a
-        href="mailto:nthn.lemale@gmail.com"
         class="group text-text-primary inline-flex items-center gap-2 text-xl font-semibold md:text-2xl"
+        href="mailto:nthn.lemale@gmail.com"
       >
         <span
           class="from-primary-400 to-primary-400 bg-gradient-to-r bg-[length:0%_2px] bg-left-bottom bg-no-repeat transition-[background-size] duration-300 group-hover:bg-[length:100%_2px]"
@@ -22,20 +22,20 @@ import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
       </a>
       <div class="flex items-center gap-4">
         <a
+          class="text-subtitle hover:text-text-primary p-2 transition-colors"
           href="https://github.com/Naleeee"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub profile"
-          class="text-subtitle hover:text-text-primary p-2 transition-colors"
         >
           <IconBrandGithub :size="28" stroke-width="1.5" />
         </a>
         <a
+          class="text-subtitle hover:text-text-primary p-2 transition-colors"
           href="https://www.linkedin.com/in/nathan-lemale/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn profile"
-          class="text-subtitle hover:text-text-primary p-2 transition-colors"
         >
           <IconBrandLinkedin :size="28" stroke-width="1.5" />
         </a>

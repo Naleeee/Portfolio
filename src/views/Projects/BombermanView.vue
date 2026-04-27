@@ -31,11 +31,11 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       :key="$i18n.locale"
-      title="Bomberman"
       :description="t('projects.bomberman.description')"
       :role="t('projects.bomberman.role')"
       :duration="t('projects.bomberman.duration')"
       :illustration="Preview"
+      title="Bomberman"
       illustration-type="video"
     >
       <AutoSlidingPictures
@@ -87,7 +87,7 @@ function openProject() {
           <p>{{ t("projects.bomberman.designText") }}</p>
         </div>
       </div>
-      <img :src="GameIntro" alt="Bomberman game intro" class="shadow-elevated rounded-2xl" />
+      <img class="shadow-elevated rounded-2xl" :src="GameIntro" alt="Bomberman game intro" />
       <video class="shadow-elevated h-auto w-full rounded-2xl" autoplay loop muted playsinline preload="metadata">
         <source :src="Gameplay" type="video/mp4" />
       </video>

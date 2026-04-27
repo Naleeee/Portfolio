@@ -32,12 +32,12 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       :key="$i18n.locale"
-      title="Dotfiles"
       :description="t('projects.dotfiles.description')"
       :role="t('projects.dotfiles.role')"
       :duration="t('projects.dotfiles.duration')"
       :illustration="DotfilesPreview"
       :illustration-type="'video'"
+      title="Dotfiles"
     >
       <AutoSlidingPictures
         :images="[
@@ -66,7 +66,7 @@ function openProject() {
         />
         <p>{{ t("projects.dotfiles.detailsText") }}</p>
         <BrowserFrame>
-          <img :src="TmuxPreview" alt="Tmux preview" class="block w-full border-0" />
+          <img class="block w-full border-0" :src="TmuxPreview" alt="Tmux preview" />
         </BrowserFrame>
       </div>
       <div class="flex flex-col gap-4">
@@ -95,7 +95,7 @@ function openProject() {
       </div>
 
       <BrowserFrame>
-        <img :src="NeovimPreview" alt="Neovim preview" class="block w-full border-0" />
+        <img class="block w-full border-0" :src="NeovimPreview" alt="Neovim preview" />
       </BrowserFrame>
     </div>
   </div>
