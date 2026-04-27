@@ -30,11 +30,11 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       :key="$i18n.locale"
-      title="Flare"
       :description="t('projects.flare.description')"
       :role="t('projects.flare.role')"
       :duration="t('projects.flare.duration')"
       :illustration="FlareLogo"
+      title="Flare"
     >
       <AutoSlidingPictures
         :images="[
@@ -61,14 +61,14 @@ function openProject() {
         />
         <p v-for="(paragraph, i) in t('projects.flare.detailsText').split('|')" :key="i">{{ paragraph }}</p>
         <iframe
+          class="aspect-video w-full rounded-2xl"
           src="https://www.youtube.com/embed/qgHc6x0Rla4?si=NofD1YfFMaWvS7OV"
           title="Flare gameplay demo video"
           frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"
-          class="aspect-video w-full rounded-2xl"
         />
       </div>
       <div class="flex flex-col gap-4">
@@ -83,7 +83,7 @@ function openProject() {
           <p>{{ t("projects.flare.storyText") }}</p>
         </div>
         <div class="flex flex-col justify-center gap-4 md:flex-row">
-          <img :src="MapPreview" alt="Map preview" class="shadow-elevated w-full rounded-2xl md:max-w-[70%]" />
+          <img class="shadow-elevated w-full rounded-2xl md:max-w-[70%]" :src="MapPreview" alt="Map preview" />
           <video class="shadow-elevated rounded-2xl md:max-w-[30%]" autoplay loop muted playsinline preload="metadata">
             <source :src="PlayerPreview" type="video/mp4" />
           </video>

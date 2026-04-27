@@ -17,7 +17,6 @@ const props = withDefaults(defineProps<ExperienceRowProps>(), {
 
 <template>
   <button
-    type="button"
     :class="[
       'group flex min-h-[48px] w-full cursor-pointer items-center justify-center transition-colors duration-300 hover:bg-gray-50 dark:hover:bg-white/5',
       'flex-row',
@@ -25,6 +24,7 @@ const props = withDefaults(defineProps<ExperienceRowProps>(), {
         ? 'bg-primary-400/10 border-primary-400 border-l-2'
         : 'border-l-2 border-transparent bg-transparent',
     ]"
+    type="button"
     @click="$emit('click')"
   >
     <div

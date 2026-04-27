@@ -34,11 +34,11 @@ function openProject() {
   <div class="flex flex-col">
     <ProjectHeader
       :key="$i18n.locale"
-      title="Area 21"
       :description="t('projects.area21.description')"
       :role="t('projects.area21.role')"
       :duration="t('projects.area21.duration')"
       :illustration="WhatIsAnArea"
+      title="Area 21"
     >
       <AutoSlidingPictures
         :images="[
@@ -84,7 +84,7 @@ function openProject() {
       </div>
 
       <BrowserFrame url="area-21.app">
-        <img :src="WebPreview" alt="Web preview" class="block w-full border-0" />
+        <img class="block w-full border-0" :src="WebPreview" alt="Web preview" />
       </BrowserFrame>
     </div>
   </div>

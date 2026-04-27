@@ -24,14 +24,33 @@ function closeMenu() {
   menuOpen.value = false;
 }
 
+function scrollToId(id: string, retries = 30) {
+  const el = document.getElementById(id);
+  if (el) {
+    el.scrollIntoView({ behavior: "smooth" });
+  } else if (retries > 0) {
+    setTimeout(() => scrollToId(id, retries - 1), 50);
+  }
+}
+
 async function goToProjects() {
   closeMenu();
   if (router.currentRoute.value.name !== "Home") {
     await router.push({ name: "Home" });
   }
+  setTimeout(() => scrollToId("projects"), 50);
+}
+
+async function goToHome(e?: MouseEvent) {
+  closeMenu();
+  if (router.currentRoute.value.name !== "Home") {
+    e?.preventDefault();
+    await router.push({ name: "Home" });
+  } else {
+    e?.preventDefault();
+  }
   setTimeout(() => {
-    const el = document.getElementById("projects");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }, 100);
 }
 
@@ -67,9 +86,9 @@ onBeforeUnmount(() => {
   >
     <div class="page-container flex h-[70px] flex-row items-center">
       <div class="flex h-[4vh] w-full items-center">
-        <router-link to="/" aria-label="Nathan LEMALE — Home">
+        <a href="/" aria-label="Nathan LEMALE — Home" @click="goToHome">
           <AnimatedLogo class="h-[4vh] w-auto text-black dark:text-white" />
-        </router-link>
+        </a>
       </div>
 
       <button
@@ -99,8 +118,10 @@ onBeforeUnmount(() => {
           class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
-          <router-link class="nav-link py-2" to="/" @click="closeMenu">{{ $t("nav.home") }}</router-link>
-          <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToProjects">
+          <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToHome">
+            {{ $t("nav.home") }}
+          </button>
+          <button class="nav-link cursor-pointer py-2 font-[Montserrat]" type="button" @click="goToProjects">
             {{ $t("nav.projects") }}
           </button>
           <router-link class="nav-link py-2" to="/about" @click="closeMenu">{{ $t("nav.about") }}</router-link>
@@ -111,25 +132,25 @@ onBeforeUnmount(() => {
           >
             {{ $t("nav.resume") }}
             <IconDownload
+              class="transition-transform duration-300 group-hover:translate-y-0.5"
               :size="16"
               stroke-width="2"
-              class="transition-transform duration-300 group-hover:translate-y-0.5"
             />
           </a>
           <div class="flex items-center gap-1">
             <button
-              type="button"
-              :aria-label="isDark ? $t('theme.light') : $t('theme.dark')"
               class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 transition-colors duration-300"
+              :aria-label="isDark ? $t('theme.light') : $t('theme.dark')"
+              type="button"
               @click="toggleDark"
             >
               <IconMoon v-if="!isDark" :size="20" stroke-width="1.5" />
               <IconSun v-else :size="20" stroke-width="1.5" />
             </button>
             <button
+              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 text-lg leading-none transition-colors duration-300"
               type="button"
               aria-label="Toggle language"
-              class="hover:bg-secondary-300/10 cursor-pointer rounded-full p-2 text-lg leading-none transition-colors duration-300"
               @click="toggleLocale"
             >
               <!-- French flag -->

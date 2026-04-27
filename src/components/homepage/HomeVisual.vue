@@ -43,15 +43,15 @@ function scrollToProjects() {
     >
       <AnimatedContent
         :distance="120"
-        direction="horizontal"
         :reverse="false"
         :duration="0.8"
-        ease="power3.out"
         :initial-opacity="0"
         :animate-opacity="true"
         :scale="0.97"
         :threshold="0.1"
         :delay="0"
+        direction="horizontal"
+        ease="power3.out"
       >
         <img
           class="img-skeleton shadow-elevated h-auto w-full cursor-pointer rounded-2xl ring-1 ring-black/5 transition-all duration-500 hover:scale-[1.03] hover:-rotate-1 hover:shadow-[0_20px_60px_-20px_rgba(69,80,95,0.2)] lg:w-[30vw]"
@@ -62,31 +62,31 @@ function scrollToProjects() {
       </AnimatedContent>
       <div class="flex w-full max-w-[600px] flex-col gap-4">
         <TextType
-          as="h1"
+          class="text-xl font-extrabold uppercase md:text-4xl"
           :text="tm('hero.typing') as string[]"
           :typing-speed="75"
           :pause-duration="1500"
           :show-cursor="true"
-          cursor-character="_"
           :text-colors="['var(--color-secondary-300)']"
-          class="text-xl font-extrabold uppercase md:text-4xl"
+          as="h1"
+          cursor-character="_"
         />
         <hr class="border-secondary-300 border-t-0.5" />
 
         <i18n-t keypath="hero.description1" tag="p">
           <template #developer>
-            <DecryptedText :text="t('hero.developer')" :speed="90" class="font-bold" sequential animate-on="view" />
+            <DecryptedText class="font-bold" :text="t('hero.developer')" :speed="90" sequential animate-on="view" />
           </template>
           <template #curiosity>
-            <DecryptedText :text="t('hero.curiosity')" :speed="90" class="font-bold" sequential animate-on="view" />
+            <DecryptedText class="font-bold" :text="t('hero.curiosity')" :speed="90" sequential animate-on="view" />
           </template>
         </i18n-t>
         <i18n-t keypath="hero.description2" tag="p">
           <template #epitech>
-            <DecryptedText :text="t('hero.epitech')" :speed="90" class="font-bold" sequential animate-on="view" />
+            <DecryptedText class="font-bold" :text="t('hero.epitech')" :speed="90" sequential animate-on="view" />
           </template>
           <template #company>
-            <DecryptedText :text="t('hero.company')" :speed="90" class="font-bold" sequential animate-on="view" />
+            <DecryptedText class="font-bold" :text="t('hero.company')" :speed="90" sequential animate-on="view" />
           </template>
         </i18n-t>
         <p>{{ t("hero.techTitle") }}</p>
@@ -124,7 +124,7 @@ function scrollToProjects() {
 
     <!-- Scroll indicator -->
     <div class="pointer-events-none absolute bottom-6 left-1/2 hidden -translate-x-1/2 lg:block" aria-hidden="true">
-      <IconChevronDown :size="28" stroke-width="1.5" class="text-subtitle animate-bounce" />
+      <IconChevronDown class="text-subtitle animate-bounce" :size="28" stroke-width="1.5" />
     </div>
   </section>
 </template>

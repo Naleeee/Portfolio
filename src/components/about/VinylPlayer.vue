@@ -109,7 +109,7 @@ onBeforeUnmount(() => {
           backgroundColor: props.labelColor,
         }"
       >
-        <img v-if="props.albumArt" :src="props.albumArt" alt="" class="h-full w-full object-cover" />
+        <img v-if="props.albumArt" class="h-full w-full object-cover" :src="props.albumArt" alt="" />
         <div v-else class="h-3 w-3 rounded-full bg-black/30" />
       </div>
 
