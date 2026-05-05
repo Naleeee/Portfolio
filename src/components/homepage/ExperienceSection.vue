@@ -32,7 +32,7 @@ function setActiveExperience(index: number) {
             rel="noopener noreferrer"
           >
             <img
-              class="max-h-[200px] max-w-full min-w-[120px] object-contain"
+              class="max-h-50 max-w-full min-w-30 object-contain"
               :class="{ 'dark:invert': currentExperience.logoDarkInvert }"
               :src="logoUrl"
               :alt="currentExperience.company + ' logo'"
@@ -41,7 +41,9 @@ function setActiveExperience(index: number) {
 
           <div class="flex h-full w-full flex-col gap-5">
             <h2 class="text-xl font-semibold">{{ t(`experiences.${currentExperience.key}.title`) }}</h2>
-            <p class="text-base leading-relaxed">{{ t(`experiences.${currentExperience.key}.description`) }}</p>
+            <p class="text-justify text-base leading-relaxed">
+              {{ t(`experiences.${currentExperience.key}.description`) }}
+            </p>
             <AutoSlidingPictures v-if="currentExperience.technos" :images="currentExperience.technos" />
             <div v-if="currentExperience.tags" class="flex w-full flex-wrap gap-2.5">
               <TagComponent v-for="(tag, idx) in currentExperience.tags" :key="idx" :title="tag" />
@@ -51,7 +53,7 @@ function setActiveExperience(index: number) {
       </Transition>
     </div>
 
-    <div class="flex w-full flex-col md:max-h-[520px] md:min-w-0 md:basis-2/3 md:overflow-y-auto">
+    <div class="flex w-full flex-col md:max-h-130 md:min-w-0 md:basis-2/3 md:overflow-y-auto">
       <ExperienceRow
         v-for="(experience, idx) in ExperiencesList"
         :key="experience.company + '-' + idx"

@@ -20,20 +20,20 @@ const currentYear = new Date().getFullYear();
             to="/"
             >{{ $t("nav.home") }}</router-link
           >
-          <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
+          <span class="bg-primary-400/40 mx-1 inline-block h-1 w-1 rounded-full" aria-hidden="true"></span>
           <router-link
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             to="/about"
             >{{ $t("nav.about") }}</router-link
           >
-          <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
+          <span class="bg-primary-400/40 mx-1 inline-block h-1 w-1 rounded-full" aria-hidden="true"></span>
           <a
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             href="/CV_EN_Nathan_LEMALE.pdf"
             download="CV Nathan LEMALE.pdf"
             >{{ $t("nav.resume") }}</a
           >
-          <span class="bg-primary-400/40 mx-1 inline-block h-[4px] w-[4px] rounded-full" aria-hidden="true"></span>
+          <span class="bg-primary-400/40 mx-1 inline-block h-1 w-1 rounded-full" aria-hidden="true"></span>
           <a
             class="!text-text-secondary/80 hover:!text-text-secondary px-3 py-1 text-sm transition-colors"
             href="mailto:nthn.lemale@gmail.com"

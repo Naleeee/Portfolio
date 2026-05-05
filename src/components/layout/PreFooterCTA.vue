@@ -7,14 +7,14 @@ import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-vue";
     <div class="page-container flex flex-col items-center gap-8 text-center">
       <p class="text-subtitle font-mono text-xs font-medium tracking-[0.3em] uppercase">{{ $t("cta.eyebrow") }}</p>
       <h2 class="font-momcake text-[clamp(2.5rem,7vw,6rem)] leading-tight font-bold tracking-tight">
-        {{ $t("cta.heading") }} <span class="text-primary-400 italic">{{ $t("cta.headingHighlight") }}</span>
+        {{ $t("cta.heading") }} <span class="text-primary-400 italic"><br />{{ $t("cta.headingHighlight") }}</span>
       </h2>
       <a
         class="group text-text-primary inline-flex items-center gap-2 text-xl font-semibold md:text-2xl"
         href="mailto:nthn.lemale@gmail.com"
       >
         <span
-          class="from-primary-400 to-primary-400 bg-gradient-to-r bg-[length:0%_2px] bg-left-bottom bg-no-repeat transition-[background-size] duration-300 group-hover:bg-[length:100%_2px]"
+          class="from-primary-400 to-primary-400 bg-linear-to-r bg-size-[0%_2px] bg-bottom-left bg-no-repeat transition-[background-size] duration-300 group-hover:bg-size-[100%_2px]"
         >
           nthn.lemale@gmail.com
         </span>

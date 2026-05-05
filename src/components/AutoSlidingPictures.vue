@@ -100,17 +100,17 @@ watch(
       <div
         v-for="(imgObj, idx) in visibleImages"
         :key="idx + '-' + imgObj.url"
-        class="mr-[10px] flex w-[80px] flex-shrink-0 flex-col items-center"
+        class="mr-2.5 flex w-20 flex-shrink-0 flex-col items-center"
       >
         <img
-          class="h-[70px] w-[70px] rounded-none object-cover shadow-none"
+          class="h-17.5 w-17.5 rounded-none object-cover shadow-none"
           :class="{ 'dark:invert': imgObj.darkInvert }"
           :src="imgObj.url"
           :alt="imgObj.name"
           width="70"
           height="70"
         />
-        <div class="mt-1 text-center text-[14px] font-medium">
+        <div class="mt-1 text-center text-sm font-medium">
           <p class="!text-sm">
             {{ imgObj.name }}
           </p>

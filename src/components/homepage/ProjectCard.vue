@@ -19,14 +19,14 @@ const props = withDefaults(defineProps<ProjectCardProps>(), {
 
 <template>
   <FadeContent
-    class="flex w-full flex-col gap-4 transition-transform duration-300 ease-in-out hover:scale-[1.02]"
+    class="flex w-full flex-col gap-4 transition-transform duration-300 ease-in-out hover:scale-102"
     :blur="true"
     :delay="props.delay"
   >
     <router-link class="flex h-full flex-col gap-4" :to="`/projects/${props.route}`">
       <div
         class="shadow-card flex w-full flex-col justify-center rounded-3xl p-[8%]"
-        :class="[props.color, props.hero ? 'aspect-[4/3] md:aspect-auto md:flex-1' : 'aspect-[4/3]']"
+        :class="[props.color, props.hero ? 'aspect-4/3 md:aspect-auto md:flex-1' : 'aspect-4/3']"
       >
         <img
           class="mx-auto max-h-[60%] w-auto max-w-full rounded-md object-contain"

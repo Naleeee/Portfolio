@@ -24,11 +24,11 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
     <div
       class="page-container flex w-full flex-col justify-start gap-6 py-16 md:py-20 lg:flex-row-reverse lg:items-center lg:justify-center lg:gap-20 lg:py-0"
     >
-      <div class="flex w-full flex-col gap-4 lg:max-w-[450px]">
+      <div class="flex w-full flex-col gap-4 lg:max-w-112.5">
         <div class="flex w-full flex-col gap-4">
           <div class="flex flex-col gap-2">
             <SplitText
-              class="!text-start !text-[3rem] font-bold md:!text-[4rem]"
+              class="!text-start !text-5xl font-bold md:!text-[4rem]"
               :text="props.title"
               :duration="0.5"
               tag="h1"
@@ -37,11 +37,11 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
           </div>
           <div class="flex flex-col gap-2">
             <div class="flex items-center gap-2">
-              <IconUser class="h-auto min-w-[40px]" stroke-width="1" />
+              <IconUser class="h-auto min-w-10" stroke-width="1" />
               <DecryptedText :text="props.role" :speed="90" sequential animate-on="view" use-original-chars-only />
             </div>
             <div class="flex items-center gap-2">
-              <IconClock class="h-auto min-w-[40px]" stroke-width="1" />
+              <IconClock class="h-auto min-w-10" stroke-width="1" />
               <DecryptedText :text="props.duration" :speed="90" sequential animate-on="view" use-original-chars-only />
             </div>
           </div>
