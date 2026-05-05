@@ -22,7 +22,7 @@ const yearsCoding = new Date().getFullYear() - 2020;
 
 const stats = [
   { value: yearsCoding, suffix: "+", labelKey: "about.statsYears" },
-  { value: 9, labelKey: "about.statsCountries" },
+  { value: 12, labelKey: "about.statsCountries" },
   { value: 5, labelKey: "about.statsProjects" },
 ];
 
@@ -69,14 +69,14 @@ onMounted(() => {
       <div class="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-16">
         <FadeContent :blur="true">
           <img
-            class="h-48 w-48 rounded-full object-cover md:h-[220px] md:w-[220px] xl:h-[300px] xl:w-[300px]"
+            class="h-48 w-48 rounded-full object-cover md:h-55 md:w-55 xl:h-75 xl:w-75"
             :src="BlossomLeft"
             alt="Nathan Lemale portrait"
           />
         </FadeContent>
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
-          <SplitText class="!text-start !text-4xl font-bold" :text="t('about.heading')" :duration="0.5" tag="h1" />
+          <SplitText class="text-start! text-4xl! font-bold" :text="t('about.heading')" :duration="0.5" tag="h1" />
           <i18n-t keypath="about.bio1" tag="p">
             <template #developer>
               <DecryptedText class="font-bold" :text="t('about.developer')" :speed="90" sequential animate-on="view" />
@@ -153,7 +153,7 @@ onMounted(() => {
               </div>
               <p class="text-sm leading-relaxed md:text-base">{{ t("about.musicText") }}</p>
             </div>
-            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
+            <div class="flex h-40 w-40 shrink-0 items-center justify-center">
               <VinylPlayer :album-art="TopIllustration" :size="140" />
             </div>
           </div>
@@ -195,7 +195,7 @@ onMounted(() => {
               </div>
               <p class="text-sm leading-relaxed md:text-base">{{ t("about.gamerText") }}</p>
             </div>
-            <div class="flex h-[160px] w-[160px] shrink-0 items-center justify-center">
+            <div class="flex h-40 w-40 shrink-0 items-center justify-center">
               <MiniTetris :size="70" :speed="80" />
             </div>
           </div>

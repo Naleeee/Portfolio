@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
-import { IconExternalLink } from "@tabler/icons-vue";
 
 const { t } = useI18n();
 useHead({ title: () => t("projects.area21.title") });
@@ -11,8 +10,6 @@ import WebPreview from "@/assets/images/Projects/Area21/WebPreview.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
-import BrowserFrame from "@/components/BrowserFrame.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import AndroidLogo from "@/assets/images/Projects/TechIcons/Android.svg?url";
@@ -24,10 +21,6 @@ import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
 import NextJsLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
 import ReactLogo from "@/assets/images/Projects/TechIcons/React.svg?url";
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
-
-function openProject() {
-  window.open("https://github.com/Naleeee/Area-21", "_blank");
-}
 </script>
 
 <template>
@@ -53,12 +46,6 @@ function openProject() {
           { url: FigmaLogo, name: 'Figma' },
         ]"
       />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        :title="t('projects.area21.cta')"
-        color-class="bg-area-primary text-text-secondary"
-        @click="openProject"
-      />
     </ProjectHeader>
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
@@ -83,9 +70,7 @@ function openProject() {
         </div>
       </div>
 
-      <BrowserFrame url="area-21.app">
-        <img class="block w-full border-0" :src="WebPreview" alt="Web preview" />
-      </BrowserFrame>
+      <img class="block w-full border-0" :src="WebPreview" alt="Web preview" />
     </div>
   </div>
 </template>

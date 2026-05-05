@@ -38,7 +38,7 @@ const props = withDefaults(defineProps<ExperienceRowProps>(), {
     </div>
 
     <div
-      class="flex h-full w-full flex-col items-start border-b border-gray-300 py-2 transition-colors duration-300 md:min-h-[65px] md:flex-row md:items-center md:justify-between md:gap-2.5 md:px-2.5"
+      class="flex h-full w-full flex-col items-start border-b border-gray-300 py-2 transition-colors duration-300 md:min-h-16.25 md:flex-row md:items-center md:justify-between md:gap-2.5 md:px-2.5"
     >
       <p class="font-momcake w-full text-start text-lg font-bold whitespace-nowrap md:text-xl xl:text-2xl">
         {{ props.companyName }}

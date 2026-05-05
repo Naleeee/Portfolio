@@ -84,7 +84,7 @@ onBeforeUnmount(() => {
         : 'bg-transparent'
     "
   >
-    <div class="page-container flex h-[70px] flex-row items-center">
+    <div class="page-container flex h-17.5 flex-row items-center">
       <div class="flex h-[4vh] w-full items-center">
         <a href="/" aria-label="Nathan LEMALE — Home" @click="goToHome">
           <AnimatedLogo class="h-[4vh] w-auto text-black dark:text-white" />
@@ -92,23 +92,23 @@ onBeforeUnmount(() => {
       </div>
 
       <button
-        class="flex min-h-[44px] min-w-[44px] cursor-pointer flex-col items-center justify-center p-2 md:hidden"
+        class="flex min-h-11 min-w-11 cursor-pointer flex-col items-center justify-center p-2 md:hidden"
         :aria-label="menuOpen ? 'Close menu' : 'Open menu'"
         :aria-expanded="menuOpen"
         aria-controls="primary-nav"
         @click="toggleMenu"
       >
         <span
-          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
-          :class="menuOpen ? 'translate-y-[7px] rotate-45' : 'mb-1'"
+          class="bg-text-primary block h-0.75 w-6 rounded transition-all duration-300"
+          :class="menuOpen ? 'translate-y-1.75 rotate-45' : 'mb-1'"
         />
         <span
-          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
+          class="bg-text-primary block h-0.75 w-6 rounded transition-all duration-300"
           :class="menuOpen ? 'opacity-0' : 'mb-1'"
         />
         <span
-          class="bg-text-primary block h-[3px] w-6 rounded transition-all duration-300"
-          :class="menuOpen ? '-translate-y-[7px] -rotate-45' : ''"
+          class="bg-text-primary block h-0.75 w-6 rounded transition-all duration-300"
+          :class="menuOpen ? '-translate-y-1.75 -rotate-45' : ''"
         />
       </button>
 

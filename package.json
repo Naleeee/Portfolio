@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "run-p type-check \"build-only {@}\" --",
-    "build-only": "vite build",
+    "build-only": "vite-ssg build",
     "preview": "vite preview",
     "dev": "vite",
     "lint": "eslint .",
@@ -21,7 +21,7 @@
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "@tabler/icons-vue": "^3.34.0",
     "@tailwindcss/vite": "^4.1.4",
-    "@unhead/vue": "^3.0.4",
+    "@unhead/vue": "^2.1.13",
     "cobe": "^2.0.1",
     "gsap": "^3.13.0",
     "tailwindcss": "^4.1.4",
@@ -48,6 +48,7 @@
     "typescript": "^6.0.3",
     "vite": "^8.0.10",
     "vite-plugin-vue-devtools": "^8.1.1",
+    "vite-ssg": "^28.3.0",
     "vue-tsc": "^3.2.7"
   }
 }

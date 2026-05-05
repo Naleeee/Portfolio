@@ -54,13 +54,13 @@ function scrollToProjects() {
         ease="power3.out"
       >
         <img
-          class="img-skeleton shadow-elevated h-auto w-full cursor-pointer rounded-2xl ring-1 ring-black/5 transition-all duration-500 hover:scale-[1.03] hover:-rotate-1 hover:shadow-[0_20px_60px_-20px_rgba(69,80,95,0.2)] lg:w-[30vw]"
+          class="img-skeleton shadow-elevated h-auto w-full cursor-pointer rounded-2xl ring-1 ring-black/5 transition-all duration-500 hover:scale-103 hover:-rotate-1 hover:shadow-[0_20px_60px_-20px_rgba(69,80,95,0.2)] lg:w-[30vw]"
           :src="BlossomFace"
           alt="Nathan Lemale portrait with cherry blossoms"
           @click="navigateToAbout"
         />
       </AnimatedContent>
-      <div class="flex w-full max-w-[600px] flex-col gap-4">
+      <div class="flex w-full max-w-150 flex-col gap-4">
         <TextType
           class="text-xl font-extrabold uppercase md:text-4xl"
           :text="tm('hero.typing') as string[]"

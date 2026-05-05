@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
-import { IconExternalLink } from "@tabler/icons-vue";
 
 const { t } = useI18n();
 useHead({ title: () => t("projects.bomberman.title") });
@@ -12,7 +11,6 @@ import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BlenderLogo from "@/assets/images/Projects/TechIcons/Blender.svg?url";
@@ -21,10 +19,6 @@ import CMakeLogo from "@/assets/images/Projects/TechIcons/CMake.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
 import GitLabLogo from "@/assets/images/Projects/TechIcons/GitLab.svg?url";
 import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
-
-function openProject() {
-  window.open("https://github.com/Naleeee/Bomberman", "_blank");
-}
 </script>
 
 <template>
@@ -47,12 +41,6 @@ function openProject() {
           { url: JiraLogo, name: 'Jira' },
           { url: GitLabLogo, name: 'GitLab' },
         ]"
-      />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        :title="t('projects.bomberman.cta')"
-        color-class="bg-bomberman-primary text-text-secondary"
-        @click="openProject"
       />
     </ProjectHeader>
     <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
