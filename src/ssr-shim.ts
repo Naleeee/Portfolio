@@ -13,4 +13,10 @@ if (import.meta.env.SSR && typeof globalThis.window !== "undefined") {
         dispatchEvent: () => false,
       }) as unknown as MediaQueryList;
   }
+
+  const originalWarn = console.warn;
+  console.warn = (...args: unknown[]) => {
+    if (typeof args[0] === "string" && args[0].includes("[csstree-match]")) return;
+    originalWarn(...args);
+  };
 }

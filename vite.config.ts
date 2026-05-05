@@ -34,5 +34,10 @@ export default defineConfig(({ mode }) => ({
     mock: true,
     formatting: 'minify',
     script: 'async',
+    beastiesOptions: false,
+    includedRoutes: (paths: string[]) => [
+      ...paths.filter((p) => !p.includes(':')),
+      '/404',
+    ],
   },
 }))
