@@ -30,4 +30,9 @@ export default defineConfig(({ mode }) => ({
       },
     },
   },
+  ssgOptions: {
+    mock: true,
+    formatting: 'minify',
+    script: 'async',
+  },
 }))

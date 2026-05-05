@@ -10,10 +10,13 @@ import ScrollToTop from "@/components/layout/ScrollToTop.vue";
 const route = useRoute();
 const showPreFooter = computed(() => route.name !== "NotFound");
 
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const prefersReducedMotion =
+  typeof window !== "undefined" && typeof window.matchMedia === "function"
+    ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    : false;
 
 function onEnter(el: Element, done: () => void) {
-  window.scrollTo({ top: 0 });
+  if (typeof window !== "undefined") window.scrollTo({ top: 0 });
   if (prefersReducedMotion) {
     done();
     return;
