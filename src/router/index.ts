@@ -4,10 +4,6 @@ import type { RouteRecordRaw } from "vue-router";
 export const routes: RouteRecordRaw[] = [
   {
     path: "/",
-    redirect: { name: "Home" },
-  },
-  {
-    path: "/home",
     name: "Home",
     component: HomeView,
   },
