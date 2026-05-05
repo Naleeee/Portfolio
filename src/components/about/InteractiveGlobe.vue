@@ -25,6 +25,10 @@ const props = withDefaults(defineProps<GlobeProps>(), {
     { name: "England", lat: 52.4, lng: -1.5 },
     { name: "Sicily", lat: 37.5, lng: 14.3 },
     { name: "Tunisia", lat: 34.0, lng: 9.0 },
+    { name: "Portugal", lat: 39.4, lng: -8.2 },
+    { name: "Spain", lat: 40.4, lng: -3.7 },
+    { name: "Luxembourg", lat: 49.8, lng: 6.1 },
+    { name: "Belgium", lat: 50.5, lng: 4.5 },
   ],
 });
 

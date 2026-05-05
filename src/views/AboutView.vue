@@ -22,7 +22,7 @@ const yearsCoding = new Date().getFullYear() - 2020;
 
 const stats = [
   { value: yearsCoding, suffix: "+", labelKey: "about.statsYears" },
-  { value: 9, labelKey: "about.statsCountries" },
+  { value: 12, labelKey: "about.statsCountries" },
   { value: 5, labelKey: "about.statsProjects" },
 ];
 
