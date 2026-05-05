@@ -1,17 +1,21 @@
 <script setup lang="ts">
-import { IconExternalLink } from "@tabler/icons-vue";
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 
-import MedaliIllustration from "@/assets/images/Projects/Medali/Service.png";
-import MedaliLogin from "@/assets/images/Projects/Medali/Login.png";
-import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.png";
+const { t } = useI18n();
+useHead({ title: () => t("projects.medali.title") });
+
+import MedaliIllustration from "@/assets/images/Projects/Medali/Service.webp";
+import MedaliLogin from "@/assets/images/Projects/Medali/Login.webp";
+import MedaliAdmin from "@/assets/images/Projects/Medali/Admin.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
+import BrowserFrame from "@/components/BrowserFrame.vue";
 
 import BulmaLogo from "@/assets/images/Projects/TechIcons/Bulma.svg?url";
-import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg";
+import ConfluenceLogo from "@/assets/images/Projects/TechIcons/Confluence.svg?url";
 import CypressLogo from "@/assets/images/Projects/TechIcons/Cypress.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
 import FigmaLogo from "@/assets/images/Projects/TechIcons/Figma.svg?url";
@@ -23,20 +27,17 @@ import SonarQubeLogo from "@/assets/images/Projects/TechIcons/SonarQube.svg?url"
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
-
-function openProject() {
-  window.open("https://medali.fr", "_blank");
-}
 </script>
 
 <template>
   <div class="flex flex-col">
     <ProjectHeader
-      title="Medali"
-      description="Hostpital bed management tool optimizer"
-      role="Front-end developer, UX/UI Designer"
-      duration="Started September 2022"
+      :key="$i18n.locale"
+      :description="t('projects.medali.description')"
+      :role="t('projects.medali.role')"
+      :duration="t('projects.medali.duration')"
       :illustration="MedaliIllustration"
+      title="Medali"
     >
       <AutoSlidingPictures
         :images="[
@@ -49,70 +50,55 @@ function openProject() {
           { url: JiraLogo, name: 'Jira' },
           { url: GitLabLogo, name: 'GitLab' },
           { url: FigmaLogo, name: 'Figma' },
-          { url: CypressLogo, name: 'Cypress' },
+          { url: CypressLogo, name: 'Cypress', darkInvert: true },
           { url: SonarQubeLogo, name: 'SonarQube' },
           { url: MySQLLogo, name: 'MySQL' },
           { url: ConfluenceLogo, name: 'Confluence' },
         ]"
       />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        title="Discover the project"
-        colorClass="bg-medali-primary text-text-secondary"
-        :link="openProject"
-      />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.medali.detailsHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Medali is a project still on going, it’s my Epitech Innovative Project proposal (EIP). This is a graduation
-          project students have to work on from 3rd year to 5th year.<br /><br />
-          The aim is to respond to a concrete problem with an innovative project in its entirety. This includes not only
-          the development of the solution, but also a market survey, a business model and a brand image for example.
-          Everything that is required to build a great project.
+        <p v-for="(paragraph, i) in t('projects.medali.detailsText').split('|')" :key="i">
+          {{ paragraph }}
         </p>
-        <img :src="MedaliLogin" alt="Medali Login Page" class="rounded-lg shadow-lg" />
+        <BrowserFrame url="medali.fr/login">
+          <img class="block w-full border-0" :src="MedaliLogin" alt="Medali Login Page" />
+        </BrowserFrame>
 
         <iframe
+          class="aspect-video w-full rounded-2xl"
           src="https://www.youtube.com/embed/a5Z54PQd0UQ?si=2jkA-rbk2zEy8lII"
-          title="YouTube video player"
+          title="Medali product demo video"
           frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
-          class="aspect-video w-full rounded-lg"
+          loading="lazy"
         />
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What is Medali ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.medali.whatHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-medali-primary w-px self-stretch"></div>
-            <p>
-              Our goal was to get a real impact with our project. Give some strong solution to a concrete issue. After
-              some research, we realized that hospitals and clinics in France were lagging behind technologically in a
-              field where time is precious.
-            </p>
-          </div>
-          <p>
-            That's why, with the advice of specialists, we decided to create a website to manage and optimize hospital
-            beds.
-          </p>
+          <p>{{ t("projects.medali.whatQuote") }}</p>
+          <p>{{ t("projects.medali.whatText") }}</p>
         </div>
       </div>
 
-      <img :src="MedaliAdmin" alt="Medali admin page" class="rounded-lg shadow-2xl" />
+      <BrowserFrame url="medali.fr/admin">
+        <img class="block w-full border-0" :src="MedaliAdmin" alt="Medali admin page" />
+      </BrowserFrame>
     </div>
   </div>
 </template>

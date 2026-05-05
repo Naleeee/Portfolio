@@ -1,90 +1,94 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import ExperienceSection from "@/components/homepage/ExperienceSection.vue";
+
+const { t } = useI18n();
+useHead({ title: () => t("home.title") });
 import HomeVisual from "@/components/homepage/HomeVisual.vue";
 import ProjectCard from "@/components/homepage/ProjectCard.vue";
-import AreaLogo from "@/assets/images/Projects/Area21Logo.png";
-import BombermanLogo from "@/assets/images/Projects/BombermanLogo.png";
+import AreaLogo from "@/assets/images/Projects/Area21Logo.webp";
+import BombermanLogo from "@/assets/images/Projects/BombermanLogo.webp";
 import DotfilesLogo from "@/assets/images/Projects/DotfilesLogoOutline.svg?url";
-import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
-import MedaliLogo from "@/assets/images/Projects/MedaliLogo.png";
+import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
+import MedaliLogo from "@/assets/images/Projects/MedaliLogo.webp";
 
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
+import SectionDivider from "@/components/layout/SectionDivider.vue";
 </script>
 
 <template>
   <div class="flex h-full flex-col gap-2">
     <HomeVisual />
-    <div class="flex flex-col justify-center gap-16 px-[10vw] py-8 md:px-[15vw]">
+    <div class="page-container flex flex-col justify-center gap-16 py-12 md:py-20">
       <ScrollFloat
-        children="Explore my experiences"
-        :scrollStart="'center bottom+=30%'"
-        :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        :children="t('home.experiences')"
+        :scroll-start="'center bottom+=30%'"
+        :scroll-end="'bottom bottom-=60%'"
+        :text-class-name="'family-momcake font-bold uppercase'"
       />
       <ExperienceSection />
+      <SectionDivider />
       <ScrollFloat
-        children="Discover my projects"
-        :scrollStart="'center bottom+=30%'"
-        :scrollEnd="'bottom bottom-=60%'"
-        :textClassName="'family-momcake font-extrabold uppercase'"
+        id="projects"
+        :children="t('home.projects')"
+        :scroll-start="'center bottom+=30%'"
+        :scroll-end="'bottom bottom-=60%'"
+        :text-class-name="'family-momcake font-bold uppercase'"
       />
-      <div class="flex flex-col gap-20">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-6 md:gap-6 lg:gap-8">
+        <!-- Medali: hero, spans left 4 cols + 2 rows -->
         <ProjectCard
+          class="md:col-span-4 md:row-span-2"
           :logo="MedaliLogo"
+          :description="t('projects.cards.medali')"
+          :hero="true"
+          :delay="0"
           name="Medali"
-          description="Hospital bed management software"
           color="bg-medali-secondary"
           route="medali"
         />
-        <div class="flex flex-col gap-20 md:flex-row">
-          <ProjectCard
-            :logo="FlareLogo"
-            name="Flare"
-            description="2D platformer video game"
-            color="bg-flare-primary"
-            route="flare"
-          />
-          <ProjectCard
-            :logo="DotfilesLogo"
-            name="Dotfiles"
-            description="Personal configuration environment"
-            color="bg-dotfiles-secondary"
-            route="dotfiles"
-          />
-        </div>
-        <div class="flex flex-col gap-20 md:flex-row">
-          <ProjectCard
-            :logo="AreaLogo"
-            name="Area 21"
-            description="IFTTT like web page and mobile app"
-            color="bg-area-secondary"
-            route="area-21"
-          />
-          <ProjectCard
-            :logo="BombermanLogo"
-            name="Bomberman"
-            description="3D video game + game engine"
-            color="bg-bomberman-secondary"
-            route="bomberman"
-          />
-        </div>
+        <!-- Flare: top-right -->
+        <ProjectCard
+          class="md:col-span-2"
+          :logo="FlareLogo"
+          :description="t('projects.cards.flare')"
+          :delay="100"
+          name="Flare"
+          color="bg-flare-primary"
+          route="flare"
+        />
+        <!-- Dotfiles: below Flare -->
+        <ProjectCard
+          class="md:col-span-2"
+          :logo="DotfilesLogo"
+          :description="t('projects.cards.dotfiles')"
+          :delay="200"
+          name="Dotfiles"
+          color="bg-dotfiles-secondary"
+          route="dotfiles"
+        />
+        <!-- Area 21: bottom-left -->
+        <ProjectCard
+          class="md:col-span-3"
+          :logo="AreaLogo"
+          :description="t('projects.cards.area21')"
+          :delay="300"
+          name="Area 21"
+          color="bg-area-secondary"
+          route="area-21"
+        />
+        <!-- Bomberman: bottom-right -->
+        <ProjectCard
+          class="md:col-span-3"
+          :logo="BombermanLogo"
+          :description="t('projects.cards.bomberman')"
+          :delay="400"
+          name="Bomberman"
+          color="bg-bomberman-secondary"
+          route="bomberman"
+        />
       </div>
     </div>
   </div>
 </template>
-
-<style scoped>
-.my-big-text {
-  font-size: 40px !important;
-}
-
-.scroll-float-text {
-  display: inline-block;
-  font-size: 40px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.text-override-size {
-  font-size: 3rem !important; /* or whatever size you want */
-}
-</style>

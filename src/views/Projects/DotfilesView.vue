@@ -1,13 +1,20 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
-import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
-import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.png";
-import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.png";
+const { t } = useI18n();
+useHead({ title: () => t("projects.dotfiles.title") });
+
+import DotfilesPreviewWebm from "@/assets/images/Projects/Dotfiles/Preview.webm?url";
+import DotfilesPreviewMp4 from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
+import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.webp";
+import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
 import ButtonComponent from "@/components/ButtonComponent.vue";
+import BrowserFrame from "@/components/BrowserFrame.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import ArchLinuxLogo from "@/assets/images/Projects/TechIcons/Arch Linux.svg?url";
@@ -25,92 +32,73 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
+      :key="$i18n.locale"
+      :description="t('projects.dotfiles.description')"
+      :role="t('projects.dotfiles.role')"
+      :duration="t('projects.dotfiles.duration')"
+      :illustration="DotfilesPreviewWebm"
+      :illustration-fallback="DotfilesPreviewMp4"
+      :illustration-type="'video'"
       title="Dotfiles"
-      description="Personal configuration of development tools"
-      role="Developer"
-      duration="Started October 2022"
-      :illustration="DotfilesPreview"
-      :illustrationType="'video'"
     >
       <AutoSlidingPictures
         :images="[
           { url: VimLogo, name: 'Vim' },
           { url: LuaLogo, name: 'Lua' },
           { url: ArchLinuxLogo, name: 'Arch Linux' },
-          { url: BashLogo, name: 'Bash' },
+          { url: BashLogo, name: 'Bash', darkInvert: true },
           { url: OhMyZshLogo, name: 'Oh My Zsh' },
           { url: LinuxLogo, name: 'Linux' },
         ]"
       />
       <ButtonComponent
         :icon="IconExternalLink"
-        title="Browse configuration"
-        colorClass="bg-dotfiles-primary text-text-secondary"
-        :link="openProject"
+        :title="t('projects.dotfiles.cta')"
+        color-class="bg-dotfiles-primary text-text-secondary"
+        @click="openProject"
       />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.dotfiles.detailsHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          As a developer, I want to keep a maintainable development configuration. To do so, creating a personalized
-          working environment feel important to me since I like to use NeoVim with a custom configuration as a text
-          editor.
-        </p>
-        <img :src="TmuxPreview" alt="Tmux preview" class="rounded-lg shadow-lg" />
+        <p>{{ t("projects.dotfiles.detailsText") }}</p>
+        <BrowserFrame>
+          <img class="block w-full border-0" :src="TmuxPreview" alt="Tmux preview" />
+        </BrowserFrame>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What are dotfiles ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.dotfiles.whatHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-dotfiles-primary w-px self-stretch"></div>
-            <p>
-              Dotfiles are configuration files for various programs, and they help those programs manage their
-              functionality.
-            </p>
-          </div>
-          <p>
-            What sets them apart from regular files and directories is their prefix. Most programs store their
-            configurations in your home directory by default. In my case, I have a specific configuration for NeoVim,
-            Zsh, Hyperland, Kitty and much more !
-          </p>
+          <p>{{ t("projects.dotfiles.whatQuote") }}</p>
+          <p>{{ t("projects.dotfiles.whatText") }}</p>
         </div>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="NeoVim"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.dotfiles.neovimHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <p>
-            NeoVim is a Vim-based text editor engineered for extensibility and usability. It is not a rewrite but a
-            continuation and extension of Vim. It is extremely extensible, tons of plugins and configuration settings
-            can be added to NeoVim.
-          </p>
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-dotfiles-primary w-px self-stretch"></div>
-            <p>
-              I personally started using NeoVim in 2021 for its flexibility and time savings, but also because I found
-              it stylish to use. Nowadays, my configuration handle several types of languages and I feel very satisfied
-              by using it !
-            </p>
-          </div>
+          <p>{{ t("projects.dotfiles.neovimText") }}</p>
+          <p>{{ t("projects.dotfiles.neovimQuote") }}</p>
         </div>
       </div>
 
-      <img :src="NeovimPreview" alt="Neovim preview" class="rounded-lg shadow-2xl" />
+      <BrowserFrame>
+        <img class="block w-full border-0" :src="NeovimPreview" alt="Neovim preview" />
+      </BrowserFrame>
     </div>
   </div>
 </template>

@@ -6,9 +6,9 @@
   <h2 ref="containerRef" :class="`overflow-hidden ${containerClassName}`">
     <span
       :class="`inline-block text-center leading-relaxed font-black ${textClassName}`"
-      style="font-size: clamp(1.2rem, 4vw, 6rem)"
+      style="font-size: clamp(1.2rem, 3.5vw, 4.5rem)"
     >
-      <span v-for="(char, index) in splitText" :key="index" class="char inline-block">
+      <span v-for="(char, index) in splitText" :key="index" class="char inline-block opacity-0">
         {{ char === " " ? "\u00A0" : char }}
       </span>
     </span>
@@ -16,11 +16,8 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
+import { computed, nextTick, onMounted, onUnmounted, watch, useTemplateRef } from "vue";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface Props {
   children: string;
@@ -35,6 +32,7 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
+  scrollContainerRef: undefined,
   containerClassName: "",
   textClassName: "",
   animationDuration: 1,
@@ -45,7 +43,9 @@ const props = withDefaults(defineProps<Props>(), {
 });
 
 const containerRef = useTemplateRef<HTMLElement>("containerRef");
-let scrollTriggerInstance: ScrollTrigger | null = null;
+let scrollTriggerInstance: globalThis.ScrollTrigger | null = null;
+let currentTween: gsap.core.Tween | null = null;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const splitText = computed(() => {
   const text = typeof props.children === "string" ? props.children : "";
@@ -56,14 +56,31 @@ const initializeAnimation = () => {
   const el = containerRef.value;
   if (!el) return;
 
+  if (prefersReducedMotion) {
+    const chars = el.querySelectorAll(".char");
+    chars.forEach((c) => {
+      (c as HTMLElement).style.opacity = "1";
+      (c as HTMLElement).style.transform = "none";
+    });
+    return;
+  }
+
   const scroller =
     props.scrollContainerRef && props.scrollContainerRef.current ? props.scrollContainerRef.current : window;
 
-  const charElements = el.querySelectorAll(".char");
-
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
+
+  const charElements = el.querySelectorAll(".char");
+  charElements.forEach((c) => {
+    (c as HTMLElement).style.willChange = "";
+  });
 
   const tl = gsap.fromTo(
     charElements,
@@ -87,12 +104,13 @@ const initializeAnimation = () => {
         trigger: el,
         scroller,
         start: props.scrollStart,
-        end: props.scrollEnd,
-        scrub: true,
+        toggleActions: "play none none none",
+        once: true,
       },
     },
   );
 
+  currentTween = tl;
   scrollTriggerInstance = tl.scrollTrigger || null;
 };
 
@@ -101,8 +119,13 @@ onMounted(() => {
 });
 
 onUnmounted(() => {
+  if (currentTween) {
+    currentTween.kill();
+    currentTween = null;
+  }
   if (scrollTriggerInstance) {
     scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
 });
 
@@ -116,7 +139,8 @@ watch(
     () => props.scrollEnd,
     () => props.stagger,
   ],
-  () => {
+  async () => {
+    await nextTick();
     initializeAnimation();
   },
   { deep: true },

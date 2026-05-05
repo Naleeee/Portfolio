@@ -8,7 +8,8 @@
     :class="className"
     :style="{
       opacity: inView ? 1 : initialOpacity,
-      transition: `opacity ${duration}ms ${easing}, filter ${duration}ms ${easing}`,
+      transform: inView ? 'translateY(0)' : 'translateY(24px)',
+      transition: `opacity ${duration}ms ${easing}, filter ${duration}ms ${easing}, transform ${duration}ms ${easing}`,
       filter: blur ? (inView ? 'blur(0px)' : 'blur(10px)') : 'none',
     }"
   >
@@ -39,11 +40,14 @@ const props = withDefaults(defineProps<Props>(), {
   className: "",
 });
 
-const inView = ref(false);
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const inView = ref(prefersReducedMotion);
 const elementRef = useTemplateRef<HTMLDivElement>("elementRef");
 let observer: IntersectionObserver | null = null;
 
 onMounted(() => {
+  if (prefersReducedMotion) return;
+
   const element = elementRef.value;
   if (!element) return;
 

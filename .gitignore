@@ -54,3 +54,6 @@ node_modules
 .vite/
 /coverage-unit/
 vite.config.ts.timestamp-*
+AUDIT_TECHNICAL.md
+AUDIT_UI.md
+AUDIT_VISUAL.md

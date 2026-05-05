@@ -28,6 +28,9 @@ interface TextTypeProps {
 }
 
 const props = withDefaults(defineProps<TextTypeProps>(), {
+  cursorClassName: "",
+  variableSpeed: undefined,
+  onSentenceComplete: undefined,
   as: "div",
   typingSpeed: 50,
   initialDelay: 0,
@@ -44,7 +47,9 @@ const props = withDefaults(defineProps<TextTypeProps>(), {
   reverseMode: false,
 });
 
-const displayedText = ref("");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const displayedText = ref(prefersReducedMotion ? (Array.isArray(props.text) ? props.text[0] : props.text) : "");
 const currentCharIndex = ref(0);
 const isDeleting = ref(false);
 const currentTextIndex = ref(0);
@@ -84,7 +89,9 @@ const executeTypingAnimation = () => {
 
       currentTextIndex.value = (currentTextIndex.value + 1) % textArray.value.length;
       currentCharIndex.value = 0;
-      timeout = setTimeout(() => {}, props.pauseDuration);
+      timeout = setTimeout(() => {
+        executeTypingAnimation();
+      }, props.pauseDuration);
     } else {
       timeout = setTimeout(() => {
         displayedText.value = displayedText.value.slice(0, -1);
@@ -110,7 +117,7 @@ const executeTypingAnimation = () => {
 watch(
   [displayedText, currentCharIndex, isDeleting, isVisible],
   () => {
-    if (!isVisible.value) return;
+    if (!isVisible.value || prefersReducedMotion) return;
     clearTimeoutIfNeeded();
 
     if (currentCharIndex.value === 0 && !isDeleting.value && displayedText.value === "") {
@@ -125,6 +132,8 @@ watch(
 );
 
 onMounted(() => {
+  if (prefersReducedMotion) return;
+
   if (props.showCursor && cursorRef.value) {
     gsap.set(cursorRef.value, { opacity: 1 });
     gsap.to(cursorRef.value, {
@@ -154,6 +163,9 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   clearTimeoutIfNeeded();
+  if (cursorRef.value) {
+    gsap.killTweensOf(cursorRef.value);
+  }
 });
 </script>
 

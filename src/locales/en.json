@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "resume": "Resume",
+    "contact": "Contact me"
+  },
+  "hero": {
+    "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio !"],
+    "description1": "Employed and freelance {developer}, passionate and driven by {curiosity} and a love for building innovative, impactful products.",
+    "description2": "Graduated from {epitech}, I am currently working at {company} as a fullstack software developer.",
+    "techTitle": "Technologies I work with:",
+    "ctaProjects": "See my projects",
+    "ctaAbout": "About me",
+    "developer": "fullstack developer",
+    "curiosity": "curiosity",
+    "epitech": "Epitech",
+    "company": "Comptastar"
+  },
+  "home": {
+    "title": "Nathan LEMALE — Fullstack Developer Portfolio",
+    "experiences": "Explore my experiences",
+    "projects": "Discover my projects"
+  },
+  "about": {
+    "title": "About — Nathan LEMALE",
+    "heading": "About me",
+    "bio1": "Hello! I'm Nathan, a French {developer} graduated from Epitech, a leading computer science school. My interest in {technology} and {computing} started early and grew throughout high school, where I explored programming, voice recognition and 3D modeling — eventually building a voice-controlled piece of furniture!",
+    "bio2": "That curiosity led me deeper into {engineering} — from low-level systems to web development and DevOps, including cybersecurity along the way.",
+    "bio3": "Today, what drives me is everything technological innovation makes possible. I love useful projects that solve real problems, and I'm always on the lookout for new ideas and technologies!",
+    "developer": "developer",
+    "technology": "technology",
+    "computing": "computing",
+    "engineering": "software engineering",
+    "possibilities": "possibilities",
+    "statsYears": "Years coding",
+    "statsCountries": "Countries",
+    "statsProjects": "Projects shipped",
+    "pullQuote": "I thrive on building tools that make a {highlight}",
+    "pullQuoteHighlight": "real difference",
+    "passionsHeading": "Beyond the code...",
+    "musicTitle": "Music lover",
+    "musicText": "Fascinated by the diversity of genres and the emotions music conveys. Always discovering new artists — currently obsessed with Twenty One Pilots and their incredible universe.",
+    "travelerTitle": "Traveler",
+    "travelerText": "Exchange year in South Korea, trips to Sweden, Cyprus, the Azores and England. Each journey sharpened my ability to adapt and fueled my curiosity for the unfamiliar.",
+    "gamerTitle": "Gamer",
+    "gamerText": "Lifelong video game fan, drawn to the multitude of worlds to explore. I love strategy in Hearthstone, teamwork in Overwatch, open-world exploration in Red Dead Redemption 2, and the unique storytelling of Undertale.",
+    "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
+    "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
+    "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
+  },
+  "notFound": {
+    "title": "Page Not Found — Nathan LEMALE",
+    "message": "This page doesn't exist.",
+    "backHome": "Back to home"
+  },
+  "cta": {
+    "eyebrow": "Let's work together",
+    "heading": "Got an idea? A challenge?",
+    "headingHighlight": "Let's talk.",
+    "email": "nthn.lemale@gmail.com"
+  },
+  "footer": {
+    "name": "Nathan Lemale",
+    "rights": "All rights reserved",
+    "contact": "Contact"
+  },
+  "theme": {
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "projects": {
+    "medali": {
+      "title": "Medali — Nathan LEMALE",
+      "description": "Application for managing and optimizing hospital beds",
+      "role": "Front-end developer, UX/UI Designer",
+      "duration": "2022 - 2025",
+      "cta": "View project",
+      "detailsHeading": "Project Details",
+      "detailsText": "Medali is my Epitech Innovative Project (EIP) — a graduation requirement spanning from 3rd to 5th year. The goal was to address a real-world problem through a fully realized solution. It covers development, along with market research, business modeling, branding and everything essential to ship a complete product.",
+      "whatHeading": "What is Medali?",
+      "whatQuote": "We set out to create a tool with real impact for medical teams. After extensive research, we found that French hospitals and clinics were broadly lagging behind technologically — in a field where every minute counts.",
+      "whatText": "Working alongside healthcare professionals, we built a web platform to manage and optimize hospital bed allocation."
+    },
+    "flare": {
+      "title": "Flare — Nathan LEMALE",
+      "description": "2D platformer game based on light management",
+      "role": "Game developer, game designer",
+      "duration": "12 weeks",
+      "cta": "Play Flare",
+      "detailsHeading": "Project Details",
+      "detailsText": "The purpose of the project is to create a complete game, it includes the main concept, the graphics, gameplay and everything linked to a videogame. As a group of 4, we created Flare during the fall semester 2023 of my exchange at Keimyung University in South Korea.",
+      "storyHeading": "Game pitch",
+      "storyQuote": "Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat his brothers.",
+      "storyText": "To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top, acquiring more power and abilities on his quest for revenge.",
+      "flowHeading": "Game flow",
+      "flowText": "The player embarks on a quest for revenge against his four brothers, each tied to a specific element (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have to explore different caverns, avoid obstacles and fight different enemies on his way to the top. However, weakened from falling from the sun, the player's health, represented through light, decreases when using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns."
+    },
+    "dotfiles": {
+      "title": "Dotfiles — Nathan LEMALE",
+      "description": "Workspace configuration",
+      "role": "Developer",
+      "duration": "Started October 2022",
+      "cta": "View on GitHub",
+      "detailsHeading": "Project Details",
+      "detailsText": "Having a maintainable, personalized development environment matters to me. I use NeoVim with a custom configuration as my primary editor, so I keep all my settings version-controlled for every tool I use daily.",
+      "whatHeading": "What are dotfiles?",
+      "whatQuote": "Dotfiles are configuration files that control how your development tools behave.",
+      "whatText": "Named for their '.' prefix, they typically live in your home directory. My setup includes custom configurations for NeoVim, Zsh, Hyprland, Kitty and more.",
+      "neovimHeading": "NeoVim",
+      "neovimText": "NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a continuation of Vim — with a rich plugin ecosystem and deep customization options.",
+      "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency but also because it looks great and fun. Today, my configuration handles multiple languages and I keep improving it every day with new tools I find."
+    },
+    "area21": {
+      "title": "Area 21 — Nathan LEMALE",
+      "description": "IFTTT-style automation platform on mobile and web",
+      "role": "Desktop/mobile front-end developer, UX/UI Designer",
+      "duration": "8 weeks",
+      "cta": "View project",
+      "detailsHeading": "Project Details",
+      "detailsText": "Area 21 is my take on Epitech's third-year \"Area\" project. As a team of 4, we built a mobile app, a web dashboard and a backend API. The platform lets users create automation workflows called AREAs.",
+      "whatHeading": "What is an AREA?",
+      "whatQuote": "An AREA combines a trigger with a reaction. When a specific event occurs, an action is automatically executed.",
+      "whatText": "For example, when an email is received, a new task is automatically added to your to-do list reminding you to check it."
+    },
+    "bomberman": {
+      "title": "Bomberman — Nathan LEMALE",
+      "description": "3D game created with a custom game engine",
+      "role": "Game engine developer, game developer",
+      "duration": "4 weeks",
+      "cta": "View project",
+      "detailsHeading": "Project Details",
+      "detailsText": "Bomberman is my take on Epitech's second-year \"Indie Studio\" project. As a team of 6, we built a game engine using an ECS architecture and the Raylib graphics library, then used it to create a 3D Bomberman-style game.",
+      "designHeading": "Game design",
+      "designQuote": "The game is set in a child's room, fully modeled in 3D. The camera transitions between different elements to navigate menus and the game scene.",
+      "designText": "In both solo and multiplayer modes, players drop bombs to eliminate opponents and be the last one standing. Destroying walls reveals power-ups like increased speed, extended range and extra bombs."
+    },
+    "cards": {
+      "medali": "Hospital bed management software",
+      "flare": "2D platformer video game",
+      "dotfiles": "Dev environment config",
+      "area21": "IFTTT-style automation app",
+      "bomberman": "3D video game + game engine"
+    }
+  },
+  "experiences": {
+    "comptastar": {
+      "title": "Fullstack AI Developer",
+      "description": "Created an application for managing companies. From accounting to invoicing and managing OCR for documents analyses by AI, this application streamlines operations and provides real-time insights by using AI to optimize results and user experience."
+    },
+    "treefrog": {
+      "title": "Fullstack Developer",
+      "description": "Built a data visualization app for comparing and organizing datasets. Implemented dynamic chart generation with multiple formula types, PrimeVue components for UX and Prisma ORM for database management. Enabled cross-team data import and centralization."
+    },
+    "yalink2": {
+      "title": "Fullstack AI Developer",
+      "description": "Developed a web platform connecting construction freelancers with job opportunities. Built on Nhost and Hasura for backend and database management. Integrated AI features to boost sales team efficiency and productivity."
+    },
+    "keimyung": {
+      "title": "Game Designer & Developer",
+      "description": "Exchange year in South Korea. Developed multiple 2D and 3D games using Unity and C#, including AI boss behaviors, multiplayer level design and core game mechanics."
+    },
+    "yalink1": {
+      "title": "Fullstack Developer",
+      "description": "Built a web application helping construction freelancers find opportunities and manage projects. Designed UI components and improved the existing codebase."
+    },
+    "medali": {
+      "title": "Frontend Developer",
+      "description": "Built a hospital bed management platform to streamline patient flow and support healthcare professionals. Collaborated with a team of 8 across multiple time zones."
+    },
+    "innovationHub": {
+      "title": "Innovation Hub Coordinator",
+      "description": "Led Epitech Bordeaux's innovation program. Mentored students on personal innovative projects, organized events, talks and workshops with external industry speakers."
+    },
+    "premierTech": {
+      "title": "Industrial Application Developer",
+      "description": "Developed tools for industrial production line management. Built integrated programs for automated calculations and sensor data processing."
+    },
+    "epitech": {
+      "title": "Computer Science Student",
+      "description": "5-year degree covering low-level programming, object-oriented design, web development, DevOps and cybersecurity."
+    }
+  }
+}

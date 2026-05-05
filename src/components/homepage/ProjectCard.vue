@@ -1,45 +1,43 @@
 <script setup lang="ts">
 import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
-import { useRouter } from "vue-router";
 
-const router = useRouter();
+interface ProjectCardProps {
+  name: string;
+  description: string;
+  color: string;
+  logo: string;
+  route: string;
+  delay?: number;
+  hero?: boolean;
+}
 
-const props = defineProps({
-  name: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  color: {
-    type: String,
-    required: true,
-  },
-  logo: {
-    type: String,
-    required: true,
-  },
-  route: {
-    type: String,
-    required: true,
-  },
+const props = withDefaults(defineProps<ProjectCardProps>(), {
+  delay: 0,
+  hero: false,
 });
 </script>
 
 <template>
   <FadeContent
+    class="flex w-full flex-col gap-4 transition-transform duration-300 ease-in-out hover:scale-102"
     :blur="true"
-    class="flex w-full cursor-pointer flex-col gap-6 transition-transform duration-300 ease-in-out hover:scale-105"
-    @click="router.push(`/projects/${props.route}`)"
+    :delay="props.delay"
   >
-    <div class="flex h-[400px] w-full flex-col justify-center rounded-3xl p-[8%] shadow-xl" :class="`${props.color}`">
-      <img class="h-full w-full rounded-md object-contain" :src="props.logo" alt="Project Logo" />
-    </div>
-    <div class="family-momcake flex flex-col uppercase">
-      <h2 class="text-sm md:text-lg">{{ props.description }}</h2>
-      <p class="!text-3xl font-bold">{{ props.name }}</p>
-    </div>
+    <router-link class="flex h-full flex-col gap-4" :to="`/projects/${props.route}`">
+      <div
+        class="shadow-card flex w-full flex-col justify-center rounded-3xl p-[8%]"
+        :class="[props.color, props.hero ? 'aspect-4/3 md:aspect-auto md:flex-1' : 'aspect-4/3']"
+      >
+        <img
+          class="mx-auto max-h-[60%] w-auto max-w-full rounded-md object-contain"
+          :src="props.logo"
+          :alt="`${props.name} project logo`"
+        />
+      </div>
+      <div class="family-momcake flex min-w-0 flex-col uppercase">
+        <h3 class="truncate text-xl font-bold md:text-2xl lg:text-3xl">{{ props.name }}</h3>
+        <p class="truncate text-xs md:text-sm lg:text-base">{{ props.description }}</p>
+      </div>
+    </router-link>
   </FadeContent>
 </template>

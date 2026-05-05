@@ -1,13 +1,16 @@
 <script setup lang="ts">
-import { IconExternalLink } from "@tabler/icons-vue";
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
+useHead({ title: () => t("projects.bomberman.title") });
 
 import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
 import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";
-import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.png";
+import GameIntro from "@/assets/images/Projects/Bomberman/GameIntro.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import BlenderLogo from "@/assets/images/Projects/TechIcons/Blender.svg?url";
@@ -16,21 +19,18 @@ import CMakeLogo from "@/assets/images/Projects/TechIcons/CMake.svg?url";
 import DockerLogo from "@/assets/images/Projects/TechIcons/Docker.svg?url";
 import GitLabLogo from "@/assets/images/Projects/TechIcons/GitLab.svg?url";
 import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
-
-function openProject() {
-  window.open("https://github.com/Naleeee/Bomberman", "_blank");
-}
 </script>
 
 <template>
   <div class="flex flex-col">
     <ProjectHeader
-      title="Bomberman"
-      description="3D game created with self developed game engine"
-      role="Game engine developer, game developer"
-      duration="4 weeks"
+      :key="$i18n.locale"
+      :description="t('projects.bomberman.description')"
+      :role="t('projects.bomberman.role')"
+      :duration="t('projects.bomberman.duration')"
       :illustration="Preview"
-      illustrationType="video"
+      title="Bomberman"
+      illustration-type="video"
     >
       <AutoSlidingPictures
         :images="[
@@ -42,60 +42,41 @@ function openProject() {
           { url: GitLabLogo, name: 'GitLab' },
         ]"
       />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        title="Discover the project"
-        colorClass="bg-bomberman-primary text-text-secondary"
-        :link="openProject"
-      />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.bomberman.detailsHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Bomberman is my proposal for the Epitech second year project “Indie Studio”. As a group of 6, we created a
-          game engine based on an ECSE style. This game engine is built using the Raylib graphic library. With this game
-          engine, we needed to create a 3D game in the style of a bomberman.
-        </p>
-        <iframe
-          src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH"
-          title="YouTube video player"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-          class="aspect-video w-full rounded-lg"
-        />
+        <p>{{ t("projects.bomberman.detailsText") }}</p>
+        <!-- <iframe -->
+        <!--   src="https://www.youtube.com/embed/GiqltAQpOHc?si=7TUyjlD1qSIZfrnH" -->
+        <!--   title="Bomberman gameplay demo video" -->
+        <!--   frameborder="0" -->
+        <!--   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;" -->
+        <!--   referrerpolicy="strict-origin-when-cross-origin" -->
+        <!--   allowfullscreen -->
+        <!--   loading="lazy" -->
+        <!--   class="aspect-video w-full rounded-2xl" -->
+        <!-- /> -->
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="Game design"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.bomberman.designHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-medali-primary w-px self-stretch"></div>
-            <p>
-              The game takes place in a child’s room where everything is modelized in 3D. The camera only move between
-              different elements to display the different menus and the game scene.
-            </p>
-          </div>
-          <p>
-            Either in solo or multiplayer game, the goal is to drop bombs on the playground to kill every enemies and be
-            the last player alive. By breaking walls, players can obtain power-ups such as increased speed, more range
-            or more bombs.
-          </p>
+          <p>{{ t("projects.bomberman.designQuote") }}</p>
+          <p>{{ t("projects.bomberman.designText") }}</p>
         </div>
       </div>
-      <img :src="GameIntro" alt="Medali admin page" class="rounded-lg shadow-2xl" />
-      <video class="h-auto w-full rounded-xl shadow-2xl" autoplay loop muted>
+      <img class="shadow-elevated rounded-2xl" :src="GameIntro" alt="Bomberman game intro" />
+      <video class="shadow-elevated h-auto w-full rounded-2xl" autoplay loop muted playsinline preload="metadata">
         <source :src="Gameplay" type="video/mp4" />
       </video>
     </div>

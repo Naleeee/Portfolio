@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "about": "À propos",
+    "resume": "CV",
+    "contact": "Me contacter"
+  },
+  "hero": {
+    "typing": ["Salut, moi c'est Nathan.", "Je suis un développeur fullstack.", "Bienvenue sur mon portfolio !"],
+    "description1": "{developer} salarié et freelance, passionné et animé par la {curiosity} et l'envie de créer des produits innovants et impactants.",
+    "description2": "Diplômé d'{epitech}, je travaille actuellement pour {company} en tant que développeur web fullstack.",
+    "techTitle": "Les technologies que j'utilise :",
+    "ctaProjects": "Voir mes projets",
+    "ctaAbout": "À propos de moi",
+    "developer": "Développeur fullstack",
+    "curiosity": "curiosité",
+    "epitech": "Epitech",
+    "company": "Comptastar"
+  },
+  "home": {
+    "title": "Nathan LEMALE — Portfolio Développeur Fullstack",
+    "experiences": "Découvrez mon parcours",
+    "projects": "Découvrez mes projets"
+  },
+  "about": {
+    "title": "À propos — Nathan LEMALE",
+    "heading": "À propos",
+    "bio1": "Hello ! Moi c'est Nathan, un {developer} français diplômé d'Epitech, école de l'excellence informatique. Ma passion pour la {technology} et l'{computing} a commencé dès le lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale !",
+    "bio2": "Cette curiosité m'a mené plus loin dans le {engineering} — des systèmes bas niveau au développement web et au DevOps. en passant par la cybersécurité.",
+    "bio3": "Aujourd'hui, ce qui me motive, c'est tout ce que l'innovation technologique rend possible. J'aime les projets utiles, qui résolvent de vrais problèmes, et je reste à l'affût des nouvelles idées et technologies !",
+    "developer": "développeur",
+    "technology": "technologie",
+    "computing": "informatique",
+    "engineering": "génie logiciel",
+    "possibilities": "possibilités",
+    "statsYears": "Années de code",
+    "statsCountries": "Pays visités",
+    "statsProjects": "Projets livrés",
+    "pullQuote": "J'aime construire des outils qui font une {highlight}",
+    "pullQuoteHighlight": "vraie différence",
+    "passionsHeading": "En dehors du code...",
+    "musicTitle": "Mélomane",
+    "musicText": "Fasciné par la diversité des genres musicaux et les émotions que la musique transmet. J'adore découvrir de nouveaux artistes. Je suis un fan absolu de Twenty One Pilots et de leur univer incroyable depuis des années.",
+    "travelerTitle": "Voyageur",
+    "travelerText": "J'ai eu de la chance de pouvoir voyager en Corée du Sud pour une année d'échange étudiant, ou via des colos en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
+    "gamerTitle": "Gamer",
+    "gamerText": "Depuis toujours fan de jeux vidéos et la multitude d'univers à explorer. J'aime la stratégie dans Hearthstone, le travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 jusqu'au storytelling unique d'Undertale.",
+    "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
+    "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
+    "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
+  },
+  "notFound": {
+    "title": "Page introuvable — Nathan LEMALE",
+    "message": "Oh oh... Vous vous êtes perdu ?",
+    "backHome": "Retour à l'accueil"
+  },
+  "cta": {
+    "eyebrow": "Travaillons ensemble",
+    "heading": "Une idée ? Une problématique ?",
+    "headingHighlight": "Parlons-en.",
+    "email": "nthn.lemale@gmail.com"
+  },
+  "footer": {
+    "name": "Nathan Lemale",
+    "rights": "Tous droits réservés",
+    "contact": "Contact"
+  },
+  "theme": {
+    "light": "Passer au mode clair",
+    "dark": "Passer au mode sombre"
+  },
+  "projects": {
+    "medali": {
+      "title": "Medali — Nathan LEMALE",
+      "description": "Application de gestion et optimisation des lits hospitaliers",
+      "role": "Développeur front-end, Designer UX/UI",
+      "duration": "2022 - 2025",
+      "cta": "Voir le projet",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "Medali est mon Epitech Innovative Project (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année. L'objectif était de répondre à un problème concret grâce à une solution complète. Celle-ci comprend le développement, ainsi que l'étude de marché, le business model, le branding et tout ce qui est indispensable pour un produit abouti.",
+      "whatHeading": "Qu'est-ce que Medali ?",
+      "whatQuote": "Nous voulions créer un outil avec un impact réel pour les équipes médicales. Après des recherches approfondies, nous avons établi que les hôpitaux et cliniques en France accusaient globalement un retard technologique dans un domaine où chaque minute compte.",
+      "whatText": "En collaboration avec des professionnels de santé, nous avons construit une plateforme web pour gérer et optimiser la gestion des lits hospitaliers."
+    },
+    "flare": {
+      "title": "Flare — Nathan LEMALE",
+      "description": "Jeu de plateforme 2D basé sur la gestion de la lumière",
+      "role": "Développeur, game designer",
+      "duration": "12 semaines",
+      "cta": "Jouer à Flare",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "L'objectif du projet est de créer un jeu complet, incluant le concept, les graphismes, les mécaniques et tout ce qui est lié au jeu vidéo. En groupe de 4, nous avons créé Flare durant le semestre d'automne 2023 de mon échange à Keimyung University en Corée du Sud.",
+      "storyHeading": "Pitch du jeu",
+      "storyQuote": "Il y a cinq mille ans, cinq soleils régnaient sur le monde. Cependant, l'un d'eux devint jaloux de ses frères et tenta de prendre tout le pouvoir. Lors de leur combat, l'un de ses frères le poussa du ciel dans une caverne profonde. Brûlant de désir de vengeance, le soleil déchu veut désormais remonter au ciel et vaincre ses frères.",
+      "storyText": "Pour y parvenir, il devra traverser de nombreuses cavernes, éviter les obstacles et se frayer un chemin vers le sommet, acquérant plus de puissance et de capacités dans sa quête de vengeance.",
+      "flowHeading": "Gameplay",
+      "flowText": "Le joueur se lance dans une quête de vengeance contre ses quatre frères, chacun lié à un élément spécifique (mouvement, eau, vent et guépard). Dans ce jeu de plateforme 2D, il devra explorer différentes cavernes, éviter les obstacles et combattre différents ennemis sur son chemin vers le sommet. Cependant, affaibli par sa chute du soleil, la santé du joueur, représentée par la lumière, diminue lors des attaques et des déplacements. Il devra réfléchir et naviguer avec précaution dans ce labyrinthe de cavernes."
+    },
+    "dotfiles": {
+      "title": "Dotfiles — Nathan LEMALE",
+      "description": "Config de mon environnement de travail",
+      "role": "Développeur",
+      "duration": "Depuis octobre 2022",
+      "cta": "Voir sur GitHub",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "Avoir un environnement de développement maintenable et personnalisé est pour moi primordial. J'utilise NeoVim avec une configuration personnalisée comme éditeur principal, ainsi je garde tous mes paramètres versionnés pour chaque outil que j'utilise au quotidien.",
+      "whatHeading": "C'est quoi les dotfiles ?",
+      "whatQuote": "Les dotfiles sont des fichiers de configuration qui contrôlent le comportement de vos outils de développement.",
+      "whatText": "Nommés d'après leur préfixe '.', ils résident généralement dans votre répertoire personnel. Ma configuration inclut NeoVim, Zsh, Hyprland, Kitty et bien plus.",
+      "neovimHeading": "NeoVim",
+      "neovimText": "NeoVim est un éditeur basé sur Vim, conçu pour l'extensibilité et l'ergonomie. Plutôt qu'une réécriture, c'est une continuation de Vim — avec un riche écosystème de plugins et des options de personnalisation profondes.",
+      "neovimQuote": "J'ai adopté NeoVim en 2021 pour sa flexibilité et son efficacité mais aussi parce que je trouvais l'utilisation stylée. Aujourd'hui, mon setup gère plusieurs langages et je continue d'améliorer mon workflow chaque jour lorsque je découvre des nouveaux outils."
+    },
+    "area21": {
+      "title": "Area 21 — Nathan LEMALE",
+      "description": "Plateforme d'automatisation type IFTTT sur mobile et web",
+      "role": "Développeur front-end desktop/mobile, Designer UX/UI",
+      "duration": "8 semaines",
+      "cta": "Voir le projet",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "Area 21 eTrouver comment remplacer possibilité dans Aboutst mon projet de 3e année d'Epitech \"Area\". En équipe de 4, nous avons construit une application mobile, un tableau de bord web et une API backend. La plateforme permet aux utilisateurs de créer des workflows d'automatisation appelés AREAs.",
+      "whatHeading": "Qu'est-ce qu'une AREA ?",
+      "whatQuote": "Une AREA combine un déclencheur avec une réaction. Lorsqu'un événement spécifique se produit, une action est automatiquement exécutée.",
+      "whatText": "Par exemple, lorsqu'un email est reçu, une nouvelle tâche est automatiquement ajoutée à votre liste de tâches pour vous rappeler de le consulter."
+    },
+    "bomberman": {
+      "title": "Bomberman — Nathan LEMALE",
+      "description": "Jeu 3D créé avec son moteur de jeu",
+      "role": "Développeur du moteur de jeu, développeur du jeu",
+      "duration": "4 semaines",
+      "cta": "Voir le projet",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "Bomberman est mon projet de 2e année d'Epitech \"Indie Studio\". En équipe de 6, nous avons construit un moteur de jeu utilisant une architecture ECS et la bibliothèque graphique Raylib, puis l'avons utilisé pour créer un jeu 3D de type Bomberman.",
+      "designHeading": "Game design",
+      "designQuote": "Le jeu se déroule dans la chambre d'un enfant, entièrement modélisée en 3D. La caméra effectue des transitions entre les différents éléments pour naviguer dans les menus et la scène de jeu.",
+      "designText": "En solo ou en multijoueur, les joueurs posent des bombes pour éliminer leurs adversaires et être le dernier debout. La destruction des murs révèle des power-ups comme l'augmentation de vitesse, la portée étendue et des bombes supplémentaires."
+    },
+    "cards": {
+      "medali": "Logiciel de gestion de lits hospitaliers",
+      "flare": "Jeu de plateforme 2D",
+      "dotfiles": "Config d'environnement dev",
+      "area21": "App d'automatisation type IFTTT",
+      "bomberman": "Jeu vidéo 3D + moteur de jeu"
+    }
+  },
+  "experiences": {
+    "comptastar": {
+      "title": "Développeur Fullstack IA",
+      "description": "Création d'une application de gestion d'entreprise. De la comptabilité à la facturation et la gestion d'OCR pour l'analyse de documents par IA, cette application automatise les opérations de gestion interne et fournit des données en temps réel."
+    },
+    "treefrog": {
+      "title": "Développeur Fullstack",
+      "description": "Développement d'une application de visualisation de données pour comparer et organiser des jeux de données inter expériences. Génération dynamique de graphiques avec plusieurs types de formules, composants PrimeVue et ORM Prisma pour la gestion de base de données."
+    },
+    "yalink2": {
+      "title": "Développeur Fullstack IA",
+      "description": "Développement d'une plateforme web connectant les freelances dans le BTP aux opportunités. Backend Nhost et Hasura. Intégration de fonctionnalités IA pour améliorer l'efficacité de l'équipe commerciale."
+    },
+    "keimyung": {
+      "title": "Game Designer & Développeur",
+      "description": "Année d'échange en Corée du Sud. Développement de plusieurs jeux 2D et 3D avec Unity et C#, incluant des comportements d'IA intelligentes, du level design multijoueur et des mécaniques de jeu."
+    },
+    "yalink1": {
+      "title": "Développeur Fullstack",
+      "description": "Développement d'une application web aidant les freelances dans le BTP à trouver des opportunités et gérer leurs projets. Design UI et amélioration du code existant."
+    },
+    "medali": {
+      "title": "Développeur Frontend",
+      "description": "Développement d'une plateforme de gestion de lits hospitaliers pour fluidifier le parcours patient et accompagner les professionnels de santé. Collaboration avec une équipe composée de 8 personnes sur plusieurs fuseaux horaires."
+    },
+    "innovationHub": {
+      "title": "Coordinateur Hub Innovation",
+      "description": "Gestion du programme innovation d'Epitech Bordeaux. Mentorat d'étudiants sur leurs projets innovants, organisation d'événements, conférences et ateliers avec des intervenants externes."
+    },
+    "premierTech": {
+      "title": "Développeur D'Applications Industrielles",
+      "description": "Développement d'outils de gestion de lignes de production industrielles. Création de programmes intégrés pour les calculs automatisés et le traitement de données capteurs."
+    },
+    "epitech": {
+      "title": "Étudiant en Informatique",
+      "description": "Diplôme en 5 ans couvrant la programmation bas niveau, la conception orientée objet, le développement web, le DevOps et la cybersécurité."
+    }
+  }
+}

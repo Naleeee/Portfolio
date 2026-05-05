@@ -1,10 +1,15 @@
 <script setup lang="ts">
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
 import { IconDeviceGamepad2 } from "@tabler/icons-vue";
 
-import FlareLogo from "@/assets/images/Projects/FlareLogo.png";
-import MapPreview from "@/assets/images/Projects/Flare/MapPreview.png";
-import FlarePathfinding from "@/assets/images/Projects/Flare/FlarePathfinding.gif";
-import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.gif";
+const { t } = useI18n();
+useHead({ title: () => t("projects.flare.title") });
+
+import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
+import MapPreview from "@/assets/images/Projects/Flare/MapPreview.webp";
+import FlarePathfinding from "@/assets/images/Projects/Flare/FlarePathfinding.mp4?url";
+import PlayerPreview from "@/assets/images/Projects/Flare/PlayerPreview.mp4?url";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
@@ -24,94 +29,77 @@ function openProject() {
 <template>
   <div class="flex flex-col">
     <ProjectHeader
-      title="Flare"
-      description="2D platformer game based on light management"
-      role="Game developer, game designer"
-      duration="12 weeks"
+      :key="$i18n.locale"
+      :description="t('projects.flare.description')"
+      :role="t('projects.flare.role')"
+      :duration="t('projects.flare.duration')"
       :illustration="FlareLogo"
+      title="Flare"
     >
       <AutoSlidingPictures
         :images="[
-          { url: UnityLogo, name: 'Unity' },
+          { url: UnityLogo, name: 'Unity', darkInvert: true },
           { url: CSharpLogo, name: 'CSharp' },
           { url: JiraLogo, name: 'Jira' },
-          { url: GitHubLogo, name: 'GitHub' },
+          { url: GitHubLogo, name: 'GitHub', darkInvert: true },
         ]"
       />
       <ButtonComponent
         :icon="IconDeviceGamepad2"
-        title="Try the game"
-        colorClass="bg-flare-primary text-text-secondary"
-        :link="openProject"
+        :title="t('projects.flare.cta')"
+        color-class="bg-flare-primary text-text-secondary"
+        @click="openProject"
       />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.flare.detailsHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          The purpose of the project is to create a complete game, it includes the main concept, the graphics and
-          everything linked to a videogame. As a group of 4, we created a complete game with its design, story and
-          mechanics.<br /><br />Flare has been created during the fall semester 2023 of my exchange with the Keimyung
-          University in South Korea.
-        </p>
+        <p v-for="(paragraph, i) in t('projects.flare.detailsText').split('|')" :key="i">{{ paragraph }}</p>
         <iframe
+          class="aspect-video w-full rounded-2xl"
           src="https://www.youtube.com/embed/qgHc6x0Rla4?si=NofD1YfFMaWvS7OV"
-          title="YouTube video player"
+          title="Flare gameplay demo video"
           frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
-          class="aspect-video w-full rounded-lg"
+          loading="lazy"
         />
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="Game story"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.flare.storyHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-flare-primary w-px self-stretch"></div>
-            <p>
-              Five thousand years ago, five suns ruled the world. However, one grew jealous of his brothers and
-              attempted to take all the power. As they fought, one of his brothers pushed him off the sky right into a
-              deep cavern. Fuming with desire for revenge, the fallen sun now wants to go back up to the sky and beat
-              his brothers.
-            </p>
-          </div>
-          <p>
-            To do so, he will need to travel through many caverns, avoid obstacles and fight his way back to the top,
-            acquiring more power and abilities on his quest for revenge.
-          </p>
+          <p>{{ t("projects.flare.storyQuote") }}</p>
+          <p>{{ t("projects.flare.storyText") }}</p>
         </div>
         <div class="flex flex-col justify-center gap-4 md:flex-row">
-          <img :src="MapPreview" alt="Map preview" class="w-full rounded-lg shadow-2xl md:max-w-[70%]" />
-          <img :src="PlayerPreview" alt="Player preview" class="rounded-lg shadow-2xl md:max-w-[30%]" />
+          <img class="shadow-elevated w-full rounded-2xl md:max-w-[70%]" :src="MapPreview" alt="Map preview" />
+          <video class="shadow-elevated rounded-2xl md:max-w-[30%]" autoplay loop muted playsinline preload="metadata">
+            <source :src="PlayerPreview" type="video/mp4" />
+          </video>
         </div>
       </div>
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Game flow"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.flare.flowHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          The player embarks on a quest for revenge against his four brothers, each tied to a specific element
-          (movement, water, wind and cheetah), in a desire to take the power back. In this 2D platformer, he will have
-          to explore different caverns, avoid obstacles and fight different enemies on his way to the top.
-          <br /><br />
-          However, weakened from falling from the sun, the player’s health, represented through light, decreases when
-          using attacks and movement. He will have to carefully think and navigate in this labyrinth of caverns.
-        </p>
-        <img :src="FlarePathfinding" alt="Flare pathfinding" class="rounded-lg shadow-2xl" />
+        <p v-for="(paragraph, i) in t('projects.flare.flowText').split('|')" :key="i">{{ paragraph }}</p>
+        <video class="shadow-elevated w-full rounded-2xl" autoplay loop muted playsinline preload="metadata">
+          <source :src="FlarePathfinding" type="video/mp4" />
+        </video>
       </div>
     </div>
   </div>

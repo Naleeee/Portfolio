@@ -3,7 +3,8 @@
 -->
 
 <template>
-  <p
+  <component
+    :is="tag"
     ref="textRef"
     :class="`split-parent inline-block overflow-hidden whitespace-normal ${className}`"
     :style="{
@@ -12,19 +13,17 @@
     }"
   >
     {{ text }}
-  </p>
+  </component>
 </template>
 
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted, watch, nextTick, useTemplateRef } from "vue";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText as GSAPSplitText } from "gsap/SplitText";
-
-gsap.registerPlugin(ScrollTrigger, GSAPSplitText);
 
 export interface SplitTextProps {
   text: string;
+  tag?: string;
   className?: string;
   delay?: number;
   duration?: number;
@@ -39,6 +38,8 @@ export interface SplitTextProps {
 }
 
 const props = withDefaults(defineProps<SplitTextProps>(), {
+  onLetterAnimationComplete: undefined,
+  tag: "p",
   className: "",
   delay: 100,
   duration: 0.6,
@@ -57,9 +58,9 @@ const emit = defineEmits<{
 
 const textRef = useTemplateRef<HTMLParagraphElement>("textRef");
 const animationCompletedRef = ref(false);
-const scrollTriggerRef = ref<ScrollTrigger | null>(null);
-const timelineRef = ref<gsap.core.Timeline | null>(null);
-const splitterRef = ref<GSAPSplitText | null>(null);
+let scrollTriggerInstance: ScrollTrigger | null = null;
+let timelineInstance: gsap.core.Timeline | null = null;
+let splitterInstance: GSAPSplitText | null = null;
 
 const initializeAnimation = async () => {
   if (typeof window === "undefined" || !textRef.value || !props.text) return;
@@ -80,7 +81,7 @@ const initializeAnimation = async () => {
       absolute: absoluteLines,
       linesClass: "split-line",
     });
-    splitterRef.value = splitter;
+    splitterInstance = splitter;
   } catch (error) {
     console.error("Failed to create SplitText:", error);
     return;
@@ -125,7 +126,7 @@ const initializeAnimation = async () => {
       toggleActions: "play none none none",
       once: true,
       onToggle: (self) => {
-        scrollTriggerRef.value = self;
+        scrollTriggerInstance = self;
       },
     },
     smoothChildTiming: true,
@@ -141,7 +142,7 @@ const initializeAnimation = async () => {
     },
   });
 
-  timelineRef.value = tl;
+  timelineInstance = tl;
 
   tl.set(targets, { ...props.from, immediateRender: false, force3D: true });
   tl.to(targets, {
@@ -154,18 +155,18 @@ const initializeAnimation = async () => {
 };
 
 const cleanup = () => {
-  if (timelineRef.value) {
-    timelineRef.value.kill();
-    timelineRef.value = null;
+  if (timelineInstance) {
+    timelineInstance.kill();
+    timelineInstance = null;
   }
-  if (scrollTriggerRef.value) {
-    scrollTriggerRef.value.kill();
-    scrollTriggerRef.value = null;
+  if (scrollTriggerInstance) {
+    scrollTriggerInstance.kill();
+    scrollTriggerInstance = null;
   }
-  if (splitterRef.value) {
+  if (splitterInstance) {
     gsap.killTweensOf(textRef.value);
-    splitterRef.value.revert();
-    splitterRef.value = null;
+    splitterInstance.revert();
+    splitterInstance = null;
   }
 };
 
@@ -184,11 +185,8 @@ watch(
     () => props.duration,
     () => props.ease,
     () => props.splitType,
-    () => props.from,
-    () => props.to,
     () => props.threshold,
     () => props.rootMargin,
-    () => props.onLetterAnimationComplete,
   ],
   () => {
     cleanup();

@@ -5,9 +5,6 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, watch, useTemplateRef } from "vue";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface AnimatedContentProps {
   distance?: number;
@@ -42,10 +39,25 @@ const emit = defineEmits<{
 }>();
 
 const containerRef = useTemplateRef<HTMLDivElement>("containerRef");
+let currentTween: gsap.core.Tween | null = null;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-onMounted(() => {
+const createAnimation = () => {
   const el = containerRef.value;
   if (!el) return;
+
+  if (prefersReducedMotion) {
+    gsap.set(el, { opacity: 1 });
+    return;
+  }
+
+  // Kill only this instance's tween and trigger
+  if (currentTween) {
+    currentTween.scrollTrigger?.kill();
+    currentTween.kill();
+    currentTween = null;
+  }
+  gsap.killTweensOf(el);
 
   const axis = props.direction === "horizontal" ? "x" : "y";
   const offset = props.reverse ? -props.distance : props.distance;
@@ -57,7 +69,7 @@ onMounted(() => {
     opacity: props.animateOpacity ? props.initialOpacity : 1,
   });
 
-  gsap.to(el, {
+  currentTween = gsap.to(el, {
     [axis]: 0,
     scale: 1,
     opacity: 1,
@@ -72,6 +84,10 @@ onMounted(() => {
       once: true,
     },
   });
+};
+
+onMounted(() => {
+  createAnimation();
 });
 
 watch(
@@ -88,45 +104,18 @@ watch(
     props.delay,
   ],
   () => {
-    const el = containerRef.value;
-    if (!el) return;
-
-    ScrollTrigger.getAll().forEach((t) => t.kill());
-    gsap.killTweensOf(el);
-
-    const axis = props.direction === "horizontal" ? "x" : "y";
-    const offset = props.reverse ? -props.distance : props.distance;
-    const startPct = (1 - props.threshold) * 100;
-
-    gsap.set(el, {
-      [axis]: offset,
-      scale: props.scale,
-      opacity: props.animateOpacity ? props.initialOpacity : 1,
-    });
-
-    gsap.to(el, {
-      [axis]: 0,
-      scale: 1,
-      opacity: 1,
-      duration: props.duration,
-      ease: props.ease,
-      delay: props.delay,
-      onComplete: () => emit("complete"),
-      scrollTrigger: {
-        trigger: el,
-        start: `top ${startPct}%`,
-        toggleActions: "play none none none",
-        once: true,
-      },
-    });
+    createAnimation();
   },
-  { deep: true },
 );
 
 onUnmounted(() => {
   const el = containerRef.value;
+  if (currentTween) {
+    currentTween.scrollTrigger?.kill();
+    currentTween.kill();
+    currentTween = null;
+  }
   if (el) {
-    ScrollTrigger.getAll().forEach((t) => t.kill());
     gsap.killTweensOf(el);
   }
 });

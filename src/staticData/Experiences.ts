@@ -13,6 +13,7 @@ import GraphQLLogo from "@/assets/images/Projects/TechIcons/GraphQL.svg?url";
 import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
 import KubernetesLogo from "@/assets/images/Projects/TechIcons/Kubernetes.svg?url";
 import MySQLLogo from "@/assets/images/Projects/TechIcons/MySQL.svg?url";
+import NestLogo from "@/assets/images/Projects/TechIcons/Nest.js.svg?url";
 import DotNetLogo from "@/assets/images/Projects/TechIcons/NET core.svg?url";
 import NextLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
 import PostgreSQLLogo from "@/assets/images/Projects/TechIcons/PostgreSQL.svg?url";
@@ -24,86 +25,111 @@ import UnityLogo from "@/assets/images/Projects/TechIcons/Unity.svg?url";
 import ViteLogo from "@/assets/images/Projects/TechIcons/Vite.js.svg?url";
 import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
 
-export const ExperiencesList = [
+export interface Experience {
+  key: string;
+  company: string;
+  link: string;
+  startDate: string;
+  endDate: string;
+  logo?: string;
+  logoDarkInvert?: boolean;
+  technos?: { url: string; name: string; darkInvert?: boolean }[];
+  tags?: string[];
+}
+
+const experienceLogos = import.meta.glob<string>("/src/assets/images/Experiences/*", {
+  eager: true,
+  import: "default",
+  query: "?url",
+});
+
+export function getExperienceLogo(filename: string): string {
+  return experienceLogos[`/src/assets/images/Experiences/${filename}`] ?? "";
+}
+
+export const ExperiencesList: Experience[] = [
   {
+    key: "comptastar",
+    company: "Comptastar / Paystar",
+    link: "https://comptastar.fr/",
+    startDate: "Dec 2025",
+    endDate: "Present",
+    logo: "ComptastarLogo.svg",
+    technos: [
+      { url: NextLogo, name: "Next.js", darkInvert: true },
+      { url: TypeScriptLogo, name: "TypeScript" },
+      { url: NestLogo, name: "Nest" },
+      { url: PostgreSQLLogo, name: "PostgreSQL" },
+    ],
+  },
+  {
+    key: "treefrog",
     company: "Treefrog Therapeutics",
     link: "https://treefrog.fr/",
     startDate: "Apr 2025",
-    endDate: "Present",
-    logo: "TreefrogLogo.png",
-    title: "Fullstack web developer",
-    description: `
-      Creation of an app to visualize, compare and organize data. Multiple chart generation
-      through many available formulas types. Uses Prime Vue components for a better user experience and prisma ORM for database management.
-      Easily import and centralize data throughout many teams.
-    `,
+    endDate: "Oct 2025",
+    logo: "TreefrogLogo.webp",
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
-      { url: ExpressLogo, name: "Express" },
-      { url: CypressLogo, name: "Cypress" },
+      { url: ExpressLogo, name: "Express", darkInvert: true },
+      { url: CypressLogo, name: "Cypress", darkInvert: true },
       { url: FigmaLogo, name: "Figma" },
       { url: PostgreSQLLogo, name: "PostgreSQL" },
     ],
   },
   {
+    key: "yalink2",
     company: "Yalink",
     link: "https://yalink.fr/",
     startDate: "Sep 2024",
     endDate: "Feb 2025",
     logo: "YalinkLogo.svg",
-    title: "Fullstack web AI developer",
-    description:
-      "Development of a web application to help freelancers find jobs and manage their projects. Uses nhost and hasura for simple backend and database management. Integration of AI features to enhance salesman experience and productivity.",
+    logoDarkInvert: true,
     technos: [
-      { url: NextLogo, name: "Next.js" },
+      { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
       { url: GraphQLLogo, name: "GraphQL" },
       { url: FigmaLogo, name: "Figma" },
     ],
   },
   {
+    key: "keimyung",
     company: "Keimyung University",
     link: "https://www.kmu.ac.kr/uni/eng/main.jsp",
     startDate: "Aug 2023",
     endDate: "Jun 2024",
-    logo: "KeimyungLogo.png",
-    title: "Game designer and developer",
-    description:
-      "Exchange program in South Korea. Development of multiple 2D and 3D games using Unity and C#. IA bosses, level design multiplayer and game mechanics implementation.",
+    logo: "KeimyungLogo.webp",
     technos: [
-      { url: UnityLogo, name: "Unity" },
+      { url: UnityLogo, name: "Unity", darkInvert: true },
       { url: CSharpLogo, name: "CSharp" },
       { url: CppLogo, name: "C++" },
       { url: JiraLogo, name: "Jira" },
-      { url: GitHubLogo, name: "GitHub" },
+      { url: GitHubLogo, name: "GitHub", darkInvert: true },
     ],
   },
   {
+    key: "yalink1",
     company: "Yalink",
     link: "https://yalink.fr/",
     startDate: "Apr 2023",
     endDate: "Aug 2023",
     logo: "YalinkLogo.svg",
-    title: "Fullstack web developer",
-    description:
-      "Creation of a web application to help freelancers find jobs and manage their projects. UI design and improvement of existing project.",
+    logoDarkInvert: true,
     technos: [
-      { url: NextLogo, name: "Next.js" },
+      { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
       { url: GraphQLLogo, name: "GraphQL" },
       { url: FigmaLogo, name: "Figma" },
     ],
   },
   {
+    key: "medali",
     company: "Medali",
     link: "https://medali.fr/",
     startDate: "Sep 2023",
     endDate: "Present",
-    logo: "MedaliLogo.png",
-    title: "Frontend app and web developer",
-    description:
-      "Creation of a hospital bed management software to simplify and optimize hospital's patients workflow, and improve healthcare profesionals in their day to day tasks. Working with a team of 8 students, with large timezone differences.",
+    logo: "MedaliLogo.webp",
     technos: [
       { url: VueLogo, name: "Vue.js" },
       { url: TypeScriptLogo, name: "TypeScript" },
@@ -114,43 +140,38 @@ export const ExperiencesList = [
       { url: JiraLogo, name: "Jira" },
       { url: GitLabLogo, name: "GitLab" },
       { url: FigmaLogo, name: "Figma" },
-      { url: CypressLogo, name: "Cypress" },
+      { url: CypressLogo, name: "Cypress", darkInvert: true },
       { url: SonarQubeLogo, name: "SonarQube" },
       { url: MySQLLogo, name: "MySQL" },
       { url: ConfluenceLogo, name: "Confluence" },
     ],
   },
   {
+    key: "innovationHub",
     company: "Epitech - Innovation Hub",
     link: "https://www.epitech.eu/",
     startDate: "Jan 2022",
     endDate: "Jul 2022",
-    logo: "EpitechLogo.png",
-    title: "Innovation Hub coordinator",
-    description:
-      "Coordinator of the innovation section of Epitech at Bordeaux. Mentoring and assisting students on their personal innovative projects. Coordinated events, talks and workshops featuring guest speakers from external organizations.",
+    logo: "EpitechLogo.webp",
     tags: ["Project management", "Arduino", "3D Printing"],
   },
   {
+    key: "premierTech",
     company: "Premier Tech Digital",
     link: "https://www.ptdigital.com/",
     startDate: "Jul 2021",
     endDate: "Dec 2021",
-    logo: "PremierTechLogo.png",
-    title: "Industrial application developer",
-    description:
-      "Creation of multiple tools to manage production lines. Development of integrated programs to manage calculations and sensors.",
+    logo: "PremierTechLogo.webp",
+    logoDarkInvert: true,
     tags: ["C#", "Ignition", "Operations Hub"],
   },
   {
+    key: "epitech",
     company: "Epitech",
     link: "https://www.epitech.eu/",
     startDate: "Sep 2020",
     endDate: "Sep 2025",
-    logo: "EpitechLogo.png",
-    title: "Informatic developer student",
-    description:
-      "5 years diplome including multiple IT sectors like low-level programming, object oriented, web, devops,  cybersecurity...",
+    logo: "EpitechLogo.webp",
     technos: [
       { url: CLogo, name: "C" },
       { url: CppLogo, name: "C++" },

@@ -4,9 +4,10 @@
 
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted, watch, nextTick, useTemplateRef } from "vue";
+import { observe, unobserve } from "@/composables/useSharedObserver";
 
 interface DecryptedTextProps {
-  text: string;
+  text?: string;
   speed?: number;
   maxIterations?: number;
   sequential?: boolean;
@@ -37,6 +38,8 @@ const emit = defineEmits<{
   animationComplete: [];
 }>();
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 const containerRef = useTemplateRef<HTMLSpanElement>("containerRef");
 const displayText = ref(props.text);
 const isHovering = ref(false);
@@ -45,7 +48,6 @@ const revealedIndices = ref(new Set<number>());
 const hasAnimated = ref(false);
 
 let interval: number | null = null;
-let intersectionObserver: IntersectionObserver | null = null;
 
 watch(
   [
@@ -131,6 +133,13 @@ watch(
       interval = null;
     }
 
+    if (prefersReducedMotion) {
+      displayText.value = props.text;
+      revealedIndices.value = new Set(props.text.split("").map((_, i) => i));
+      isScrambling.value = false;
+      return;
+    }
+
     if (isHovering.value) {
       isScrambling.value = true;
       interval = setInterval(() => {
@@ -182,25 +191,14 @@ const handleMouseLeave = () => {
 onMounted(async () => {
   if (props.animateOn === "view") {
     await nextTick();
-
-    const observerCallback = (entries: IntersectionObserverEntry[]) => {
-      entries.forEach((entry) => {
+    if (containerRef.value) {
+      observe(containerRef.value, (entry) => {
         if (entry.isIntersecting && !hasAnimated.value) {
           isHovering.value = true;
           hasAnimated.value = true;
+          if (containerRef.value) unobserve(containerRef.value);
         }
       });
-    };
-
-    const observerOptions = {
-      root: null,
-      rootMargin: "0px",
-      threshold: 0.1,
-    };
-
-    intersectionObserver = new IntersectionObserver(observerCallback, observerOptions);
-    if (containerRef.value) {
-      intersectionObserver.observe(containerRef.value);
     }
   }
 });
@@ -209,8 +207,8 @@ onUnmounted(() => {
   if (interval) {
     clearInterval(interval);
   }
-  if (intersectionObserver && containerRef.value) {
-    intersectionObserver.unobserve(containerRef.value);
+  if (containerRef.value) {
+    unobserve(containerRef.value);
   }
 });
 </script>

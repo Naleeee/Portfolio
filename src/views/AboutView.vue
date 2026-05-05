@@ -1,106 +1,205 @@
 <script setup lang="ts">
-import BlossomLeft from "@/assets/images/BlossomLeft.jpg";
-import PassionSection from "@/components/about/PassionSection.vue";
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
+import { ref, onMounted } from "vue";
+import BlossomLeft from "@/assets/images/BlossomLeft.webp";
 
-import MusicCd from "@/assets/icons/MusicCd.svg?url";
-import EarthGlobe from "@/assets/icons/EarthGlobe.svg?url";
-import ModernJoystick from "@/assets/icons/ModernJoystick.svg?url";
-import TopIllustration from "@/assets/images/TwentyOnePilots.png";
+const { t } = useI18n();
+useHead({ title: () => t("about.title") });
+import TopIllustration from "@/assets/images/BreachTop.jpg";
+import VinylPlayer from "@/components/about/VinylPlayer.vue";
+import MiniTetris from "@/components/about/MiniTetris.vue";
+import InteractiveGlobe from "@/components/about/InteractiveGlobe.vue";
 
 import SplitText from "@/TextAnimations/SplitText/SplitText.vue";
 import DecryptedText from "@/TextAnimations/DecryptedText/DecryptedText.vue";
 import FadeContent from "@/Animations/FadeContent/FadeContent.vue";
+import SectionDivider from "@/components/layout/SectionDivider.vue";
+import { observe, unobserve } from "@/composables/useSharedObserver";
+
+// Stats count-up
+const yearsCoding = new Date().getFullYear() - 2020;
+
+const stats = [
+  { value: yearsCoding, suffix: "+", labelKey: "about.statsYears" },
+  { value: 12, labelKey: "about.statsCountries" },
+  { value: 5, labelKey: "about.statsProjects" },
+];
+
+const counters = ref(stats.map(() => 0));
+const statsRef = ref<HTMLDivElement | null>(null);
+let counted = false;
+
+function animateCounters() {
+  if (counted) return;
+  counted = true;
+  stats.forEach((stat, i) => {
+    const duration = 1500;
+    const steps = 40;
+    const increment = stat.value / steps;
+    let current = 0;
+    const interval = setInterval(() => {
+      current += increment;
+      if (current >= stat.value) {
+        counters.value[i] = stat.value;
+        clearInterval(interval);
+      } else {
+        counters.value[i] = Math.floor(current);
+      }
+    }, duration / steps);
+  });
+}
+
+onMounted(() => {
+  if (statsRef.value) {
+    observe(statsRef.value, (entry) => {
+      if (entry.isIntersecting) {
+        animateCounters();
+        if (statsRef.value) unobserve(statsRef.value);
+      }
+    });
+  }
+});
 </script>
 
 <template>
-  <div class="flex h-full flex-col gap-6 px-[10vw] py-8 md:px-[15vw]">
+  <div class="page-container flex h-full flex-col gap-10 py-12 md:gap-16 md:py-16">
+    <!-- Bio section -->
     <div class="flex flex-col gap-6 md:gap-12">
-      <div class="flex flex-col items-center justify-center gap-4 md:flex-row md:gap-20">
+      <div class="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-16">
         <FadeContent :blur="true">
           <img
-            class="h-48 w-48 rounded-full object-cover md:h-[300px] md:w-[300px]"
+            class="h-48 w-48 rounded-full object-cover md:h-55 md:w-55 xl:h-75 xl:w-75"
             :src="BlossomLeft"
-            alt="About View Image"
+            alt="Nathan Lemale portrait"
           />
         </FadeContent>
 
         <div class="flex w-full max-w-3xl flex-col gap-4">
-          <SplitText
-            class="!text-start !text-4xl font-bold"
-            :text="'About me'"
-            :split="true"
-            :animation-duration="0.5"
-          />
-          <p>
-            My name is Nathan. I'm a French
-            <DecryptedText text="developer" :speed="90" sequential animate-on="view" class="font-bold" />
-            currently studying at Epitech Technology.
-            <br /><br />
-            My passion for
-            <DecryptedText text="technology" :speed="90" sequential animate-on="view" class="font-bold" />
-            and
-            <DecryptedText text="computing" :speed="90" sequential animate-on="view" class="font-bold" />
-            started at a very young age and intensified during my high school years. I was able to discover fascinating
-            tools such as programming, voice recognition and 3D modelling, by creating a voice-activated piece l of
-            furniture. <br /><br />
-            I then developed a
-            <DecryptedText text="passion" :speed="90" sequential animate-on="view" class="font-bold" />
-            for the vast world of programming during my studies, moving on to low-level programming, the web and DevOps.
-          </p>
+          <SplitText class="text-start! text-4xl! font-bold" :text="t('about.heading')" :duration="0.5" tag="h1" />
+          <i18n-t keypath="about.bio1" tag="p">
+            <template #developer>
+              <DecryptedText class="font-bold" :text="t('about.developer')" :speed="90" sequential animate-on="view" />
+            </template>
+            <template #technology>
+              <DecryptedText class="font-bold" :text="t('about.technology')" :speed="90" sequential animate-on="view" />
+            </template>
+            <template #computing>
+              <strong>{{ t("about.computing") }}</strong>
+            </template>
+          </i18n-t>
+          <i18n-t keypath="about.bio2" tag="p">
+            <template #engineering>
+              <strong>{{ t("about.engineering") }}</strong>
+            </template>
+          </i18n-t>
         </div>
       </div>
-      <p>
-        Nowadays, I'm fascinated by the almost infinite
-        <DecryptedText text="possibilities" :speed="90" sequential animate-on="view" class="font-bold" />
-        that technology offers. I love working on great projects that have a real impact on society and I'm always ready
-        to discover new and exciting horizons.
-      </p>
+      <i18n-t keypath="about.bio3" tag="p">
+        <template #possibilities>
+          <DecryptedText class="font-bold" :text="t('about.possibilities')" :speed="90" sequential animate-on="view" />
+        </template>
+      </i18n-t>
     </div>
-    <h1 class="text-2xl font-bold underline">Outside work, I'm a ...</h1>
-    <div class="flex flex-col gap-6">
-      <div class="flex w-full flex-col items-start gap-6 md:flex-row">
-        <PassionSection title="Music fan" :imagePath="MusicCd">
-          <p>
-            I find the
-            <DecryptedText text="emotions" :speed="90" sequential animate-on="view" class="font-bold" />
-            that music can convey fascinating and the
-            <DecryptedText text="diversity" :speed="90" sequential animate-on="view" class="font-bold" />
-            of styles that make up this great art. I'm always keen to
-            <DecryptedText text="discover" :speed="90" sequential animate-on="view" class="font-bold" />
-            new artists and their worlds. My favorite music band are the
-            <DecryptedText text="Twenty One Piots" :speed="90" sequential animate-on="view" class="font-bold" />
-            , I find their universe so complete. The themes they tackle are really powerful and the emotions they convey
-            very touching. I can't wait classfor their next album!
-          </p>
-        </PassionSection>
-        <img :src="TopIllustration" alt="Twenty One Pilots illustration" class="rounded-lg shadow-2xl md:w-1/2" />
+
+    <SectionDivider />
+
+    <!-- Stats strip -->
+    <FadeContent :blur="true" :delay="200">
+      <div
+        ref="statsRef"
+        class="bg-secondary-300/5 flex flex-col items-center justify-center gap-8 rounded-3xl py-8 md:flex-row md:gap-16 md:py-10"
+      >
+        <div v-for="(stat, i) in stats" :key="stat.labelKey" class="flex flex-col items-center gap-1">
+          <span class="font-momcake text-primary-400 text-4xl font-bold md:text-5xl">
+            {{ counters[i] }}{{ stat.suffix || "" }}
+          </span>
+          <span class="text-subtitle font-mono text-sm font-medium tracking-wide uppercase">{{
+            t(stat.labelKey)
+          }}</span>
+        </div>
       </div>
-      <div class="flex w-full flex-col gap-6 md:flex-row">
-        <PassionSection title="Traveler" :imagePath="EarthGlobe">
-          <p>
-            I've been lucky enough to
-            <DecryptedText text="travel" :speed="90" sequential animate-on="view" class="font-bold" />
-            a number of countries, including South Korea, where I spent an exchange year at Keimyung University. I've
-            also visited Sweden, Cyprus, the Azores archipelago and England on several occasions. I like to think that
-            this has given me the ability to
-            <DecryptedText text="adapt" :speed="90" sequential animate-on="view" class="font-bold" />
-            and boosted my
-            <DecryptedText text="curiosity" :speed="90" sequential animate-on="view" class="font-bold" />
-            about the unknown.
-          </p>
-        </PassionSection>
-        <PassionSection title="Gamer" :imagePath="ModernJoystick">
-          <p>
-            Passionate about video games since a very young age, I love spending time with friends
-            <DecryptedText text="exploring" :speed="90" sequential animate-on="view" class="font-bold" />
-            beautiful environments or finding the most
-            <DecryptedText text="original" :speed="90" sequential animate-on="view" class="font-bold" />
-            way to achieve my goal. I really enjoy strategy games like Hearthstone, playing as part of a
-            <DecryptedText text="team" :speed="90" sequential animate-on="view" class="font-bold" />
-            in Overwatch, exploring the world of Red Dead Redemption 2 or admiring the relationship with the player in
-            Undertale.
-          </p>
-        </PassionSection>
+    </FadeContent>
+
+    <!-- Pull quote -->
+    <FadeContent :blur="true" :delay="100">
+      <blockquote class="text-center">
+        <p class="font-momcake text-text-primary text-[clamp(1.5rem,4vw,2.5rem)] leading-tight font-bold italic">
+          {{ t("about.pullQuote", { highlight: "" }) }}
+          <span class="text-primary-400">{{ t("about.pullQuoteHighlight") }}</span>
+        </p>
+      </blockquote>
+    </FadeContent>
+
+    <SectionDivider />
+
+    <!-- Passions -->
+    <div class="flex flex-col gap-6">
+      <h2 class="text-2xl font-bold">{{ t("about.passionsHeading") }}</h2>
+
+      <div class="flex flex-col gap-5">
+        <!-- Music card -->
+        <FadeContent :blur="true" :delay="0">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">01</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.musicTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.musicTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.musicText") }}</p>
+            </div>
+            <div class="flex h-40 w-40 shrink-0 items-center justify-center">
+              <VinylPlayer :album-art="TopIllustration" :size="140" />
+            </div>
+          </div>
+        </FadeContent>
+
+        <!-- Travel card -->
+        <FadeContent :blur="true" :delay="100">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">02</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.travelerTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.travelerTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.travelerText") }}</p>
+            </div>
+            <div class="flex shrink-0 items-center justify-center">
+              <InteractiveGlobe :size="180" />
+            </div>
+          </div>
+        </FadeContent>
+
+        <!-- Gamer card -->
+        <FadeContent :blur="true" :delay="200">
+          <div
+            class="bg-secondary-300/5 flex flex-col items-center gap-6 overflow-hidden rounded-3xl p-6 md:flex-row md:p-8"
+          >
+            <div class="flex flex-1 flex-col gap-3">
+              <div class="flex items-center gap-4">
+                <span class="text-primary-400 font-mono text-2xl font-bold opacity-40">03</span>
+                <div>
+                  <h3 class="text-lg font-bold">{{ t("about.gamerTitle") }}</h3>
+                  <p class="text-subtitle text-sm italic">{{ t("about.gamerTagline") }}</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed md:text-base">{{ t("about.gamerText") }}</p>
+            </div>
+            <div class="flex h-40 w-40 shrink-0 items-center justify-center">
+              <MiniTetris :size="70" :speed="80" />
+            </div>
+          </div>
+        </FadeContent>
       </div>
     </div>
   </div>

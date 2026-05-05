@@ -1,12 +1,15 @@
 <script setup lang="ts">
-import { IconExternalLink } from "@tabler/icons-vue";
+import { useHead } from "@unhead/vue";
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
+useHead({ title: () => t("projects.area21.title") });
 
 import WhatIsAnArea from "@/assets/images/Projects/Area21/WhatIsAnArea.png";
-import WebPreview from "@/assets/images/Projects/Area21/WebPreview.png";
+import WebPreview from "@/assets/images/Projects/Area21/WebPreview.webp";
 
 import ProjectHeader from "@/components/projects/ProjectHeader.vue";
 import AutoSlidingPictures from "@/components/AutoSlidingPictures.vue";
-import ButtonComponent from "@/components/ButtonComponent.vue";
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 
 import AndroidLogo from "@/assets/images/Projects/TechIcons/Android.svg?url";
@@ -18,78 +21,56 @@ import JiraLogo from "@/assets/images/Projects/TechIcons/Jira.svg?url";
 import NextJsLogo from "@/assets/images/Projects/TechIcons/Next.js.svg?url";
 import ReactLogo from "@/assets/images/Projects/TechIcons/React.svg?url";
 import TypeScriptLogo from "@/assets/images/Projects/TechIcons/TypeScript.svg?url";
-
-function openProject() {
-  window.open("https://github.com/Naleeee/Area-21", "_blank");
-}
 </script>
 
 <template>
   <div class="flex flex-col">
     <ProjectHeader
-      title="Area 21"
-      description="Mobile app and web oage recreating self IFTTT management"
-      role="Desktop/mobile front-end developer, UX/UI Designer"
-      duration="8 weeks"
+      :key="$i18n.locale"
+      :description="t('projects.area21.description')"
+      :role="t('projects.area21.role')"
+      :duration="t('projects.area21.duration')"
       :illustration="WhatIsAnArea"
+      title="Area 21"
     >
       <AutoSlidingPictures
         :images="[
           { url: ReactLogo, name: 'React' },
           { url: TypeScriptLogo, name: 'TypeScript' },
           { url: AndroidLogo, name: 'Android' },
-          { url: NextJsLogo, name: 'Next.js' },
-          { url: ExpressLogo, name: 'Express.js' },
+          { url: NextJsLogo, name: 'Next.js', darkInvert: true },
+          { url: ExpressLogo, name: 'Express.js', darkInvert: true },
           { url: DockerLogo, name: 'Docker' },
           { url: JiraLogo, name: 'Jira' },
           { url: GitLabLogo, name: 'GitLab' },
           { url: FigmaLogo, name: 'Figma' },
         ]"
       />
-      <ButtonComponent
-        :icon="IconExternalLink"
-        title="Discover the project"
-        colorClass="bg-area-primary text-text-secondary"
-        :link="openProject"
-      />
     </ProjectHeader>
-    <div class="flex flex-col gap-8 px-[10vw] py-[3vw] md:gap-16 md:px-[15vw]">
+    <div class="page-container flex flex-col gap-8 py-12 md:gap-16 md:py-20">
       <div class="flex flex-col gap-4 md:gap-8">
         <ScrollFloat
-          children="Project Details"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.area21.detailsHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
-        <p>
-          Area 21 is my proposal for the Epitech third year project “Area”. As a group of 4, we created a mobile
-          application, a website and a backend solution The goal of the app is to manage an IFTTT like panel in order to
-          create an element called an AREA
-        </p>
+        <p>{{ t("projects.area21.detailsText") }}</p>
       </div>
       <div class="flex flex-col gap-4">
         <ScrollFloat
-          children="What is an AREA ?"
-          :scrollStart="'center bottom+=30%'"
-          :scrollEnd="'bottom bottom-=60%'"
-          :textClassName="'family-momcake font-extrabold uppercase'"
+          :children="t('projects.area21.whatHeading')"
+          :scroll-start="'center bottom+=30%'"
+          :scroll-end="'bottom bottom-=60%'"
+          :text-class-name="'family-momcake font-bold uppercase'"
         />
         <div class="flex flex-col gap-4">
-          <div class="flex flex-row items-stretch gap-4">
-            <div class="bg-area-primary w-px self-stretch"></div>
-            <p>
-              An AREA is the combination of an action and a reaction. Whenever a specific element happened then a
-              specific action is automatically triggered.
-            </p>
-          </div>
-          <p>
-            For exemple, whenever a mail is received, a new todo is added on my todo list which tell me to check my
-            mail.
-          </p>
+          <p>{{ t("projects.area21.whatQuote") }}</p>
+          <p>{{ t("projects.area21.whatText") }}</p>
         </div>
       </div>
 
-      <img :src="WebPreview" alt="Web preview" class="rounded-lg shadow-2xl" />
+      <img class="block w-full border-0" :src="WebPreview" alt="Web preview" />
     </div>
   </div>
 </template>
