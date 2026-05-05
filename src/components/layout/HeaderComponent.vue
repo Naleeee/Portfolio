@@ -118,7 +118,7 @@ onBeforeUnmount(() => {
           class="bg-background-200 fixed top-0 right-0 z-50 flex h-full w-72 transform flex-col items-center gap-8 px-8 py-8 shadow-lg transition-transform duration-300 md:static md:w-full md:flex-row md:items-center md:gap-6 md:bg-transparent md:p-0 md:shadow-none"
           :class="[menuOpen ? 'translate-x-0' : 'translate-x-full', 'md:translate-x-0', 'md:flex']"
         >
-          <button type="button" class="nav-link cursor-pointer py-2 font-[Montserrat]" @click="goToHome">
+          <button class="nav-link cursor-pointer py-2 font-[Montserrat]" type="button" @click="goToHome">
             {{ $t("nav.home") }}
           </button>
           <button class="nav-link cursor-pointer py-2 font-[Montserrat]" type="button" @click="goToProjects">

@@ -34,12 +34,12 @@ function videoMime(url: string) {
         <div class="flex w-full flex-col gap-4">
           <div class="flex flex-col gap-2">
             <SplitText
-              class="!text-start !text-5xl font-bold md:!text-[4rem]"
+              class="text-start! text-5xl! font-bold md:text-[4rem]!"
               :text="props.title"
               :duration="0.5"
               tag="h1"
             />
-            <SplitText class="!text-start" :text="props.description" :delay="30" />
+            <SplitText class="text-start!" :text="props.description" :delay="30" />
           </div>
           <div class="flex flex-col gap-2">
             <div class="flex items-center gap-2">
@@ -83,11 +83,7 @@ function videoMime(url: string) {
         preload="metadata"
       >
         <source :src="illustration" :type="videoMime(illustration)" />
-        <source
-          v-if="illustrationFallback"
-          :src="illustrationFallback"
-          :type="videoMime(illustrationFallback)"
-        />
+        <source v-if="illustrationFallback" :src="illustrationFallback" :type="videoMime(illustrationFallback)" />
       </video>
     </div>
   </section>
