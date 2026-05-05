@@ -8,8 +8,8 @@
   },
   "hero": {
     "typing": ["Salut, moi c'est Nathan.", "Je suis un développeur fullstack.", "Bienvenue sur mon portfolio !"],
-    "description1": "{developer} passionné, animé par la {curiosity} et l'envie de créer des produits innovants et impactants.",
-    "description2": "Récemment diplômé d'{epitech}, je travaille actuellement pour {company} en temps que développeur web fullstack.",
+    "description1": "{developer} salarié et freelance, passionné et animé par la {curiosity} et l'envie de créer des produits innovants et impactants.",
+    "description2": "Diplômé d'{epitech}, je travaille actuellement pour {company} en tant que développeur web fullstack.",
     "techTitle": "Les technologies que j'utilise :",
     "ctaProjects": "Voir mes projets",
     "ctaAbout": "À propos de moi",
@@ -26,9 +26,9 @@
   "about": {
     "title": "À propos — Nathan LEMALE",
     "heading": "À propos",
-    "bio1": "Moi c'est Nathan, un {developer} français récemment diplômé d'Epitech. Ma passion pour la {technology} et l'{computing} a commencé dès le lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale.",
+    "bio1": "Hello ! Moi c'est Nathan, un {developer} français diplômé d'Epitech, école de l'excellence informatique. Ma passion pour la {technology} et l'{computing} a commencé dès le lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale !",
     "bio2": "Cette curiosité m'a mené plus loin dans le {engineering} — des systèmes bas niveau au développement web et au DevOps. en passant par la cybersécurité.",
-    "bio3": "Aujourd'hui, je suis porté par les {possibilities} qu'offre la technologie. J'aime les projets qui résolvent de vrais problèmes, et je suis toujours à la recherche de la prochaine idée ou de la prochaine technologie.",
+    "bio3": "Aujourd'hui, ce qui me motive, c'est tout ce que l'innovation technologique rend possible. J'aime les projets utiles, qui résolvent de vrais problèmes, et je reste à l'affût des nouvelles idées et technologies !",
     "developer": "développeur",
     "technology": "technologie",
     "computing": "informatique",
@@ -37,15 +37,15 @@
     "statsYears": "Années de code",
     "statsCountries": "Pays visités",
     "statsProjects": "Projets livrés",
-    "pullQuote": "J'aime construire des choses qui font une {highlight}.",
+    "pullQuote": "J'aime construire des outils qui font une {highlight}",
     "pullQuoteHighlight": "vraie différence",
     "passionsHeading": "En dehors du code...",
     "musicTitle": "Mélomane",
-    "musicText": "Fasciné par la diversité des genres musicaux et les émotions que la musique transmet. J'adore découvrir de nouveaux artistes. Je suis un fan absolu de Twenty One Pilots et de leur univers incroyable depuis des années.",
+    "musicText": "Fasciné par la diversité des genres musicaux et les émotions que la musique transmet. J'adore découvrir de nouveaux artistes. Je suis un fan absolu de Twenty One Pilots et de leur univer incroyable depuis des années.",
     "travelerTitle": "Voyageur",
-    "travelerText": "J'ai eu de la chance de pouvoir voyager en Corée du Sud pour une année d'échange, ou via des colonies en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
+    "travelerText": "J'ai eu de la chance de pouvoir voyager en Corée du Sud pour une année d'échange étudiant, ou via des colos en Suède, à Chypre, aux Açores et en Angleterre. Chaque voyage a renforcé ma capacité d'adaptation et nourri ma curiosité pour l'inconnu.",
     "gamerTitle": "Gamer",
-    "gamerText": "Depuis toujours fan de jeux vidéos et la diversité proposée, j'aime la stratégie dans Hearthstone au travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 et le storytelling unique d'Undertale.",
+    "gamerText": "Depuis toujours fan de jeux vidéos et la multitude d'univers à explorer. J'aime la stratégie dans Hearthstone, le travail d'équipe dans Overwatch, l'exploration de Red Dead Redemption 2 jusqu'au storytelling unique d'Undertale.",
     "musicTagline": "I liked it better when my car had sound - Twenty One Pilots",
     "travelerTagline": "I'm taking my time on my ride - Twenty One Pilots",
     "gamerTagline": "And thy say, and they say, and they say... - Doomfist, Overwatch"
@@ -57,7 +57,7 @@
   },
   "cta": {
     "eyebrow": "Travaillons ensemble",
-    "heading": "Une idée ?",
+    "heading": "Une idée ? Une problématique ?",
     "headingHighlight": "Parlons-en.",
     "email": "nthn.lemale@gmail.com"
   },
@@ -73,14 +73,14 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
-      "description": "Gestion et optimisation des lits hospitaliers",
+      "description": "Application de gestion et optimisation des lits hospitaliers",
       "role": "Développeur front-end, Designer UX/UI",
       "duration": "2022 - 2025",
       "cta": "Voir le projet",
       "detailsHeading": "Détails du projet",
-      "detailsText": "Medali est mon Epitech Innovative Project (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année. L'objectif est de répondre à un problème concret avec une solution complète. Cela inclut non seulement le développement, mais aussi l'étude de marché, le business model, le branding et tout ce qu'il faut pour livrer un produit abouti.",
+      "detailsText": "Medali est mon Epitech Innovative Project (EIP) — un projet de fin d'études s'étalant de la 3e à la 5e année. L'objectif était de répondre à un problème concret grâce à une solution complète. Celle-ci comprend le développement, ainsi que l'étude de marché, le business model, le branding et tout ce qui est indispensable pour un produit abouti.",
       "whatHeading": "Qu'est-ce que Medali ?",
-      "whatQuote": "Nous voulions créer quelque chose avec un vrai impact. Après des recherches approfondies, nous avons établi que les hôpitaux et cliniques en France accusaient un retard technologique dans un domaine où chaque minute compte.",
+      "whatQuote": "Nous voulions créer un outil avec un impact réel pour les équipes médicales. Après des recherches approfondies, nous avons établi que les hôpitaux et cliniques en France accusaient globalement un retard technologique dans un domaine où chaque minute compte.",
       "whatText": "En collaboration avec des professionnels de santé, nous avons construit une plateforme web pour gérer et optimiser la gestion des lits hospitaliers."
     },
     "flare": {
@@ -91,7 +91,7 @@
       "cta": "Jouer à Flare",
       "detailsHeading": "Détails du projet",
       "detailsText": "L'objectif du projet est de créer un jeu complet, incluant le concept, les graphismes, les mécaniques et tout ce qui est lié au jeu vidéo. En groupe de 4, nous avons créé Flare durant le semestre d'automne 2023 de mon échange à Keimyung University en Corée du Sud.",
-      "storyHeading": "Histoire du jeu",
+      "storyHeading": "Pitch du jeu",
       "storyQuote": "Il y a cinq mille ans, cinq soleils régnaient sur le monde. Cependant, l'un d'eux devint jaloux de ses frères et tenta de prendre tout le pouvoir. Lors de leur combat, l'un de ses frères le poussa du ciel dans une caverne profonde. Brûlant de désir de vengeance, le soleil déchu veut désormais remonter au ciel et vaincre ses frères.",
       "storyText": "Pour y parvenir, il devra traverser de nombreuses cavernes, éviter les obstacles et se frayer un chemin vers le sommet, acquérant plus de puissance et de capacités dans sa quête de vengeance.",
       "flowHeading": "Gameplay",
@@ -104,7 +104,7 @@
       "duration": "Depuis octobre 2022",
       "cta": "Voir sur GitHub",
       "detailsHeading": "Détails du projet",
-      "detailsText": "Avoir un environnement de développement maintenable et personnalisé est pour moi primordial. Comme j'utilise NeoVim avec une configuration personnalisée comme éditeur principal, je garde tous mes paramètres versionnés pour chaque outil que j'utilise au quotidien.",
+      "detailsText": "Avoir un environnement de développement maintenable et personnalisé est pour moi primordial. J'utilise NeoVim avec une configuration personnalisée comme éditeur principal, ainsi je garde tous mes paramètres versionnés pour chaque outil que j'utilise au quotidien.",
       "whatHeading": "C'est quoi les dotfiles ?",
       "whatQuote": "Les dotfiles sont des fichiers de configuration qui contrôlent le comportement de vos outils de développement.",
       "whatText": "Nommés d'après leur préfixe '.', ils résident généralement dans votre répertoire personnel. Ma configuration inclut NeoVim, Zsh, Hyprland, Kitty et bien plus.",
@@ -119,7 +119,7 @@
       "duration": "8 semaines",
       "cta": "Voir le projet",
       "detailsHeading": "Détails du projet",
-      "detailsText": "Area 21 est mon projet de 3e année d'Epitech \"Area\". En équipe de 4, nous avons construit une application mobile, un tableau de bord web et une API backend. La plateforme permet aux utilisateurs de créer des workflows d'automatisation appelés AREAs.",
+      "detailsText": "Area 21 eTrouver comment remplacer possibilité dans Aboutst mon projet de 3e année d'Epitech \"Area\". En équipe de 4, nous avons construit une application mobile, un tableau de bord web et une API backend. La plateforme permet aux utilisateurs de créer des workflows d'automatisation appelés AREAs.",
       "whatHeading": "Qu'est-ce qu'une AREA ?",
       "whatQuote": "Une AREA combine un déclencheur avec une réaction. Lorsqu'un événement spécifique se produit, une action est automatiquement exécutée.",
       "whatText": "Par exemple, lorsqu'un email est reçu, une nouvelle tâche est automatiquement ajoutée à votre liste de tâches pour vous rappeler de le consulter."
@@ -147,7 +147,7 @@
   "experiences": {
     "comptastar": {
       "title": "Développeur Fullstack IA",
-      "description": "Création d'une application de gestion d'entreprise. De la comptabilité à la facturation et la gestion d'OCR pour l'analyse de documents par IA, elle automatise les opérations de gestion interne et fournit des données en temps réel."
+      "description": "Création d'une application de gestion d'entreprise. De la comptabilité à la facturation et la gestion d'OCR pour l'analyse de documents par IA, cette application automatise les opérations de gestion interne et fournit des données en temps réel."
     },
     "treefrog": {
       "title": "Développeur Fullstack",
@@ -155,7 +155,7 @@
     },
     "yalink2": {
       "title": "Développeur Fullstack IA",
-      "description": "Développement d'une plateforme web connectant les freelances aux opportunités. Backend Nhost et Hasura. Intégration de fonctionnalités IA pour améliorer l'efficacité de l'équipe commerciale."
+      "description": "Développement d'une plateforme web connectant les freelances dans le BTP aux opportunités. Backend Nhost et Hasura. Intégration de fonctionnalités IA pour améliorer l'efficacité de l'équipe commerciale."
     },
     "keimyung": {
       "title": "Game Designer & Développeur",
@@ -163,11 +163,11 @@
     },
     "yalink1": {
       "title": "Développeur Fullstack",
-      "description": "Développement d'une application web aidant les freelances à trouver des opportunités et gérer leurs projets. Design UI et amélioration du code existant."
+      "description": "Développement d'une application web aidant les freelances dans le BTP à trouver des opportunités et gérer leurs projets. Design UI et amélioration du code existant."
     },
     "medali": {
       "title": "Développeur Frontend",
-      "description": "Développement d'une plateforme de gestion de lits hospitaliers pour fluidifier le parcours patient et accompagner les professionnels de santé. Collaboration avec une équipe distribuée de 8 personnes sur plusieurs fuseaux horaires."
+      "description": "Développement d'une plateforme de gestion de lits hospitaliers pour fluidifier le parcours patient et accompagner les professionnels de santé. Collaboration avec une équipe composée de 8 personnes sur plusieurs fuseaux horaires."
     },
     "innovationHub": {
       "title": "Coordinateur Hub Innovation",
@@ -175,7 +175,7 @@
     },
     "premierTech": {
       "title": "Développeur D'Applications Industrielles",
-      "description": "Développement d'outils de gestion de lignes de production. Création de programmes intégrés pour les calculs automatisés et le traitement de données capteurs."
+      "description": "Développement d'outils de gestion de lignes de production industrielles. Création de programmes intégrés pour les calculs automatisés et le traitement de données capteurs."
     },
     "epitech": {
       "title": "Étudiant en Informatique",
