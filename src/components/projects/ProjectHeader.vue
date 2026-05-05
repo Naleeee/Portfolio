@@ -10,13 +10,19 @@ interface ProjectHeaderProps {
   role: string;
   duration: string;
   illustration?: string;
+  illustrationFallback?: string;
   illustrationType?: "image" | "video";
 }
 
 const props = withDefaults(defineProps<ProjectHeaderProps>(), {
   illustration: "",
+  illustrationFallback: "",
   illustrationType: "image",
 });
+
+function videoMime(url: string) {
+  return /\.webm(\?|$)/i.test(url) ? "video/webm" : "video/mp4";
+}
 </script>
 
 <template>
@@ -76,7 +82,12 @@ const props = withDefaults(defineProps<ProjectHeaderProps>(), {
         playsinline
         preload="metadata"
       >
-        <source :src="illustration" type="video/mp4" />
+        <source :src="illustration" :type="videoMime(illustration)" />
+        <source
+          v-if="illustrationFallback"
+          :src="illustrationFallback"
+          :type="videoMime(illustrationFallback)"
+        />
       </video>
     </div>
   </section>

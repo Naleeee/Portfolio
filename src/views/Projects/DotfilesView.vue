@@ -6,7 +6,8 @@ import { IconExternalLink } from "@tabler/icons-vue";
 const { t } = useI18n();
 useHead({ title: () => t("projects.dotfiles.title") });
 
-import DotfilesPreview from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
+import DotfilesPreviewWebm from "@/assets/images/Projects/Dotfiles/Preview.webm?url";
+import DotfilesPreviewMp4 from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
 import TmuxPreview from "@/assets/images/Projects/Dotfiles/TmuxPreview.webp";
 import NeovimPreview from "@/assets/images/Projects/Dotfiles/NeoVimPreview.webp";
 
@@ -35,7 +36,8 @@ function openProject() {
       :description="t('projects.dotfiles.description')"
       :role="t('projects.dotfiles.role')"
       :duration="t('projects.dotfiles.duration')"
-      :illustration="DotfilesPreview"
+      :illustration="DotfilesPreviewWebm"
+      :illustration-fallback="DotfilesPreviewMp4"
       :illustration-type="'video'"
       title="Dotfiles"
     >
