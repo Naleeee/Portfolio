@@ -28,7 +28,7 @@ import VueLogo from "@/assets/images/Projects/TechIcons/Vue.js.svg?url";
 export interface Experience {
   key: string;
   company: string;
-  link: string;
+  link?: string;
   startDate: string;
   endDate: string;
   logo?: string;
@@ -49,12 +49,10 @@ export function getExperienceLogo(filename: string): string {
 
 export const ExperiencesList: Experience[] = [
   {
-    key: "comptastar",
-    company: "Comptastar / Paystar",
-    link: "https://comptastar.fr/",
+    key: "landcapital",
+    company: "Land Capital",
     startDate: "Dec 2025",
     endDate: "Present",
-    logo: "ComptastarLogo.svg",
     technos: [
       { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },
