@@ -16,7 +16,7 @@
     "developer": "fullstack developer",
     "curiosity": "curiosity",
     "epitech": "Epitech",
-    "company": "Comptastar"
+    "company": "Land Capital"
   },
   "home": {
     "title": "Nathan LEMALE — Fullstack Developer Portfolio",
@@ -145,7 +145,7 @@
     }
   },
   "experiences": {
-    "comptastar": {
+    "landcapital": {
       "title": "Fullstack AI Developer",
       "description": "Created an application for managing companies. From accounting to invoicing and managing OCR for documents analyses by AI, this application streamlines operations and provides real-time insights by using AI to optimize results and user experience."
     },
