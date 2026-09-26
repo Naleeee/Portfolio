@@ -112,6 +112,27 @@
       "neovimText": "NeoVim est un éditeur basé sur Vim, conçu pour l'extensibilité et l'ergonomie. Plutôt qu'une réécriture, c'est une continuation de Vim — avec un riche écosystème de plugins et des options de personnalisation profondes.",
       "neovimQuote": "J'ai adopté NeoVim en 2021 pour sa flexibilité et son efficacité mais aussi parce que je trouvais l'utilisation stylée. Aujourd'hui, mon setup gère plusieurs langages et je continue d'améliorer mon workflow chaque jour lorsque je découvre des nouveaux outils."
     },
+    "volt": {
+      "title": "Volt — Nathan LEMALE",
+      "description": "Suivi de musculation hors ligne pour Android",
+      "role": "Designer & Développeur",
+      "duration": "Depuis août 2026",
+      "cta": "Voir sur GitHub",
+      "detailsHeading": "Détails du projet",
+      "detailsText": "Volt est une application de suivi de musculation que j'ai construite pour mes propres entraînements. Toutes celles que j'ai essayées demandaient un compte, un abonnement ou une connexion juste pour noter une série, alors j'en ai fait une qui tourne entièrement sur le téléphone : pas de backend, pas d'inscription, et chaque séance stockée dans une base SQLite locale.|On compose ses routines à partir de sa propre bibliothèque d'exercices, puis on les déroule série par série avec un minuteur de repos et les chiffres de la dernière séance en référence. Chaque série est enregistrée dès qu'elle est validée : un crash ou une batterie à plat ne fait jamais perdre une séance.",
+      "whatHeading": "Que fait l'application ?",
+      "whatQuote": "On ouvre une routine, on appuie sur start, et le téléphone dit ce qui vient, ce qu'on a fait la dernière fois et quand arrêter de se reposer.",
+      "whatText": "Les exercices se mesurent en répétitions, en temps ou en note libre, et peuvent embarquer une photo, un GIF ou une courte vidéo du mouvement. Les routines les listent avec des séries, répétitions ou secondes cibles et un poids optionnel. Pendant la séance, une vue focus affiche un gros compteur de répétitions ou un chrono de maintien, puis un compte à rebours de repos plein écran avec +15 s et passer. Le résumé donne la durée, les séries, le volume total et le détail par exercice, et l'accueil suit la semaine et la série en cours.",
+      "offlineHeading": "Local par conception",
+      "offlineQuote": "Un journal d'entraînement est petit, privé et n'a d'intérêt que sur le téléphone qu'on emmène à la salle. Il n'a pas besoin de serveur.",
+      "offlineText": "SQLite est livré avec Android et c'est une vraie base relationnelle : « qu'est-ce que j'ai soulevé la dernière fois » ou « quel volume cette semaine » sont de simples requêtes SQL. Drizzle ORM type le schéma et joue les migrations au démarrage, et les écrans s'abonnent aux changements des tables pour qu'une série validée apparaisse partout instantanément. Un export CSV via la feuille de partage sert de sauvegarde.",
+      "buildHeading": "Sous le capot",
+      "buildText": "Expo et React Native en TypeScript, expo-router pour la navigation, NativeWind pour le style et Zustand pour l'état de la séance en cours. Minuteurs, sons, vibrations, écran maintenu allumé et notification de fin de repos s'appuient sur les modules Expo, et le signal de fin de repos est programmé depuis le store de séance pour se déclencher quel que soit l'écran affiché.",
+      "buildQuote": "La couche logique est entièrement testée contre une vraie base SQLite en mémoire, et chaque pull request lance lint, typecheck, tests, une vérification de dérive des migrations et un bundle Metro. Les merges sur main construisent l'APK de release.",
+      "processHeading": "Le design d'abord, puis le backlog",
+      "processText": "J'ai dessiné chaque écran avant d'écrire une ligne de code : accueil, bibliothèque, éditeur de routine, checklist de séance, vues focus, minuteur de repos, résumé, réglages et états vides. Cela m'a permis de découper toute la v1 en 29 issues GitHub ordonnées par dépendance et de les construire une branche à la fois, avec une action qui fait passer chaque issue de Todo à Done au push et au merge.",
+      "processQuote": "Écrire la frontière v1/v2 et les décisions produit avant de commencer a figé le périmètre : l'application livrée est celle que j'avais dessinée."
+    },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
       "description": "Plateforme d'automatisation type IFTTT sur mobile et web",
@@ -140,6 +161,7 @@
       "medali": "Logiciel de gestion de lits hospitaliers",
       "flare": "Jeu de plateforme 2D",
       "dotfiles": "Config d'environnement dev",
+      "volt": "Suivi de musculation Android hors ligne",
       "area21": "App d'automatisation type IFTTT",
       "bomberman": "Jeu vidéo 3D + moteur de jeu"
     }

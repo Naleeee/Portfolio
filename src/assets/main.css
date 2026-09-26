@@ -45,6 +45,11 @@
   --color-bomberman-primary: #b09378;
   --color-bomberman-secondary: #c8e0ec;
 
+  /* Volt project */
+  --color-volt-primary: #c8f63f;
+  --color-volt-secondary: #0b0c0f;
+  --color-volt-ink: #131608;
+
   /* Shadows — warm-toned using secondary-300 base */
   --shadow-soft: 0 1px 2px rgba(69, 80, 95, 0.04), 0 4px 12px rgba(69, 80, 95, 0.06);
   --shadow-card: 0 4px 16px -4px rgba(69, 80, 95, 0.1), 0 12px 32px -8px rgba(69, 80, 95, 0.08);
@@ -69,6 +74,7 @@
   --color-dotfiles-secondary: #2a2822;
   --color-area-secondary: #1a2940;
   --color-bomberman-secondary: #1e2830;
+  --color-volt-secondary: #141608;
 
   /* Shadows — stronger on dark backgrounds */
   --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.2), 0 4px 12px rgba(0, 0, 0, 0.15);

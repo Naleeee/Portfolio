@@ -7,26 +7,29 @@ interface ProjectCardProps {
   color: string;
   logo: string;
   route: string;
+  cols?: number;
+  rows?: number;
   delay?: number;
-  hero?: boolean;
 }
 
 const props = withDefaults(defineProps<ProjectCardProps>(), {
+  cols: 1,
+  rows: 1,
   delay: 0,
-  hero: false,
 });
 </script>
 
 <template>
   <FadeContent
-    class="flex w-full flex-col gap-4 transition-transform duration-300 ease-in-out hover:scale-102"
+    class="flex w-full flex-col gap-4 transition-transform duration-300 ease-in-out hover:scale-102 md:col-span-(--cols) md:row-span-(--rows)"
+    :style="{ '--cols': props.cols, '--rows': props.rows }"
     :blur="true"
     :delay="props.delay"
   >
     <router-link class="flex h-full flex-col gap-4" :to="`/projects/${props.route}`">
       <div
-        class="shadow-card flex w-full flex-col justify-center rounded-3xl p-[8%]"
-        :class="[props.color, props.hero ? 'aspect-4/3 md:aspect-auto md:flex-1' : 'aspect-4/3']"
+        class="shadow-card flex aspect-4/3 min-h-0 w-full flex-col justify-center rounded-3xl p-6 md:aspect-auto md:flex-1"
+        :class="props.color"
       >
         <img
           class="mx-auto max-h-[60%] w-auto max-w-full rounded-md object-contain"

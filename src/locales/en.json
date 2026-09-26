@@ -112,6 +112,23 @@
       "neovimText": "NeoVim is a Vim-based editor built for extensibility and usability. Rather than a rewrite, it's a continuation of Vim — with a rich plugin ecosystem and deep customization options.",
       "neovimQuote": "I switched to NeoVim in 2021 for its flexibility and efficiency but also because it looks great and fun. Today, my configuration handles multiple languages and I keep improving it every day with new tools I find."
     },
+    "volt": {
+      "title": "Volt — Nathan LEMALE",
+      "description": "Offline workout tracker for Android",
+      "role": "Designer & Developer",
+      "duration": "Since August 2026",
+      "cta": "View on GitHub",
+      "detailsHeading": "Project Details",
+      "detailsText": "Volt is a personal workout tracker I built for my own training. Every app I tried wanted a subscription or a network connection to create my own exercises, so I made one that runs entirely on the phone: no backend, no sign-up, and every workout stored in a local SQLite database.|You build routines from your own exercise library, then run them as a set-by-set checklist with a rest timer and last session's numbers as a reference. Each set is saved the moment it is logged, so a crash or a dead battery never loses a workout.",
+      "whatHeading": "What does it do?",
+      "whatQuote": "Open a routine, press start, and the phone tells you what's next, what you did last time, and when to stop resting.",
+      "whatText": "Exercises are measured by reps, time or a free-form note, and can carry a photo, GIF or short video of the movement (perfect for instagram reels workouts). Routines list them with target sets, reps or seconds and an optional weight. During a session, a focus view gives you a giant rep stepper or a hold timer, then a full-screen rest countdown. The summary shows duration, sets, total volume and a per-exercise breakdown, and Home keeps track of the week and the streak.",
+      "offlineHeading": "Local by design",
+      "offlineQuote": "A workout log is small, private and only useful on the phone you carry to the gym. It doesn't need a server.",
+      "offlineText": "SQLite ships inside Android and is a real relational database, so questions like \"what did I lift last time\" or \"how much volume this week\" are plain SQL. Drizzle ORM types the schema and runs migrations at startup, and screens subscribe to table changes so a logged set shows up everywhere instantly. A CSV export through the share sheet is the backup.",
+      "buildHeading": "Under the hood",
+      "buildText": "Expo and React Native in TypeScript, expo-router for navigation, NativeWind for styling and Zustand for the live session state. Rest timers, sounds, haptics, keep-awake and the rest-end notification rely on Expo modules, and the rest cue is scheduled from the session store so it fires whichever screen you are on."
+    },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
       "description": "IFTTT-style automation platform on mobile and web",
@@ -140,6 +157,7 @@
       "medali": "Hospital bed management software",
       "flare": "2D platformer video game",
       "dotfiles": "Dev environment config",
+      "volt": "Offline Android workout tracker",
       "area21": "IFTTT-style automation app",
       "bomberman": "3D video game + game engine"
     }
