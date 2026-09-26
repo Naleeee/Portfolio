@@ -12,6 +12,7 @@ import BombermanLogo from "@/assets/images/Projects/BombermanLogo.webp";
 import DotfilesLogo from "@/assets/images/Projects/DotfilesLogoOutline.svg?url";
 import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
 import MedaliLogo from "@/assets/images/Projects/MedaliLogo.webp";
+import VoltLogo from "@/assets/images/Projects/VoltLogo.webp";
 
 import ScrollFloat from "@/TextAnimations/ScrollFloat/ScrollFloat.vue";
 import SectionDivider from "@/components/layout/SectionDivider.vue";
@@ -68,22 +69,32 @@ import SectionDivider from "@/components/layout/SectionDivider.vue";
           color="bg-dotfiles-secondary"
           route="dotfiles"
         />
-        <!-- Area 21: bottom-left -->
+        <!-- Volt: bottom-left -->
         <ProjectCard
-          class="md:col-span-3"
+          class="md:col-span-2"
+          :logo="VoltLogo"
+          :description="t('projects.cards.volt')"
+          :delay="300"
+          name="Volt"
+          color="bg-volt-secondary"
+          route="volt"
+        />
+        <!-- Area 21: bottom-center -->
+        <ProjectCard
+          class="md:col-span-2"
           :logo="AreaLogo"
           :description="t('projects.cards.area21')"
-          :delay="300"
+          :delay="400"
           name="Area 21"
           color="bg-area-secondary"
           route="area-21"
         />
         <!-- Bomberman: bottom-right -->
         <ProjectCard
-          class="md:col-span-3"
+          class="md:col-span-2"
           :logo="BombermanLogo"
           :description="t('projects.cards.bomberman')"
-          :delay="400"
+          :delay="500"
           name="Bomberman"
           color="bg-bomberman-secondary"
           route="bomberman"

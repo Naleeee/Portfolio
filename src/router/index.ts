@@ -28,6 +28,11 @@ export const routes: RouteRecordRaw[] = [
     component: () => import("@/views/Projects/DotfilesView.vue"),
   },
   {
+    path: "/projects/volt",
+    name: "Volt",
+    component: () => import("@/views/Projects/VoltView.vue"),
+  },
+  {
     path: "/projects/area-21",
     name: "Area-21",
     component: () => import("@/views/Projects/Area21View.vue"),
