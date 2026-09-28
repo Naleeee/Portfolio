@@ -49,8 +49,8 @@ export function getExperienceLogo(filename: string): string {
 
 export const ExperiencesList: Experience[] = [
   {
-    key: "landcapital",
-    company: "Land Capital",
+    key: "thecompanyland",
+    company: "The Company Land",
     startDate: "Dec 2025",
     endDate: "Present",
     technos: [
