@@ -28,5 +28,12 @@ export const createApp = ViteSSG(App, { routes }, ({ app, router }) => {
     router.afterEach(() => {
       ScrollTrigger.refresh();
     });
+
+    if (import.meta.env.PROD) {
+      const analytics = document.createElement("script");
+      analytics.defer = true;
+      analytics.src = "/_vercel/insights/script.js";
+      document.head.append(analytics);
+    }
   }
 });
