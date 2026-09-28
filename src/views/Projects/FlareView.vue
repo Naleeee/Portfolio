@@ -4,7 +4,10 @@ import { useI18n } from "vue-i18n";
 import { IconDeviceGamepad2 } from "@tabler/icons-vue";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.flare.title") });
+useHead({
+  title: () => t("projects.flare.title"),
+  meta: [{ name: "description", content: () => t("projects.flare.metaDescription") }],
+});
 
 import FlareLogo from "@/assets/images/Projects/FlareLogo.webp";
 import MapPreview from "@/assets/images/Projects/Flare/MapPreview.webp";

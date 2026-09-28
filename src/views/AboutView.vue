@@ -5,7 +5,10 @@ import { ref, onMounted } from "vue";
 import BlossomLeft from "@/assets/images/BlossomLeft.webp";
 
 const { t } = useI18n();
-useHead({ title: () => t("about.title") });
+useHead({
+  title: () => t("about.title"),
+  meta: [{ name: "description", content: () => t("about.metaDescription") }],
+});
 import TopIllustration from "@/assets/images/BreachTop.jpg";
 import VinylPlayer from "@/components/about/VinylPlayer.vue";
 import MiniTetris from "@/components/about/MiniTetris.vue";
@@ -79,10 +82,24 @@ onMounted(() => {
           <SplitText class="text-start! text-4xl! font-bold" :text="t('about.heading')" :duration="0.5" tag="h1" />
           <i18n-t keypath="about.bio1" tag="p">
             <template #developer>
-              <DecryptedText class="font-bold" :text="t('about.developer')" :speed="90" sequential animate-on="view" />
+              <DecryptedText
+                class="font-bold"
+                :text="t('about.developer')"
+                :speed="90"
+                sequential
+                animate-on="view"
+                use-original-chars-only
+              />
             </template>
             <template #technology>
-              <DecryptedText class="font-bold" :text="t('about.technology')" :speed="90" sequential animate-on="view" />
+              <DecryptedText
+                class="font-bold"
+                :text="t('about.technology')"
+                :speed="90"
+                sequential
+                animate-on="view"
+                use-original-chars-only
+              />
             </template>
             <template #computing>
               <strong>{{ t("about.computing") }}</strong>
@@ -97,7 +114,14 @@ onMounted(() => {
       </div>
       <i18n-t keypath="about.bio3" tag="p">
         <template #possibilities>
-          <DecryptedText class="font-bold" :text="t('about.possibilities')" :speed="90" sequential animate-on="view" />
+          <DecryptedText
+            class="font-bold"
+            :text="t('about.possibilities')"
+            :speed="90"
+            sequential
+            animate-on="view"
+            use-original-chars-only
+          />
         </template>
       </i18n-t>
     </div>

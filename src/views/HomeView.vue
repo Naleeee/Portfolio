@@ -4,7 +4,10 @@ import { useI18n } from "vue-i18n";
 import ExperienceSection from "@/components/homepage/ExperienceSection.vue";
 
 const { t } = useI18n();
-useHead({ title: () => t("home.title") });
+useHead({
+  title: () => t("home.title"),
+  meta: [{ name: "description", content: () => t("home.metaDescription") }],
+});
 import HomeVisual from "@/components/homepage/HomeVisual.vue";
 import ProjectCard from "@/components/homepage/ProjectCard.vue";
 import AreaLogo from "@/assets/images/Projects/Area21Logo.webp";

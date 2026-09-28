@@ -3,7 +3,10 @@ import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.bomberman.title") });
+useHead({
+  title: () => t("projects.bomberman.title"),
+  meta: [{ name: "description", content: () => t("projects.bomberman.metaDescription") }],
+});
 
 import Preview from "@/assets/images/Projects/Bomberman/Preview.mp4?url";
 import Gameplay from "@/assets/images/Projects/Bomberman/Gameplay.mp4?url";

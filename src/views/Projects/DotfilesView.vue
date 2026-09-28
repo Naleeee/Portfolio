@@ -4,7 +4,10 @@ import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.dotfiles.title") });
+useHead({
+  title: () => t("projects.dotfiles.title"),
+  meta: [{ name: "description", content: () => t("projects.dotfiles.metaDescription") }],
+});
 
 import DotfilesPreviewWebm from "@/assets/images/Projects/Dotfiles/Preview.webm?url";
 import DotfilesPreviewMp4 from "@/assets/images/Projects/Dotfiles/Preview.mp4?url";
