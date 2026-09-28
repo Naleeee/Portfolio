@@ -49,10 +49,12 @@ export function getExperienceLogo(filename: string): string {
 
 export const ExperiencesList: Experience[] = [
   {
-    key: "landcapital",
-    company: "Land Capital",
+    key: "thecompanyland",
+    company: "The Company Land",
+    link: "https://thecompanyland.ai/",
     startDate: "Dec 2025",
     endDate: "Present",
+    logo: "TheCompanyLandLogo.png",
     technos: [
       { url: NextLogo, name: "Next.js", darkInvert: true },
       { url: TypeScriptLogo, name: "TypeScript" },

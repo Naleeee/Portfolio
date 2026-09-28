@@ -3,7 +3,10 @@ import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.medali.title") });
+useHead({
+  title: () => t("projects.medali.title"),
+  meta: [{ name: "description", content: () => t("projects.medali.metaDescription") }],
+});
 
 import MedaliIllustration from "@/assets/images/Projects/Medali/Service.webp";
 import MedaliLogin from "@/assets/images/Projects/Medali/Login.webp";

@@ -57,36 +57,79 @@ function scrollToProjects() {
           class="img-skeleton shadow-elevated h-auto w-full cursor-pointer rounded-2xl ring-1 ring-black/5 transition-all duration-500 hover:scale-103 hover:-rotate-1 hover:shadow-[0_20px_60px_-20px_rgba(69,80,95,0.2)] lg:w-[30vw]"
           :src="BlossomFace"
           alt="Nathan Lemale portrait with cherry blossoms"
+          width="800"
+          height="533"
+          fetchpriority="high"
           @click="navigateToAbout"
         />
       </AnimatedContent>
       <div class="flex w-full max-w-150 flex-col gap-4">
-        <TextType
-          class="text-xl font-extrabold uppercase md:text-4xl"
-          :text="tm('hero.typing') as string[]"
-          :typing-speed="75"
-          :pause-duration="1500"
-          :show-cursor="true"
-          :text-colors="['var(--color-secondary-300)']"
-          as="h1"
-          cursor-character="_"
-        />
+        <h1 class="grid text-xl font-extrabold uppercase md:text-4xl">
+          <span class="sr-only">{{ t("hero.heading") }}</span>
+          <!-- Invisible copies of every phrase reserve the tallest height so the typewriter never shifts the layout -->
+          <span
+            v-for="phrase in tm('hero.typing') as string[]"
+            :key="phrase"
+            class="invisible col-start-1 row-start-1 tracking-tight whitespace-pre-wrap"
+            aria-hidden="true"
+            >{{ phrase }}<span class="ml-1 inline-block">_</span></span
+          >
+          <TextType
+            class="col-start-1 row-start-1"
+            :text="tm('hero.typing') as string[]"
+            :typing-speed="75"
+            :pause-duration="1500"
+            :show-cursor="true"
+            :text-colors="['var(--color-secondary-300)']"
+            as="span"
+            cursor-character="_"
+            aria-hidden="true"
+          />
+        </h1>
         <hr class="border-secondary-300 border-t-0.5" />
 
         <i18n-t keypath="hero.description1" tag="p">
           <template #developer>
-            <DecryptedText class="font-bold" :text="t('hero.developer')" :speed="90" sequential animate-on="view" />
+            <DecryptedText
+              class="font-bold"
+              :text="t('hero.developer')"
+              :speed="90"
+              sequential
+              animate-on="view"
+              use-original-chars-only
+            />
           </template>
           <template #curiosity>
-            <DecryptedText class="font-bold" :text="t('hero.curiosity')" :speed="90" sequential animate-on="view" />
+            <DecryptedText
+              class="font-bold"
+              :text="t('hero.curiosity')"
+              :speed="90"
+              sequential
+              animate-on="view"
+              use-original-chars-only
+            />
           </template>
         </i18n-t>
         <i18n-t keypath="hero.description2" tag="p">
           <template #epitech>
-            <DecryptedText class="font-bold" :text="t('hero.epitech')" :speed="90" sequential animate-on="view" />
+            <DecryptedText
+              class="font-bold"
+              :text="t('hero.epitech')"
+              :speed="90"
+              sequential
+              animate-on="view"
+              use-original-chars-only
+            />
           </template>
           <template #company>
-            <DecryptedText class="font-bold" :text="t('hero.company')" :speed="90" sequential animate-on="view" />
+            <DecryptedText
+              class="font-bold"
+              :text="t('hero.company')"
+              :speed="90"
+              sequential
+              animate-on="view"
+              use-original-chars-only
+            />
           </template>
         </i18n-t>
         <p>{{ t("hero.techTitle") }}</p>

@@ -4,7 +4,10 @@ import { useI18n } from "vue-i18n";
 import { IconExternalLink } from "@tabler/icons-vue";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.volt.title") });
+useHead({
+  title: () => t("projects.volt.title"),
+  meta: [{ name: "description", content: () => t("projects.volt.metaDescription") }],
+});
 
 import VoltLogo from "@/assets/images/Projects/VoltLogo.webp";
 import EditExercise from "@/assets/images/Projects/Volt/EditExercise.jpg";
