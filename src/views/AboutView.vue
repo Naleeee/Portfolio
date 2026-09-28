@@ -5,7 +5,10 @@ import { ref, onMounted } from "vue";
 import BlossomLeft from "@/assets/images/BlossomLeft.webp";
 
 const { t } = useI18n();
-useHead({ title: () => t("about.title") });
+useHead({
+  title: () => t("about.title"),
+  meta: [{ name: "description", content: () => t("about.metaDescription") }],
+});
 import TopIllustration from "@/assets/images/BreachTop.jpg";
 import VinylPlayer from "@/components/about/VinylPlayer.vue";
 import MiniTetris from "@/components/about/MiniTetris.vue";

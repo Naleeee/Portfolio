@@ -61,16 +61,19 @@ function scrollToProjects() {
         />
       </AnimatedContent>
       <div class="flex w-full max-w-150 flex-col gap-4">
-        <TextType
-          class="text-xl font-extrabold uppercase md:text-4xl"
-          :text="tm('hero.typing') as string[]"
-          :typing-speed="75"
-          :pause-duration="1500"
-          :show-cursor="true"
-          :text-colors="['var(--color-secondary-300)']"
-          as="h1"
-          cursor-character="_"
-        />
+        <h1 class="text-xl font-extrabold uppercase md:text-4xl">
+          <span class="sr-only">{{ t("hero.heading") }}</span>
+          <TextType
+            :text="tm('hero.typing') as string[]"
+            :typing-speed="75"
+            :pause-duration="1500"
+            :show-cursor="true"
+            :text-colors="['var(--color-secondary-300)']"
+            as="span"
+            cursor-character="_"
+            aria-hidden="true"
+          />
+        </h1>
         <hr class="border-secondary-300 border-t-0.5" />
 
         <i18n-t keypath="hero.description1" tag="p">

@@ -8,6 +8,7 @@
   },
   "hero": {
     "typing": ["Hi, I'm Nathan.", "I'm a fullstack developer.", "Welcome to my portfolio !"],
+    "heading": "Nathan Lemale, fullstack developer",
     "description1": "Employed and freelance {developer}, passionate and driven by {curiosity} and a love for building innovative, impactful products.",
     "description2": "Graduated from {epitech}, I am currently working at {company} as a fullstack software developer.",
     "techTitle": "Technologies I work with:",
@@ -19,12 +20,14 @@
     "company": "The Company Land"
   },
   "home": {
-    "title": "Nathan LEMALE — Fullstack Developer Portfolio",
+    "title": "Nathan LEMALE — Fullstack Developer, Vue.js & TypeScript",
+    "metaDescription": "Portfolio of Nathan Lemale, fullstack developer in Bordeaux, France. Projects built with Vue.js, TypeScript and Node.js, work experience and contact.",
     "experiences": "Explore my experiences",
     "projects": "Discover my projects"
   },
   "about": {
     "title": "About — Nathan LEMALE",
+    "metaDescription": "Nathan Lemale is an Epitech graduate and fullstack developer at The Company Land, driven by curiosity for technology, music, travel and video games.",
     "heading": "About me",
     "bio1": "Hello! I'm Nathan, a French {developer} graduated from Epitech, a leading computer science school. My interest in {technology} and {computing} started early and grew throughout high school, where I explored programming, voice recognition and 3D modeling — eventually building a voice-controlled piece of furniture!",
     "bio2": "That curiosity led me deeper into {engineering} — from low-level systems to web development and DevOps, including cybersecurity along the way.",
@@ -73,6 +76,7 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
+      "metaDescription": "Medali is a web platform to manage and optimize hospital bed allocation, built with healthcare professionals as an Epitech Innovative Project.",
       "description": "Application for managing and optimizing hospital beds",
       "role": "Front-end developer, UX/UI Designer",
       "duration": "2022 - 2025",
@@ -85,6 +89,7 @@
     },
     "flare": {
       "title": "Flare — Nathan LEMALE",
+      "metaDescription": "Flare is a 2D platformer where light is your health, created by a team of four during an exchange semester at Keimyung University in South Korea.",
       "description": "2D platformer game based on light management",
       "role": "Game developer, game designer",
       "duration": "12 weeks",
@@ -99,6 +104,7 @@
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
+      "metaDescription": "Nathan Lemale's dotfiles: a version-controlled development environment with custom NeoVim, Zsh, Hyprland and Kitty configurations.",
       "description": "Workspace configuration",
       "role": "Developer",
       "duration": "Started October 2022",
@@ -114,6 +120,7 @@
     },
     "volt": {
       "title": "Volt — Nathan LEMALE",
+      "metaDescription": "Volt is an offline workout tracker for Android built with Expo, React Native, TypeScript and SQLite. No account, no subscription, no backend.",
       "description": "Offline workout tracker for Android",
       "role": "Designer & Developer",
       "duration": "Since August 2026",
@@ -131,6 +138,7 @@
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
+      "metaDescription": "Area 21 is an IFTTT-style automation platform with a mobile app, web dashboard and API, built by a team of four for Epitech's Area project.",
       "description": "IFTTT-style automation platform on mobile and web",
       "role": "Desktop/mobile front-end developer, UX/UI Designer",
       "duration": "8 weeks",
@@ -143,6 +151,7 @@
     },
     "bomberman": {
       "title": "Bomberman — Nathan LEMALE",
+      "metaDescription": "A 3D Bomberman-style game built on a custom ECS game engine with Raylib, created by a team of six for Epitech's Indie Studio project.",
       "description": "3D game created with a custom game engine",
       "role": "Game engine developer, game developer",
       "duration": "4 weeks",

@@ -3,7 +3,10 @@ import { useHead } from "@unhead/vue";
 import { useI18n } from "vue-i18n";
 
 const { t } = useI18n();
-useHead({ title: () => t("projects.area21.title") });
+useHead({
+  title: () => t("projects.area21.title"),
+  meta: [{ name: "description", content: () => t("projects.area21.metaDescription") }],
+});
 
 import WhatIsAnArea from "@/assets/images/Projects/Area21/WhatIsAnArea.png";
 import WebPreview from "@/assets/images/Projects/Area21/WebPreview.webp";

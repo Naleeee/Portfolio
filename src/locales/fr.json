@@ -8,6 +8,7 @@
   },
   "hero": {
     "typing": ["Salut, moi c'est Nathan.", "Je suis un développeur fullstack.", "Bienvenue sur mon portfolio !"],
+    "heading": "Nathan Lemale, développeur fullstack",
     "description1": "{developer} salarié et freelance, passionné et animé par la {curiosity} et l'envie de créer des produits innovants et impactants.",
     "description2": "Diplômé d'{epitech}, je travaille actuellement pour {company} en tant que développeur web fullstack.",
     "techTitle": "Les technologies que j'utilise :",
@@ -19,12 +20,14 @@
     "company": "The Company Land"
   },
   "home": {
-    "title": "Nathan LEMALE — Portfolio Développeur Fullstack",
+    "title": "Nathan LEMALE — Développeur Fullstack, Vue.js & TypeScript",
+    "metaDescription": "Portfolio de Nathan Lemale, développeur fullstack à Bordeaux. Projets réalisés avec Vue.js, TypeScript et Node.js, parcours professionnel et contact.",
     "experiences": "Découvrez mon parcours",
     "projects": "Découvrez mes projets"
   },
   "about": {
     "title": "À propos — Nathan LEMALE",
+    "metaDescription": "Nathan Lemale, diplômé d'Epitech et développeur fullstack chez The Company Land, passionné de technologie, de musique, de voyages et de jeux vidéo.",
     "heading": "À propos",
     "bio1": "Hello ! Moi c'est Nathan, un {developer} français diplômé d'Epitech, école de l'excellence informatique. Ma passion pour la {technology} et l'{computing} a commencé dès le lycée, où j'ai découvert la programmation, la reconnaissance vocale et la modélisation 3D — allant jusqu'à construire un meuble à commande vocale !",
     "bio2": "Cette curiosité m'a mené plus loin dans le {engineering} — des systèmes bas niveau au développement web et au DevOps. en passant par la cybersécurité.",
@@ -73,6 +76,7 @@
   "projects": {
     "medali": {
       "title": "Medali — Nathan LEMALE",
+      "metaDescription": "Medali est une plateforme web de gestion et d'optimisation des lits hospitaliers, conçue avec des professionnels de santé comme Epitech Innovative Project.",
       "description": "Application de gestion et optimisation des lits hospitaliers",
       "role": "Développeur front-end, Designer UX/UI",
       "duration": "2022 - 2025",
@@ -85,6 +89,7 @@
     },
     "flare": {
       "title": "Flare — Nathan LEMALE",
+      "metaDescription": "Flare est un jeu de plateforme 2D où la lumière est votre santé, créé à quatre pendant un semestre d'échange à Keimyung University en Corée du Sud.",
       "description": "Jeu de plateforme 2D basé sur la gestion de la lumière",
       "role": "Développeur, game designer",
       "duration": "12 semaines",
@@ -99,6 +104,7 @@
     },
     "dotfiles": {
       "title": "Dotfiles — Nathan LEMALE",
+      "metaDescription": "Les dotfiles de Nathan Lemale : un environnement de développement versionné avec des configurations NeoVim, Zsh, Hyprland et Kitty personnalisées.",
       "description": "Config de mon environnement de travail",
       "role": "Développeur",
       "duration": "Depuis octobre 2022",
@@ -114,6 +120,7 @@
     },
     "volt": {
       "title": "Volt — Nathan LEMALE",
+      "metaDescription": "Volt est une application de suivi de musculation hors ligne pour Android, construite avec Expo, React Native, TypeScript et SQLite. Sans compte ni abonnement.",
       "description": "Suivi de musculation hors ligne pour Android",
       "role": "Designer & Développeur",
       "duration": "Depuis août 2026",
@@ -135,6 +142,7 @@
     },
     "area21": {
       "title": "Area 21 — Nathan LEMALE",
+      "metaDescription": "Area 21 est une plateforme d'automatisation type IFTTT avec application mobile, tableau de bord web et API, réalisée à quatre pour le projet Area d'Epitech.",
       "description": "Plateforme d'automatisation type IFTTT sur mobile et web",
       "role": "Développeur front-end desktop/mobile, Designer UX/UI",
       "duration": "8 semaines",
@@ -147,6 +155,7 @@
     },
     "bomberman": {
       "title": "Bomberman — Nathan LEMALE",
+      "metaDescription": "Un jeu 3D de type Bomberman construit sur un moteur de jeu ECS maison avec Raylib, réalisé à six pour le projet Indie Studio d'Epitech.",
       "description": "Jeu 3D créé avec son moteur de jeu",
       "role": "Développeur du moteur de jeu, développeur du jeu",
       "duration": "4 semaines",
