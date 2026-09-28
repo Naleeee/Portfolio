@@ -46,6 +46,7 @@ const isHovering = ref(false);
 const isScrambling = ref(false);
 const revealedIndices = ref(new Set<number>());
 const hasAnimated = ref(false);
+const lockedWidth = ref<number | null>(null);
 
 let interval: number | null = null;
 
@@ -141,6 +142,7 @@ watch(
     }
 
     if (isHovering.value) {
+      lockedWidth.value = containerRef.value?.getBoundingClientRect().width ?? null;
       isScrambling.value = true;
       interval = setInterval(() => {
         if (props.sequential) {
@@ -154,6 +156,7 @@ watch(
             clearInterval(interval!);
             interval = null;
             isScrambling.value = false;
+            lockedWidth.value = null;
             emit("animationComplete");
           }
         } else {
@@ -164,6 +167,7 @@ watch(
             interval = null;
             isScrambling.value = false;
             displayText.value = props.text;
+            lockedWidth.value = null;
             emit("animationComplete");
           }
         }
@@ -172,6 +176,7 @@ watch(
       displayText.value = props.text;
       revealedIndices.value = new Set();
       isScrambling.value = false;
+      lockedWidth.value = null;
     }
   },
 );
@@ -217,6 +222,7 @@ onUnmounted(() => {
   <span
     ref="containerRef"
     :class="`inline-block whitespace-pre-wrap ${props.parentClassName}`"
+    :style="lockedWidth === null ? undefined : { width: `${lockedWidth}px`, whiteSpace: 'nowrap' }"
     @mouseenter="handleMouseEnter"
     @mouseleave="handleMouseLeave"
   >
