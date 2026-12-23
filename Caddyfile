@@ -1,0 +1,26 @@
+# TLS is terminated by Cloudflare; the tunnel reaches this container over plain HTTP.
+:80 {
+	root * /srv
+	encode zstd gzip
+
+	@apex host nathanlemale.com
+	redir @apex https://www.nathanlemale.com{uri} 308
+
+	@index path_regexp index ^(.*/)index\.html$
+	redir @index {re.index.1} 308
+	@html path_regexp html ^(.+)\.html$
+	redir @html {re.html.1} 308
+
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+	@notAssets not path /assets/*
+	header @notAssets Cache-Control "no-cache"
+
+	try_files {path} {path}.html {path}/index.html
+	file_server
+
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+}
