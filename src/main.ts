@@ -29,10 +29,11 @@ export const createApp = ViteSSG(App, { routes }, ({ app, router }) => {
       ScrollTrigger.refresh();
     });
 
-    if (import.meta.env.PROD) {
+    if (import.meta.env.PROD && import.meta.env.VITE_UMAMI_WEBSITE_ID) {
       const analytics = document.createElement("script");
       analytics.defer = true;
-      analytics.src = "/_vercel/insights/script.js";
+      analytics.src = "https://analytics.nathanlemale.com/script.js";
+      analytics.dataset.websiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID;
       document.head.append(analytics);
     }
   }
